@@ -1,0 +1,714 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2026-11-29",
+ "generated_at": "2026-11-29T05:47+07:00",
+ "window": {
+  "from": "2026-11-28T06:00+07:00",
+  "to": "2026-11-29T05:45+07:00"
+ },
+ "portfolio_as_of": "2026-11-29",
+ "read_minutes": 3,
+ "stats": {
+  "stories": 3,
+  "short_items": 1,
+  "outlets": 6,
+  "outlet_names": [
+   "Bloomberg",
+   "CNBC",
+   "CoinDesk",
+   "KED Global",
+   "Korea Times",
+   "VnExpress"
+  ],
+  "primary_checked": 0
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,440.29",
+    "change": "▲ 1.83%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.3
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,297.49",
+    "change": "▲ 1.60%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 16.8
+   },
+   {
+    "label": "KOSPI",
+    "value": "4,915.68",
+    "change": "▲ 4.34%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 15.7
+   },
+   {
+    "label": "USD/THB",
+    "value": "33.89",
+    "change": "▼ 0.35%",
+    "dir": "neutral",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.7
+   },
+   {
+    "label": "Nasdaq",
+    "value": "24,129.50",
+    "change": "▲ 2.31%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.3
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,653.90",
+    "change": "▲ 1.49%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 6.3
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$59,317",
+    "change": "▼ 0.92%",
+    "dir": "neg",
+    "asof_date": "2026-11-28",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.8
+   },
+   {
+    "label": "China A50",
+    "value": "13,180.80",
+    "change": "▲ 3.81%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,668",
+    "change": "▲ 2.91%",
+    "dir": "pos",
+    "asof_date": "2026-11-27",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.8
+   },
+   {
+    "label": "US 10-year",
+    "value": "4.94%",
+    "change": "▲ 9 bp",
+    "dir": "neutral",
+    "asof_date": "2026-11-27",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [
+   {
+    "label": "S&P 500 futures",
+    "change": "▲ 1.56%",
+    "dir": "pos"
+   },
+   {
+    "label": "Nasdaq-100 futures",
+    "change": "▲ 2.55%",
+    "dir": "pos"
+   }
+  ],
+  "fetched_at": "2026-11-29T05:45+07:00"
+ },
+ "top3": [
+  {
+   "lead": "Seoul stocks jumped 4.3% on hopes of a bigger state rescue fund.",
+   "text": "The KOSPI closed Friday at 4,915.68 after a week of wild swings. Your Korea funds are 15.7% of the portfolio, and SCBKEQTG is still priced at its 25 Nov NAV, so most of this rebound is not in your numbers yet.",
+   "dir": "pos",
+   "exposure_pct": 15.7,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "US stocks bounced hard, but the 10-year yield rose to about 4.93%.",
+   "text": "The S&P 500 gained 1.6% and the Nasdaq 2.3% in a half-day session. Next Friday's jobs report is the next test, because strong hiring could keep rate-hike worries alive.",
+   "dir": "watch",
+   "exposure_pct": 20.9,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Moody's lifted Vietnam's rating one step below investment grade.",
+   "text": "The upgrade to Ba1 can ease funding costs and supports sentiment toward Vietnamese shares. Your Vietnam funds are 6.3% of the portfolio. The VN-Index rose 1.5% on Friday.",
+   "dir": "pos",
+   "exposure_pct": 6.3,
+   "exposure_label": "Vietnam"
+  }
+ ],
+ "also": [
+  "SET rose 1.8% to 1,440.29 on Friday",
+  "Gold gained 2.9% on Friday",
+  "Bitcoin near $59,300, slightly lower"
+ ],
+ "stories": [
+  {
+   "id": "korea-rebound-stabilization-fund",
+   "group": "Korea",
+   "headline": "Korean shares rebound sharply as traders bet on a larger market rescue fund",
+   "when": "Fri 27 Nov · close in Seoul",
+   "what": "The KOSPI rose 4.34% to 4,915.68 and the Kosdaq 8.13% to 708.99. Samsung Electronics rose 4.55% and SK hynix 5.41%. Foreigners bought a net 1.13 trillion won, their largest net purchase since 7 Sept, and the won firmed to 1,337.9 per dollar. The move followed a 6.2% drop on 25 Nov. Regulators meet the heads of the five largest financial groups on Monday to discuss the size of the 10 trillion won stabilization fund. A day earlier, the Bank of Korea raised its rate by 0.25 point to 3.25%.",
+   "why": "Korea is your second-largest region after the US and Thailand. SCBKEQTG is priced at its 25 Nov NAV this morning, and the KOSPI is up about 4.6% since then. The dashboard refreshes again at 11:30, when a newer NAV may arrive. Swings of this size show how exposed the fund is to chip and AI sentiment.",
+   "dir": "pos",
+   "impact": 3,
+   "exposure_pct": 15.7,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 13.7
+    },
+    {
+     "name": "EWY",
+     "weight": 2.0
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "Korea Times and KED Global agree on the close and the fund hopes",
+   "sources": [
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "KED Global",
+     "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202611270007",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [
+    {
+     "label": "Earlier this week",
+     "headline": "Bank of Korea raises its rate to 3.25%",
+     "text": "The widely expected 0.25 point increase cited sticky inflation and growth lifted by chip exports. The KOSPI edged up 0.29% to 4,711.21 that day, after a drop of more than 6% the session before.",
+     "sources": [
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/economy/20261126/kospi-edges-up-despite-bok-rate-hike",
+       "tier": "regional",
+       "primary": false,
+       "paywall": false
+      }
+     ]
+    }
+   ],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+stabilization+fund"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=KOSPI+stabilization+fund"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "us-rebound-yields-payrolls",
+   "group": "United States",
+   "headline": "Wall Street rallies in a short session while Treasury yields climb",
+   "when": "Fri 27 Nov · 13:00 ET close",
+   "what": "US markets closed early after Thanksgiving. The S&P 500 gained 1.60% to 7,297.49 and the Nasdaq 2.31% to 24,129.50. The 10-year Treasury yield rose more than 8 basis points to about 4.93% and the 2-year to about 4.70%. Economists polled by FactSet expect about 90,000 November jobs, down from 165,000 in October, with unemployment steady at 4.1%. The report is due Fri 4 Dec.",
+   "why": "The US is your largest region at 25.7%. ES-US500RMF and K-USA-A(D) are priced at their 25 Nov NAVs, and the S&P 500 is up about 1.6% since. Rising yields and rate-hike talk are a counterweight to the rebound, so the jobs report matters for the 9 Dec Fed meeting.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 23.7,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.2
+    },
+    {
+     "name": "AAPL",
+     "weight": 4.2
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.6
+    },
+    {
+     "name": "META",
+     "weight": 1.4
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.4
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "CNBC for yields and forecasts; Bloomberg preview for jobs tone",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html",
+     "tier": "major",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Treasury+yields+payrolls+Fed"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Treasury+yields+payrolls+Fed"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "vietnam-moodys-upgrade",
+   "group": "Vietnam",
+   "headline": "Moody's upgrades Vietnam to Ba1, one notch short of investment grade",
+   "when": "Fri 27 Nov",
+   "what": "Moody's moved Vietnam from Ba2 to Ba1 and raised its foreign-currency ceiling to Baa3. It pointed to reforms since late 2024, low government debt near 30% of GDP, and registered foreign investment up 74% in 10 months. It also flagged data quality and fast credit growth as weak spots. The VN-Index rose 1.49% to 1,653.90 on Friday.",
+   "why": "Vietnam funds make up 6.3% of your portfolio. A better rating can lower borrowing costs and widen the pool of buyers of Vietnamese assets. The flagged credit growth is a reminder that the story is not risk-free.",
+   "dir": "pos",
+   "impact": 2,
+   "exposure_pct": 6.3,
+   "holdings": [
+    {
+     "name": "K-VIETNAMRMF",
+     "weight": 4.7
+    },
+    {
+     "name": "LionGlobal Vietnam Fund Class A (SGD)",
+     "weight": 1.1
+    },
+    {
+     "name": "K-Vietnam",
+     "weight": 0.5
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One outlet read; no Moody's release checked",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://e.vnexpress.net/news/business/economy/moody-s-raises-vietnam-s-credit-rating-to-one-notch-below-investment-grade-5149915.html",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Moody%27s+Vietnam+Ba1+upgrade"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Moody%27s+Vietnam+Ba1+upgrade"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [
+  {
+   "headline": "Trump-linked WLFI token halves; its reserve wallet sold ether",
+   "text": "WLFI fell more than 50% to a record low near $0.016. A wallet tied to the project sold 12,121 ETH for about $20 million near $1,655. Bitcoin was near $59,300 and ether near $1,645 at the time.",
+   "exposure_pct": 3.0,
+   "exposure_label": "Crypto",
+   "verify": "single",
+   "verify_note": "Single source",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "upcoming": [
+  {
+   "dow": "Tomorrow",
+   "day": "30",
+   "mon": "Nov",
+   "date": "2026-11-30",
+   "date_label": null,
+   "time_bkt": "",
+   "title": "Korean regulators meet top financial groups on rescue fund",
+   "detail": "Mon 30 Nov, Seoul; size of stabilization fund",
+   "exposure_label": "SCBKEQTG 13.7%, EWY 2.0%",
+   "tab": null,
+   "source": {
+    "name": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund",
+    "tier": "regional",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Fri",
+   "day": "4",
+   "mon": "Dec",
+   "date": "2026-12-04",
+   "date_label": null,
+   "time_bkt": "20:30",
+   "title": "US November jobs report",
+   "detail": "Fri 4 Dec, 08:30 ET",
+   "exposure_label": "United States 25.7%",
+   "tab": null,
+   "source": {
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "10",
+   "mon": "Dec",
+   "date": "2026-12-10",
+   "date_label": null,
+   "time_bkt": "02:00",
+   "title": "Fed decision and new projections",
+   "detail": "Wed 9 Dec, 14:00 ET",
+   "exposure_label": "United States 25.7%",
+   "tab": null,
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": "Late Dec",
+   "time_bkt": "",
+   "title": "Last chance for 2026 RMF and Thai ESG purchases",
+   "detail": "Cut-off dates vary by fund house",
+   "exposure_label": "See Tax & Lots",
+   "tab": "Tax & Lots",
+   "source": null
+  }
+ ],
+ "radar": [],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.4,
+   "set_url": null
+  },
+  {
+   "name": "BFLRMF",
+   "weight": 3.5,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.3,
+   "set_url": null
+  },
+  {
+   "name": "K-CHX",
+   "weight": 2.8,
+   "set_url": null
+  },
+  {
+   "name": "GULF",
+   "weight": 2.5,
+   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "name": "UTSB-THAIESG",
+   "weight": 2.5,
+   "set_url": null
+  },
+  {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
+   "name": "SCBTAPX(25D)",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-SME-A",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "BFRMF",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "B-EQUITY",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "BNB",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "KF-ASET50-L",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "SCBSET-SSFX",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "B-MIXED75",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BERMF",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-AIEQ",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 63,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.55,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.46,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.39,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.38,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.37,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.25,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.21,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.19,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.07,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1418,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-11-27",
+   "proxy_move_since_nav": 0.016
+  },
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1369,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-11-27",
+   "proxy_move_since_nav": 0.0464
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.026,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-11-27",
+   "proxy_move_since_nav": 0.016
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0185,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-11-27",
+   "proxy_move_since_nav": 0.0294
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}

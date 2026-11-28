@@ -135,6 +135,21 @@
    }
   },
   {
+   "date": "2026-11-30",
+   "time_bkt": "",
+   "title": "Korean regulators meet top financial groups on rescue fund",
+   "detail": "Mon 30 Nov, Seoul; size of stabilization fund",
+   "holdings": [
+    "SCBKEQTG",
+    "EWY"
+   ],
+   "kind": "policy",
+   "source": {
+    "name": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/economy/20261127/kospi-surges-over-4-kosdaq-gains-top-8-on-hopes-for-market-stabilization-fund"
+   }
+  },
+  {
    "date": "2026-12-04",
    "time_bkt": "20:30",
    "title": "US November jobs report",
