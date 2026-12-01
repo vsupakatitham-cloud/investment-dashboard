@@ -1,24 +1,26 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-01",
- "generated_at": "2026-12-01T05:46+07:00",
+ "edition_date": "2026-12-02",
+ "generated_at": "2026-12-02T05:46+07:00",
  "window": {
-  "from": "2026-11-30T06:00+07:00",
-  "to": "2026-12-01T05:45+07:00"
+  "from": "2026-12-01T06:00+07:00",
+  "to": "2026-12-02T05:45+07:00"
  },
- "portfolio_as_of": "2026-12-01",
- "read_minutes": 3,
+ "portfolio_as_of": "2026-12-02",
+ "read_minutes": 2,
  "stats": {
-  "stories": 4,
-  "short_items": 1,
-  "outlets": 5,
+  "stories": 3,
+  "short_items": 2,
+  "outlets": 7,
   "outlet_names": [
-   "Bureau of Labor Statistics",
+   "Bloomberg",
    "CoinDesk",
    "Korea Herald",
    "Korea Times",
-   "SEC EDGAR"
+   "SEC EDGAR",
+   "SET",
+   "The Block"
   ],
   "primary_checked": 1
  },
@@ -26,100 +28,100 @@
   "tiles": [
    {
     "label": "SET",
-    "value": "1,470.67",
-    "change": "▲ 2.11%",
-    "dir": "pos",
-    "asof_date": "2026-11-30",
+    "value": "1,467.51",
+    "change": "▼ 0.21%",
+    "dir": "neg",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.4
+    "exposure_pct": 24.3
    },
    {
     "label": "S&P 500",
-    "value": "7,344.73",
-    "change": "▲ 0.65%",
+    "value": "7,404.20",
+    "change": "▲ 0.81%",
     "dir": "pos",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your US large cap",
     "exposure_pct": 16.7
    },
    {
     "label": "KOSPI",
-    "value": "5,221.17",
-    "change": "▲ 6.21%",
+    "value": "5,284.58",
+    "change": "▲ 1.21%",
     "dir": "pos",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your Korea",
-    "exposure_pct": 15.8
+    "exposure_pct": 15.9
    },
    {
     "label": "USD/THB",
-    "value": "33.85",
-    "change": "▼ 0.12%",
+    "value": "33.93",
+    "change": "▲ 0.18%",
     "dir": "neutral",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
-    "exposure_pct": 13.8
+    "exposure_pct": 14.0
    },
    {
     "label": "Nasdaq",
-    "value": "24,479.21",
-    "change": "▲ 1.45%",
+    "value": "24,800.05",
+    "change": "▲ 1.31%",
     "dir": "pos",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your US stocks",
-    "exposure_pct": 9.3
+    "exposure_pct": 9.4
    },
    {
     "label": "VN-Index",
-    "value": "1,652.64",
-    "change": "▼ 0.08%",
-    "dir": "neg",
-    "asof_date": "2026-11-30",
+    "value": "1,676.07",
+    "change": "▲ 1.42%",
+    "dir": "pos",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your Vietnam",
-    "exposure_pct": 6.3
+    "exposure_pct": 6.2
    },
    {
     "label": "Bitcoin",
-    "value": "$58,902",
-    "change": "▼ 1.75%",
-    "dir": "neg",
-    "asof_date": "2026-11-30",
+    "value": "$59,579",
+    "change": "▲ 0.06%",
+    "dir": "pos",
+    "asof_date": "2026-12-01",
     "window": "24h",
     "exposure_label": "Your crypto",
-    "exposure_pct": 4.8
+    "exposure_pct": 4.9
    },
    {
     "label": "China A50",
-    "value": "13,287.07",
-    "change": "▲ 0.81%",
-    "dir": "pos",
-    "asof_date": "2026-11-30",
+    "value": "13,167.54",
+    "change": "▼ 0.90%",
+    "dir": "neg",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Your China",
-    "exposure_pct": 3.6
+    "exposure_pct": 3.5
    },
    {
     "label": "Gold",
-    "value": "$3,653",
-    "change": "▼ 0.42%",
+    "value": "$3,632",
+    "change": "▼ 0.92%",
     "dir": "neg",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "24h",
     "exposure_label": "Your gold",
     "exposure_pct": 1.8
    },
    {
     "label": "US 10-year",
-    "value": "4.92%",
-    "change": "▼ 1 bp",
+    "value": "5.05%",
+    "change": "▲ 13 bp",
     "dir": "neutral",
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-01",
     "window": "close",
     "exposure_label": "Rates",
     "exposure_pct": null
@@ -128,56 +130,126 @@
   "early": [
    {
     "label": "S&P 500 futures",
-    "change": "▲ 0.68%",
+    "change": "▲ 0.89%",
     "dir": "pos"
    },
    {
     "label": "Nasdaq-100 futures",
-    "change": "▲ 1.20%",
+    "change": "▲ 1.64%",
     "dir": "pos"
    }
   ],
-  "fetched_at": "2026-12-01T05:45+07:00"
+  "fetched_at": "2026-12-02T05:45+07:00"
  },
  "top3": [
   {
-   "lead": "Korean stocks jumped 6% on chips and a market support fund.",
-   "text": "KOSPI closed at 5,221.17 on Monday, up 6.21%. Korea is about 16% of your portfolio. Your main Korea fund, SCBKEQTG, is still priced at its 25 Nov NAV this morning, so this rally is not in your numbers yet.",
-   "dir": "pos",
-   "exposure_pct": 15.8,
-   "exposure_label": "Korea"
-  },
-  {
-   "lead": "Markets expect a Fed rate rise on 9 December.",
-   "text": "Money markets fully price a quarter-point hike at next week's meeting. US jobs data on Friday is the next test. Your US exposure is about a quarter of the portfolio.",
+   "lead": "Wall Street bounced again, but the 10-year Treasury yield rose to 5.05%.",
+   "text": "The S&P 500 gained 0.8% and the Nasdaq 1.3% as AI shares recovered. Stronger data and dearer oil pushed the 10-year yield up from 4.93%. Markets widely expect the Fed to raise rates next week. Your US funds are priced days behind this move.",
    "dir": "watch",
-   "exposure_pct": 20.8,
+   "exposure_pct": 16.7,
    "exposure_label": "United States"
   },
   {
-   "lead": "Bitcoin ended November near its lows, down about 25% on the month.",
-   "text": "Bitcoin traded near $59,000 on Monday. A strong dollar and rate-hike worries weigh on it. Crypto is about 5% of your portfolio.",
+   "lead": "Seoul stocks rose a fourth day on chips; KOSPI closed at 5,284.58.",
+   "text": "The index gained 1.21% as foreign investors bought about 925 billion won. SK hynix rose 1.86%. Korea is 15.9% of your portfolio, and SCBKEQTG is still priced at its 24 Nov NAV.",
+   "dir": "pos",
+   "exposure_pct": 15.9,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "Bitcoin ETFs lost a record $6.2 billion in November; bitcoin sits near $60,000.",
+   "text": "Analysts tied the selling to rate-hike expectations and sticky inflation. Bitcoin fell about 22% over the month. It was near $59,600 this morning.",
    "dir": "neg",
-   "exposure_pct": 4.0,
+   "exposure_pct": 2.4,
    "exposure_label": "Crypto"
   }
  ],
  "also": [
-  "SET index rose 2.11% to 1,470.67 on Monday",
-  "Gold is heading for a third monthly fall, about 6%",
-  "Coinbase named a new chief accounting officer"
+  "Thai SET index closed 0.21% lower at 1,467.51",
+  "Hyundai's November sales fell 5.9%; Kia's rose 6%",
+  "Gold fell 0.9% as rate-hike bets built"
  ],
  "stories": [
   {
-   "id": "kospi-rally-chips-fund",
+   "id": "us-rally-yields-fed",
+   "group": "United States",
+   "headline": "US stocks rally on AI rebound while bond yields climb on rate-hike bets",
+   "when": "Tue 1 Dec · US session",
+   "what": "The S&P 500 rose 0.9% in afternoon trade and closed 0.81% higher at 7,404. The Nasdaq gained 1.3%. Nvidia rose 2.5%, Broadcom 6.6% and AMD 8.2%. The 10-year Treasury yield moved to 5.05% from 4.93%. Stronger data and Brent crude up 4.6% to $94.64 weighed on rate-sensitive shares. The S&P 500 is 5.3% below its early-October high.",
+   "why": "Your two US index funds, about 17% of the portfolio, track this market. Both are priced at 25 Nov NAVs. The S&P 500 has risen about 3.1% since then, so this morning's numbers do not show that gain. The dashboard refreshes again at 11:30. Higher yields and a possible Fed hike are the main risk to the AI rebound.",
+   "dir": "watch",
+   "impact": 3,
+   "exposure_pct": 16.9,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.1
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.6
+    },
+    {
+     "name": "NVDA",
+     "weight": 0.2
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "Two outlets; index levels match dashboard tiles",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261202/nvidia-other-ai-stocks-rise-and-help-wall-street-recover-more-of-its-sell-off",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "related": [
+    {
+     "label": "Also this morning",
+     "headline": "Fed meeting is next week",
+     "text": "Bloomberg's report says the options market is betting on rate cuts only from late 2027. The Fed's decision and projections are due on 9 Dec.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+       "tier": "major",
+       "primary": false,
+       "paywall": true
+      }
+     ]
+    }
+   ],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Wall+Street+Nvidia+Treasury+yield+Fed+hike"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Wall+Street+Nvidia+Treasury+yield+Fed+hike"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "kospi-fourth-gain",
    "group": "Korea",
-   "headline": "Seoul stocks surge over 6% as chipmakers rebound",
-   "when": "Mon 30 Nov · Seoul close",
-   "what": "KOSPI rose 305.49 points, or 6.21%, to 5,221.17, its third straight gain. Samsung Electronics gained 7.04% and SK hynix 11.44%. Exchange rules paused program trading for five minutes around midday after the jump. Hopes that a stock market stabilisation fund of about 11 trillion won will be put to work also helped. Foreigners bought a net 2.87 trillion won of shares. The won weakened to 1,324.8 per dollar.",
-   "why": "Korea is your third-largest market at 15.8%. SCBKEQTG is priced at its 25 Nov NAV this morning. KOSPI is up about 4.6% from that date to Friday, before today's gain is counted. The dashboard refreshes again at 11:30, when newer NAVs may arrive. EWY already trades with the move.",
+   "headline": "Seoul stocks extend winning run on chips and record exports",
+   "when": "Tue 1 Dec · close",
+   "what": "KOSPI closed at 5,284.58, up 1.21% for a fourth straight gain. Foreigners bought a net 925 billion won while individuals and institutions sold. Samsung Electronics rose 0.78% to 193,200 won and SK hynix 1.86% to 1.26 million won. November exports more than doubled from a year earlier to $121.6 billion, led by chips. The won traded at 1,326.1 per dollar.",
+   "why": "Korea is your third-largest market at 15.9%, and chips drive its index. SCBKEQTG is priced at its 24 Nov NAV, and KOSPI had risen about 4.3% by 30 Nov, before today's gain. The fund's figure on the dashboard lags the market.",
    "dir": "pos",
    "impact": 3,
-   "exposure_pct": 15.8,
+   "exposure_pct": 15.9,
    "holdings": [
     {
      "name": "SCBKEQTG",
@@ -189,67 +261,11 @@
     }
    ],
    "verify": "single",
-   "verify_note": "Single outlet; index figures match the market tile",
+   "verify_note": "Korea Herald report; index move matches the dashboard tile",
    "sources": [
     {
      "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10954253",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+SK+hynix+Samsung+stabilisation+fund"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+SK+hynix+Samsung+stabilisation+fund"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "fed-hike-pricing-wall-street",
-   "group": "United States",
-   "headline": "Wall Street recovers as traders price a Fed hike next week",
-   "when": "Mon 30 Nov · US session",
-   "what": "The S&P 500 closed up 0.65% at 7,344.73 and the Nasdaq up 1.45% at 24,479.21, as beaten-down AI shares recovered. For November the Nasdaq lost more than 4% and the S&P 500 more than 3%, per a midday report. Money markets fully price a quarter-point rise at the Fed meeting on 9 December. Tesla rose after a report it is nearing a deal with SpaceX.",
-   "why": "Your S&P 500 funds, ES-US500RMF and K-USA-A(D), are priced at their 25 Nov NAV. The S&P 500 is up about 2.3% since then. A rate rise is already expected, so the surprise risk is in Friday's jobs data and the Fed's new projections. Nvidia is still far below its October high, which matters for your chip holdings.",
-   "dir": "watch",
-   "impact": 3,
-   "exposure_pct": 22.4,
-   "holdings": [
-    {
-     "name": "ES-US500RMF",
-     "weight": 14.1
-    },
-    {
-     "name": "AAPL",
-     "weight": 4.1
-    },
-    {
-     "name": "K-USA-A(D)",
-     "weight": 2.6
-    },
-    {
-     "name": "TSLA",
-     "weight": 1.4
-    },
-    {
-     "name": "NVDA",
-     "weight": 0.2
-    }
-   ],
-   "verify": "single",
-   "verify_note": "Closes from market tiles; Fed pricing from one outlet",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261201/wall-st-rises-as-ai-rebound-continues-though-november-losses-loom",
+     "url": "https://www.koreaherald.com/article/10955609",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -257,14 +273,14 @@
    ],
    "related": [
     {
-     "label": "Next date",
-     "headline": "US jobs report Friday",
-     "text": "The November payrolls report comes on Friday 4 December at 08:30 ET, five days before the Fed decision.",
+     "label": "Autos",
+     "headline": "Hyundai and Kia November sales diverge",
+     "text": "Hyundai Motor's sales fell 5.9% from a year earlier, while Kia's rose 6% on SUV demand.",
      "sources": [
       {
-       "name": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-       "tier": "primary",
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10955768",
+       "tier": "regional",
        "primary": false,
        "paywall": false
       }
@@ -274,45 +290,48 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Fed+December+rate+hike+jobs+report"
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+exports"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Fed+December+rate+hike+jobs+report"
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+exports"
     }
    ],
    "set_links": []
   },
   {
-   "id": "bitcoin-november-slump",
+   "id": "bitcoin-etf-outflows",
    "group": "Crypto",
-   "headline": "Bitcoin closes a punishing November near $59,000",
-   "when": "Mon 30 Nov · Evening Bangkok",
-   "what": "Bitcoin was near $58,000-$59,000, on track for a fall of about 25% in November. That would be its worst month since June 2022. The report links the slide to a dollar index at 104.39 and hawkish Fed talk. Ether was about $1,649. Stocks recovered on Monday while bitcoin did not.",
-   "why": "Crypto is 4.8% of your portfolio, mostly bitcoin at 2.3% and BNB at 1.0%. Bitcoin has moved with US tech shares lately, so a Fed surprise could hit both. Crypto prices on the dashboard are live, so they already show this.",
+   "headline": "Spot bitcoin funds post record monthly outflow as price slides 22%",
+   "when": "Tue 1 Dec · 12:08 BKT",
+   "what": "US spot bitcoin ETFs saw about $6.2 billion of net outflows in November, the most since launch in January 2024. BlackRock's fund made up $5.24 billion. Bitcoin fell about 22% over the month, from about $77,850 to about $60,400. Analysts pointed to persistent inflation and expectations of a December Fed rate hike. Bitcoin bounced toward $60,000 on Tuesday.",
+   "why": "Crypto is 4.9% of your portfolio and bitcoin is its largest holding at 2.4%. Coinbase also trades with crypto prices. Flows may stay weak until rate expectations change.",
    "dir": "neg",
    "impact": 2,
-   "exposure_pct": 4.0,
+   "exposure_pct": 2.8,
    "holdings": [
     {
      "name": "BTC",
-     "weight": 2.3
+     "weight": 2.4
     },
     {
-     "name": "BNB",
-     "weight": 1.0
-    },
-    {
-     "name": "ETH",
-     "weight": 0.6
+     "name": "COIN",
+     "weight": 0.4
     }
    ],
-   "verify": "single",
-   "verify_note": "Single outlet; bitcoin tile shows a 1.75% fall over 24 hours",
+   "verify": "multi",
+   "verify_note": "Outflow data from The Block; price bounce from CoinDesk",
    "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
     {
      "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -322,51 +341,11 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=bitcoin+November+worst+month"
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+ETF+outflows+November"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=bitcoin+November+worst+month"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "gold-third-monthly-drop",
-   "group": "Gold & metals",
-   "headline": "Gold set for a third monthly fall on dollar and rate bets",
-   "when": "Mon 30 Nov",
-   "what": "Gold traded near $3,633 an ounce, down 0.6% on the day and about 6.3% for November. Last week it touched $3,426.35, its lowest since August 2025. A dollar near a 20-month high and expected Fed hikes are the stated causes. Silver fell 1.5% to $43.08.",
-   "why": "Your gold fund UOBSG-N is 1.8% of the portfolio and is priced at its 25 Nov NAV. Gold is up about 3.3% since then on the dashboard's proxy, so the fund's next NAV may be higher.",
-   "dir": "watch",
-   "impact": 1,
-   "exposure_pct": 1.8,
-   "holdings": [
-    {
-     "name": "UOBSG-N",
-     "weight": 1.8
-    }
-   ],
-   "verify": "single",
-   "verify_note": "Single outlet",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261201/gold-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=gold+price+monthly+decline+dollar+Fed"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=gold+price+monthly+decline+dollar+Fed"
+     "url": "https://www.ft.com/search?q=bitcoin+ETF+outflows+November"
     }
    ],
    "set_links": []
@@ -375,7 +354,7 @@
  "briefly": [
   {
    "headline": "Coinbase names a new chief accounting officer",
-   "text": "Coinbase filed an 8-K saying it appointed Saqib Baig as chief accounting officer from 30 November. He was previously at Peloton. A routine leadership change.",
+   "text": "Coinbase filed an 8-K saying Saqib Baig, formerly of Peloton, started on 30 Nov as chief accounting officer. It is a routine leadership change.",
    "exposure_pct": 0.4,
    "exposure_label": "United States",
    "verify": "primary",
@@ -384,6 +363,24 @@
     {
      "name": "SEC EDGAR",
      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Thai stocks end slightly lower",
+   "text": "The SET index closed at 1,467.51, down 3.16 points or 0.21%, with a day range of 1,462.90 to 1,474.76. Thailand is 24.3% of your portfolio.",
+   "exposure_pct": 24.3,
+   "exposure_label": "Thailand",
+   "verify": "single",
+   "verify_note": "SET homepage; page timestamps conflicted, so treat as provisional",
+   "sources": [
+    {
+     "name": "Stock Exchange of Thailand",
+     "url": "https://www.set.or.th/en/home",
      "tier": "primary",
      "primary": true,
      "paywall": false
@@ -449,7 +446,7 @@
  "quiet": [
   {
    "name": "K-GHRMF",
-   "weight": 5.4,
+   "weight": 5.3,
    "set_url": null
   },
   {
@@ -458,8 +455,8 @@
    "set_url": null
   },
   {
-   "name": "BFLRMF",
-   "weight": 3.5,
+   "name": "AAPL",
+   "weight": 4.1,
    "set_url": null
   },
   {
@@ -469,22 +466,7 @@
   },
   {
    "name": "K-CHX",
-   "weight": 2.8,
-   "set_url": null
-  },
-  {
-   "name": "GULF",
-   "weight": 2.6,
-   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
-  },
-  {
-   "name": "UTSB-THAIESG",
-   "weight": 2.5,
-   "set_url": null
-  },
-  {
-   "name": "K-TNZ-ThaiESG",
-   "weight": 2.0,
+   "weight": 2.7,
    "set_url": null
   },
   {
@@ -493,18 +475,13 @@
    "set_url": null
   },
   {
-   "name": "SCBTAPX(25D)",
-   "weight": 1.6,
+   "name": "UOBSG-N",
+   "weight": 1.8,
    "set_url": null
   },
   {
-   "name": "ASP-SME-A",
-   "weight": 1.6,
-   "set_url": null
-  },
-  {
-   "name": "BFRMF",
-   "weight": 1.6,
+   "name": "TSLA",
+   "weight": 1.4,
    "set_url": null
   },
   {
@@ -513,13 +490,13 @@
    "set_url": null
   },
   {
-   "name": "B-EQUITY",
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
    "weight": 1.2,
    "set_url": null
   },
   {
-   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
-   "weight": 1.2,
+   "name": "BNB",
+   "weight": 1.1,
    "set_url": null
   },
   {
@@ -528,32 +505,17 @@
    "set_url": null
   },
   {
-   "name": "KF-ASET50-L",
-   "weight": 1.0,
-   "set_url": null
-  },
-  {
-   "name": "SCBSET-SSFX",
-   "weight": 0.9,
-   "set_url": null
-  },
-  {
    "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
    "weight": 0.8,
    "set_url": null
   },
   {
-   "name": "B-MIXED75",
-   "weight": 0.8,
-   "set_url": null
-  },
-  {
-   "name": "BERMF",
+   "name": "REMX",
    "weight": 0.7,
    "set_url": null
   },
   {
-   "name": "REMX",
+   "name": "ETH",
    "weight": 0.7,
    "set_url": null
   },
@@ -577,18 +539,18 @@
   },
   {
    "symbol": "OSP",
-   "weight": 0.41,
+   "weight": 0.42,
    "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
-  },
-  {
-   "symbol": "BBL",
-   "weight": 0.39,
-   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
   },
   {
    "symbol": "RJH",
    "weight": 0.39,
    "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.39,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
   },
   {
    "symbol": "SAWAD",
@@ -649,35 +611,51 @@
  "nav_lags": [
   {
    "fund": "ES-US500RMF",
-   "weight": 0.1415,
+   "weight": 0.1408,
    "nav_date": "2026-11-25",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-11-30",
-   "proxy_move_since_nav": 0.0225
+   "proxy_last_date": "2026-12-01",
+   "proxy_move_since_nav": 0.0308
   },
   {
    "fund": "SCBKEQTG",
-   "weight": 0.1365,
-   "nav_date": "2026-11-25",
+   "weight": 0.1372,
+   "nav_date": "2026-11-24",
    "proxy_symbol": "^KS11",
-   "proxy_last_date": "2026-11-27",
-   "proxy_move_since_nav": 0.0464
+   "proxy_last_date": "2026-11-30",
+   "proxy_move_since_nav": 0.043
+  },
+  {
+   "fund": "K-GHRMF",
+   "weight": 0.0534,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-01",
+   "proxy_move_since_nav": -0.0177
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.0325,
+   "nav_date": "2026-11-24",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-01",
+   "proxy_move_since_nav": -0.0186
   },
   {
    "fund": "K-USA-A(D)",
-   "weight": 0.026,
+   "weight": 0.0258,
    "nav_date": "2026-11-25",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-11-30",
-   "proxy_move_since_nav": 0.0225
+   "proxy_last_date": "2026-12-01",
+   "proxy_move_since_nav": 0.0308
   },
   {
    "fund": "UOBSG-N",
-   "weight": 0.0185,
-   "nav_date": "2026-11-25",
+   "weight": 0.0182,
+   "nav_date": "2026-11-24",
    "proxy_symbol": "GC=F",
-   "proxy_last_date": "2026-11-30",
-   "proxy_move_since_nav": 0.0332
+   "proxy_last_date": "2026-12-01",
+   "proxy_move_since_nav": 0.0197
   }
  ],
  "method": {
