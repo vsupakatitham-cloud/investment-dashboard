@@ -1,0 +1,661 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2026-12-07",
+ "generated_at": "2026-12-07T05:47+07:00",
+ "window": {
+  "from": "2026-12-04T06:00+07:00",
+  "to": "2026-12-07T05:45+07:00"
+ },
+ "portfolio_as_of": "2026-12-07",
+ "read_minutes": 3,
+ "stats": {
+  "stories": 3,
+  "short_items": 1,
+  "outlets": 4,
+  "outlet_names": [
+   "CoinDesk",
+   "Federal Reserve",
+   "Korea Herald",
+   "SEC EDGAR"
+  ],
+  "primary_checked": 2
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,467.22",
+    "change": "▼ 0.67%",
+    "dir": "neg",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.6
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,297.07",
+    "change": "▼ 1.47%",
+    "dir": "neg",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 16.9
+   },
+   {
+    "label": "KOSPI",
+    "value": "5,241.55",
+    "change": "▼ 5.01%",
+    "dir": "neg",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 16.0
+   },
+   {
+    "label": "USD/THB",
+    "value": "33.96",
+    "change": "▲ 0.44%",
+    "dir": "neutral",
+    "asof_date": "2026-12-06",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.7
+   },
+   {
+    "label": "Nasdaq",
+    "value": "24,186.78",
+    "change": "▼ 2.37%",
+    "dir": "neg",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.2
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,659.55",
+    "change": "▲ 0.59%",
+    "dir": "pos",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 6.3
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$45,820",
+    "change": "▲ 6.51%",
+    "dir": "pos",
+    "asof_date": "2026-12-06",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.0
+   },
+   {
+    "label": "China A50",
+    "value": "12,929.81",
+    "change": "▼ 1.14%",
+    "dir": "neg",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,783",
+    "change": "—",
+    "dir": "neutral",
+    "asof_date": "2026-12-04",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.9
+   },
+   {
+    "label": "US 10-year",
+    "value": "5.02%",
+    "change": "▼ 5 bp",
+    "dir": "neutral",
+    "asof_date": "2026-12-04",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [],
+  "fetched_at": "2026-12-07T05:45+07:00"
+ },
+ "top3": [
+  {
+   "lead": "Korea's KOSPI dropped 5% on Friday as AI-spending doubts hit chipmakers.",
+   "text": "Samsung Electronics and SK hynix both fell more than 6%. Your Korea fund SCBKEQTG is priced at its 25 Nov NAV this morning, so this fall is not in its number yet.",
+   "dir": "neg",
+   "exposure_pct": 16.0,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "Wall Street fell on Friday ahead of a Fed meeting on 8-9 December.",
+   "text": "The Nasdaq lost 2.37% and the S&P 500 lost 1.47%. US payrolls shrank by 6,000 in November, yet coverage still expects the Fed to raise rates this week.",
+   "dir": "neg",
+   "exposure_pct": 20.9,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Bitcoin slid about 25% last week, then bounced over the weekend.",
+   "text": "Worries about quantum threats to encryption drove the fall. The dashboard shows bitcoin near $45,820 this morning, up 6.51%.",
+   "dir": "watch",
+   "exposure_pct": 3.3,
+   "exposure_label": "Crypto"
+  }
+ ],
+ "also": [
+  "SET closed Friday at 1,467.22, down 0.67%",
+  "VN-Index rose 0.59% on Friday",
+  "Tesla's annual meeting re-elected its three directors"
+ ],
+ "stories": [
+  {
+   "id": "kospi-ai-doubts",
+   "group": "Korea",
+   "headline": "KOSPI falls 5% as doubts about AI spending hit Samsung and SK hynix",
+   "when": "Fri 4 Dec · Seoul close",
+   "what": "The KOSPI closed at 5,241.55 on Friday, down 276.72 points or 5.01%, ending a six-session winning streak. Samsung Electronics fell 6.07% to 188,800 won and SK hynix fell 6.28% to 1.25 million won. A news report said OpenAI's fourth-quarter revenue missed an internal target, which revived doubts that data-centre spending will pay off. Foreign investors sold a net 957.9 billion won. The won was quoted at 1,322.7 per dollar.",
+   "why": "Chipmakers are the largest weights in Korean indexes, so a fall in Samsung and SK hynix pulls both SCBKEQTG and EWY down. EWY trades in New York and already reflects Friday. SCBKEQTG is priced at its 25 Nov NAV this morning, and the KOSPI is up about 11.6% since that date, so the dashboard number is stale. The dashboard refreshes again at 11:30, when newer fund NAVs usually arrive.",
+   "dir": "neg",
+   "impact": 3,
+   "exposure_pct": 16.0,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 13.8
+    },
+    {
+     "name": "EWY",
+     "weight": 2.2
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One outlet; index levels not checked against KRX",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10959575",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [
+    {
+     "label": "Also this weekend",
+     "headline": "US tariff threat adds to pressure on Korean chipmakers",
+     "text": "On Friday President Trump repeated a threat of 100% to 300% tariffs on firms that sell in the US without building factories there, and named South Korea. The report says semiconductors were left out of the proposed extra tariffs, with a hearing set for 25 January. SK hynix's US unit also dropped a planned New York site.",
+     "sources": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10960400",
+       "tier": "regional",
+       "primary": false,
+       "paywall": false
+      }
+     ]
+    }
+   ],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+OpenAI+revenue"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+OpenAI+revenue"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "us-selloff-fed-week",
+   "group": "United States",
+   "headline": "US stocks slide into a Fed week after a weak jobs report",
+   "when": "Fri 4 Dec · New York close",
+   "what": "The S&P 500 closed at 7,297.07, down 1.47%, and the Nasdaq closed at 24,186.78, down 2.37%. The 10-year Treasury yield ended at 5.02%, down 5 basis points. Payrolls fell by 6,000 in November against a forecast gain of about 90,000, while the unemployment rate dropped to 4.0%. Hourly earnings rose 0.2%. The Fed meets on 8-9 December and publishes new projections. Bloomberg and Axios coverage still expects a rate rise.",
+   "why": "Large US tech names drive the S&P 500, so a Nasdaq fall weighs on the S&P 500 funds ES-US500RMF and K-USA-A(D) and on AAPL, TSLA and META. Both funds are priced at their 25 Nov NAV this morning, and the S&P 500 is up about 1.6% since then. A hike alongside weak hiring is the main thing to watch this week.",
+   "dir": "neg",
+   "impact": 3,
+   "exposure_pct": 23.7,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.3
+    },
+    {
+     "name": "AAPL",
+     "weight": 4.0
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.6
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.4
+    },
+    {
+     "name": "META",
+     "weight": 1.4
+    }
+   ],
+   "verify": "primary",
+   "verify_note": "Meeting date checked on the Fed calendar; jobs figures from one outlet",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Fed+rate+hike+December+jobs+report+payrolls"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Fed+rate+hike+December+jobs+report+payrolls"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "bitcoin-quantum-slide",
+   "group": "Crypto",
+   "headline": "Bitcoin rebounds after a roughly 25% weekly drop on encryption fears",
+   "when": "Sat 5 Dec",
+   "what": "Bitcoin fell to about $41,400 before recovering to about $44,600, after concern that quantum computing could weaken the encryption behind crypto wallets. OpenAI and Anthropic said the weaknesses are not new and not an immediate threat. About $4.48 billion of positions were liquidated in 24 hours, mostly longs. The dashboard shows bitcoin at $45,820 this morning, up 6.51%.",
+   "why": "Bitcoin, ether and BNB make up about 3.3% of the portfolio, so a swing of this size moves the total modestly. Liquidations of leveraged positions can feed further falls, which is why the weekend bounce may not hold.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 3.3,
+   "holdings": [
+    {
+     "name": "BTC",
+     "weight": 1.9
+    },
+    {
+     "name": "BNB",
+     "weight": 0.9
+    },
+    {
+     "name": "ETH",
+     "weight": 0.6
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One outlet; the price differs from the dashboard quote, which is later",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+quantum+encryption+liquidations"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=bitcoin+quantum+encryption+liquidations"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [
+  {
+   "headline": "Tesla shareholders re-elect directors at annual meeting",
+   "text": "Tesla's 8-K shows the 3 December meeting elected Elon Musk, Robyn Denholm and JB Straubel as directors, approved executive pay in a non-binding vote and ratified PwC as auditor.",
+   "exposure_pct": 1.4,
+   "exposure_label": "United States",
+   "verify": "primary",
+   "verify_note": "Checked against the SEC filing",
+   "sources": [
+    {
+     "name": "SEC filing (Tesla 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "upcoming": [
+  {
+   "dow": "Thu",
+   "day": "10",
+   "mon": "Dec",
+   "date": "2026-12-10",
+   "date_label": null,
+   "time_bkt": "02:00",
+   "title": "Fed decision and new projections",
+   "detail": "Wed 9 Dec, 14:00 ET",
+   "exposure_label": "United States 25.7%",
+   "tab": null,
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": "Late Dec",
+   "time_bkt": "",
+   "title": "Last chance for 2026 RMF and Thai ESG purchases",
+   "detail": "Cut-off dates vary by fund house",
+   "exposure_label": "See Tax & Lots",
+   "tab": "Tax & Lots",
+   "source": null
+  }
+ ],
+ "radar": [],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.4,
+   "set_url": null
+  },
+  {
+   "name": "K-VIETNAMRMF",
+   "weight": 4.8,
+   "set_url": null
+  },
+  {
+   "name": "BFLRMF",
+   "weight": 3.5,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.3,
+   "set_url": null
+  },
+  {
+   "name": "K-CHX",
+   "weight": 2.8,
+   "set_url": null
+  },
+  {
+   "name": "GULF",
+   "weight": 2.7,
+   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "name": "UTSB-THAIESG",
+   "weight": 2.6,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
+   "name": "SCBTAPX(25D)",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-SME-A",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "BFRMF",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "B-EQUITY",
+   "weight": 1.3,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "LionGlobal Vietnam Fund Class A (SGD)",
+   "weight": 1.1,
+   "set_url": null
+  },
+  {
+   "name": "KF-ASET50-L",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "SCBSET-SSFX",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "B-MIXED75",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BERMF",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-AIEQ",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 63,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.67,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.45,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.45,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.4,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.39,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.36,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.24,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.24,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.22,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.21,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.06,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1426,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-04",
+   "proxy_move_since_nav": 0.0159
+  },
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1376,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-12-04",
+   "proxy_move_since_nav": 0.1158
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0262,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-04",
+   "proxy_move_since_nav": 0.0159
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0186,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-12-04",
+   "proxy_move_since_nav": 0.07
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}
