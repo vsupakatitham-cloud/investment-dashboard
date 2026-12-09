@@ -1,125 +1,124 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-09",
- "generated_at": "2026-12-09T05:47+07:00",
+ "edition_date": "2026-12-10",
+ "generated_at": "2026-12-10T05:46+07:00",
  "window": {
-  "from": "2026-12-08T06:00+07:00",
-  "to": "2026-12-09T05:45+07:00"
+  "from": "2026-12-09T06:00+07:00",
+  "to": "2026-12-10T05:45+07:00"
  },
- "portfolio_as_of": "2026-12-09",
- "read_minutes": 4,
+ "portfolio_as_of": "2026-12-10",
+ "read_minutes": 3,
  "stats": {
-  "stories": 5,
+  "stories": 3,
   "short_items": 2,
-  "outlets": 5,
+  "outlets": 4,
   "outlet_names": [
-   "Bangkok Post",
-   "CNBC",
    "Federal Reserve",
-   "Korea Times",
-   "SEC EDGAR"
+   "Korea Herald",
+   "SEC EDGAR",
+   "The Block"
   ],
-  "primary_checked": 5
+  "primary_checked": 3
  },
  "markets": {
   "tiles": [
    {
     "label": "SET",
-    "value": "1,467.57",
-    "change": "▲ 0.02%",
-    "dir": "pos",
-    "asof_date": "2026-12-08",
+    "value": "1,455.44",
+    "change": "▼ 0.83%",
+    "dir": "neg",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.7
+    "exposure_pct": 24.6
    },
    {
     "label": "S&P 500",
-    "value": "7,257.08",
-    "change": "▲ 0.48%",
+    "value": "7,258.07",
+    "change": "▲ 0.01%",
     "dir": "pos",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your US large cap",
     "exposure_pct": 16.9
    },
    {
     "label": "KOSPI",
-    "value": "5,328.41",
-    "change": "▲ 2.00%",
-    "dir": "pos",
-    "asof_date": "2026-12-08",
+    "value": "5,260.88",
+    "change": "▼ 1.27%",
+    "dir": "neg",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your Korea",
-    "exposure_pct": 16.1
+    "exposure_pct": 16.2
    },
    {
     "label": "USD/THB",
-    "value": "33.81",
-    "change": "▼ 0.09%",
+    "value": "33.83",
+    "change": "▲ 0.06%",
     "dir": "neutral",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
     "exposure_pct": 13.7
    },
    {
     "label": "Nasdaq",
-    "value": "24,026.10",
-    "change": "▲ 0.84%",
+    "value": "24,063.38",
+    "change": "▲ 0.16%",
     "dir": "pos",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your US stocks",
     "exposure_pct": 9.2
    },
    {
     "label": "VN-Index",
-    "value": "1,642.96",
-    "change": "▼ 0.90%",
-    "dir": "neg",
-    "asof_date": "2026-12-08",
+    "value": "1,671.98",
+    "change": "▲ 1.77%",
+    "dir": "pos",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your Vietnam",
     "exposure_pct": 6.3
    },
    {
     "label": "Bitcoin",
-    "value": "$47,516",
-    "change": "▲ 0.24%",
+    "value": "$50,254",
+    "change": "▲ 6.26%",
     "dir": "pos",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "24h",
     "exposure_label": "Your crypto",
-    "exposure_pct": 4.0
+    "exposure_pct": 4.2
    },
    {
     "label": "China A50",
-    "value": "12,817.22",
-    "change": "▼ 0.19%",
+    "value": "12,776.85",
+    "change": "▼ 0.31%",
     "dir": "neg",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Your China",
     "exposure_pct": 3.6
    },
    {
     "label": "Gold",
-    "value": "$3,784",
-    "change": "▼ 0.03%",
-    "dir": "neg",
-    "asof_date": "2026-12-08",
+    "value": "$3,859",
+    "change": "▲ 1.62%",
+    "dir": "pos",
+    "asof_date": "2026-12-09",
     "window": "24h",
     "exposure_label": "Your gold",
     "exposure_pct": 1.6
    },
    {
     "label": "US 10-year",
-    "value": "5.00%",
-    "change": "—",
+    "value": "4.94%",
+    "change": "▼ 7 bp",
     "dir": "neutral",
-    "asof_date": "2026-12-08",
+    "asof_date": "2026-12-09",
     "window": "close",
     "exposure_label": "Rates",
     "exposure_pct": null
@@ -128,56 +127,56 @@
   "early": [
    {
     "label": "S&P 500 futures",
-    "change": "▲ 0.28%",
+    "change": "▲ 0.19%",
     "dir": "pos"
    },
    {
     "label": "Nasdaq-100 futures",
-    "change": "▲ 0.73%",
+    "change": "▲ 0.80%",
     "dir": "pos"
    }
   ],
-  "fetched_at": "2026-12-09T05:45+07:00"
+  "fetched_at": "2026-12-10T05:45+07:00"
  },
  "top3": [
   {
-   "lead": "The Fed is expected to raise rates by a quarter point on Wednesday.",
-   "text": "Traders see about a 95% chance of the move. The new projections and the tone of the press conference are the real test. Your S&P 500 funds are priced at 25 Nov, so they do not yet show recent swings.",
+   "lead": "The Fed raised rates a quarter point and points to more increases next year.",
+   "text": "The target range is now 4 to 4.25 percent. Officials' median projection puts the rate at 4.6 percent by end-2027. This weighs on stocks and crypto valuations across your largest group.",
    "dir": "watch",
    "exposure_pct": 16.9,
    "exposure_label": "United States"
   },
   {
-   "lead": "Nvidia has delayed its quarterly report and admitted control weaknesses.",
-   "text": "Its board is investigating CEO relationships and export-rule compliance. The shares fell 5.7% on Monday and were flat on Tuesday. Chip and AI names across your funds are exposed to the mood.",
+   "lead": "Seoul fell 1.27 percent as foreign investors sold ahead of the Fed.",
+   "text": "KOSPI closed at 5,260.88 and chip stocks led the drop. Your Korea fund is still priced at its 25 Nov NAV this morning, so it does not show this move yet.",
    "dir": "neg",
-   "exposure_pct": 0.6,
-   "exposure_label": "Tech & AI"
+   "exposure_pct": 16.2,
+   "exposure_label": "Korea"
   },
   {
-   "lead": "Seoul stocks recovered from a 2% drop at the open to close 2% higher.",
-   "text": "KOSPI ended at 5,328.41. Buying by institutions and companies, including SK hynix share buybacks, outweighed foreign selling. Your Korea fund is priced at 25 Nov, well behind the market.",
-   "dir": "pos",
-   "exposure_pct": 16.1,
-   "exposure_label": "Korea"
+   "lead": "Bitcoin held near 50,000 dollars but slipped after the rate decision.",
+   "text": "Crypto had rebounded before the Fed. Reports say the next US inflation reading is the near-term test for whether it holds.",
+   "dir": "watch",
+   "exposure_pct": 2.6,
+   "exposure_label": "Crypto"
   }
  ],
  "also": [
-  "VN-Index fell 0.90% to 1,642.96",
-  "Dollar near a 21-month high; yen about 160.6 per dollar",
-  "Brent crude near $90 a barrel"
+  "SET fell 0.83% to 1,455.44 on Wednesday",
+  "VN-Index rose 1.77% to 1,671.98",
+  "Gold gained 1.62% to about $3,859"
  ],
  "stories": [
   {
-   "id": "fed-hike-preview",
+   "id": "fed-hike-dec",
    "group": "United States",
-   "headline": "Wall Street waits for a Fed rate rise and fresh projections",
+   "headline": "Fed lifts rates to 4–4.25% and projects further increases in 2027",
    "when": "Wed 9 Dec · 14:00 ET",
-   "what": "The Fed meets on 8-9 December and the meeting comes with new economic projections. CME FedWatch put the chance of a quarter-point rise at 94.9% on Monday. Governor Waller has argued for a half-point move, though few expect it. Consensus looks for two more quarter-point rises by June 2027. The 10-year Treasury yield eased to about 4.98% on Tuesday. November inflation data follows on Thursday, with economists expecting about 3.7%.",
-   "why": "Your US exposure is the largest single block, mainly through S&P 500 funds. Higher rates and a hawkish message weigh on large technology shares such as Apple and Meta. A softer tone could help bonds and shares. The S&P 500 is about 1.0% above where your fund NAVs of 25 Nov were struck.",
+   "what": "The Federal Open Market Committee voted 12 to 0 to raise its target range by a quarter point, to 4 to 4.25 percent. The statement says inflation remains elevated and gives no explicit guidance on the next move. Median projections show the rate at 4.1 percent at end-2026 and 4.6 percent at end-2027, with core PCE inflation at 3.3 percent this year. The S&P 500 closed almost flat at 7,258.07 and the 10-year yield fell 7 bp to 4.94 percent.",
+   "why": "Higher-for-longer rates raise the bar for US share valuations, which matter most for your S&P 500 and US equity funds. Both are priced at 25 Nov NAVs this morning, while the index is up about 1.05 percent since. Next inflation data is the next test.",
    "dir": "watch",
    "impact": 3,
-   "exposure_pct": 22.5,
+   "exposure_pct": 23.6,
    "holdings": [
     {
      "name": "ES-US500RMF",
@@ -194,23 +193,27 @@
     {
      "name": "META",
      "weight": 1.4
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.2
     }
    ],
    "verify": "primary",
-   "verify_note": "Meeting checked on Fed calendar; rate pricing from CNBC",
+   "verify_note": "Checked against the FOMC statement and projection table",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+     "name": "Federal Reserve statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "tier": "primary",
      "primary": true,
      "paywall": false
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-     "tier": "major",
-     "primary": false,
+     "name": "Federal Reserve projections",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
     }
    ],
@@ -218,66 +221,55 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Fed+December+meeting+rate+decision"
+     "url": "https://www.reuters.com/site-search/?query=Fed+raises+rates+December+2026"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Fed+December+meeting+rate+decision"
+     "url": "https://www.ft.com/search?q=Fed+raises+rates+December+2026"
     }
    ],
    "set_links": []
   },
   {
-   "id": "nvidia-late-10q",
-   "group": "Tech & AI",
-   "headline": "Nvidia files late notice, citing weak internal controls and a board probe",
-   "when": "Fri 4 Dec notice · shares Mon 7 Dec",
-   "what": "Nvidia told the SEC it needs extra time to file its quarterly report. Its board opened an investigation on 8 November into CEO Jensen Huang's ties to a former Megaspeed executive. It is also re-checking some controlled-product shipments in Taiwan. The company lists material weaknesses in controls, including management tone. It says earlier statements were not misstated. It intends to file within the five-day extension, which ends about Wednesday.",
-   "why": "Nvidia is a small direct holding, but it leads the AI trade that many of your US and tech funds depend on. Doubts about governance can spread to other chip stocks. The filing itself, due by Wednesday, is the next point to watch.",
+   "id": "kospi-slides-pre-fed",
+   "group": "Korea",
+   "headline": "KOSPI drops 1.27% as foreigners sell and chip stocks lead losses",
+   "when": "Wed 9 Dec · Seoul close",
+   "what": "KOSPI closed at 5,260.88. Samsung Electronics fell 2.46 percent and SK hynix 3.23 percent. Foreign investors sold a net 920.65 billion won. An analyst linked the drop to profit-taking before the Fed decision and delayed Nvidia results, plus worries about returns on AI spending.",
+   "why": "Korea is 16.2 percent of your portfolio, mostly through one fund. This morning your dashboard prices SCBKEQTG at its 25 Nov NAV, and KOSPI is up about 13.4 percent since then, so the fund's next NAV should catch up with that gain, net of this drop. The dashboard refreshes again at 11:30.",
    "dir": "neg",
-   "impact": 2,
-   "exposure_pct": 14.9,
+   "impact": 3,
+   "exposure_pct": 16.2,
    "holdings": [
     {
-     "name": "ES-US500RMF",
-     "weight": 14.3
+     "name": "SCBKEQTG",
+     "weight": 13.9
     },
     {
-     "name": "SCBSEMI(A)",
-     "weight": 0.4
-    },
-    {
-     "name": "NVDA",
-     "weight": 0.2
+     "name": "EWY",
+     "weight": 2.3
     }
    ],
-   "verify": "primary",
-   "verify_note": "Checked against Nvidia's Form 12b-25 filing on SEC.gov",
+   "verify": "single",
+   "verify_note": "One outlet; index level matches the market tile",
    "sources": [
     {
-     "name": "SEC (Nvidia Form 12b-25)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "tier": "major",
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10964438",
+     "tier": "regional",
      "primary": false,
      "paywall": false
     }
    ],
    "related": [
     {
-     "label": "Market backdrop",
-     "headline": "US stocks swing but end higher",
-     "text": "The S&P 500 closed up 0.48% and the Nasdaq up 0.84% on Tuesday after a two-day tech selloff. Tesla fell again, while Microsoft and Apple rose.",
+     "label": "Also this week",
+     "headline": "Samsung agrees a record cash deal for a US cooling-equipment maker",
+     "text": "Samsung Electronics said it will buy Modexus Solutions for about 14.46 billion dollars, all cash, its biggest deal yet. Closing is expected in Q3 2027 pending approvals. The target supplies data-center operators in North America. The article gives no share-price reaction.",
      "sources": [
       {
-       "name": "Korea Times",
-       "url": "https://www.koreatimes.co.kr/world/20261209/wall-street-wobbles-under-weight-of-big-tech-following-a-two-day-sell-off?utm_source=rss",
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10964317",
        "tier": "regional",
        "primary": false,
        "paywall": false
@@ -288,41 +280,45 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Nvidia+delayed+10-Q+Huang+investigation"
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+December+2026"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Nvidia+delayed+10-Q+Huang+investigation"
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+December+2026"
     }
    ],
    "set_links": []
   },
   {
-   "id": "kospi-rebound",
-   "group": "Korea",
-   "headline": "KOSPI reverses an early slide and closes 2% higher",
-   "when": "Tue 8 Dec · Seoul close",
-   "what": "KOSPI opened down 2.11% at 5,113.64 and finished at 5,328.41, up about 2%. Institutions bought a net 308.3 billion won and companies bought 914.2 billion won, helped by more SK hynix buybacks. Foreign investors sold a net 1.06 trillion won. SK hynix rose 2.92% and Samsung Electronics 0.81%. The won weakened to 1,320.2 per dollar. Kosdaq rose 3.15%.",
-   "why": "Korea is your third-largest group, and chip makers drive the index. This morning your dashboard prices SCBKEQTG at its 25 Nov NAV. KOSPI was 11.2% higher by 7 Dec and rose another 2.0% on 8 Dec, so that move is not in your fund number yet. The dashboard refreshes at 11:30, when newer NAVs often arrive.",
-   "dir": "pos",
-   "impact": 3,
-   "exposure_pct": 16.1,
+   "id": "bitcoin-post-fed",
+   "group": "Crypto",
+   "headline": "Bitcoin slips about 3% after the Fed decision, from just above 50,000",
+   "when": "Wed 9 Dec · evening ET",
+   "what": "Bitcoin rose above 50,000 dollars on Wednesday after dipping below 41,000 on Saturday, then fell about 3 percent to 49,400 after the Fed hiked. Ether fell 3 percent to 1,470 dollars. Options markets imply a 44,000 to 50,500 range through Friday, and ETF inflows have returned.",
+   "why": "Crypto is 4.2 percent of your portfolio, with bitcoin the largest piece. Faster rate rises tend to pull money from riskier assets, and the writer names the next US inflation print as the key level-setter. Prices are very volatile this week.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 3.5,
    "holdings": [
     {
-     "name": "SCBKEQTG",
-     "weight": 13.9
+     "name": "BTC",
+     "weight": 2.0
     },
     {
-     "name": "EWY",
-     "weight": 2.2
+     "name": "BNB",
+     "weight": 0.9
+    },
+    {
+     "name": "ETH",
+     "weight": 0.6
     }
    ],
    "verify": "single",
-   "verify_note": "Single outlet; index level matches the dashboard tile",
+   "verify_note": "One outlet",
    "sources": [
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying",
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -332,113 +328,11 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+close+SK+hynix+buyback"
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+Fed+rate+hike+December+2026"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+close+SK+hynix+buyback"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "tesla-spacex-talks-end",
-   "group": "United States",
-   "headline": "Tesla and SpaceX end talks on a possible combination",
-   "when": "Mon 7 Dec · filings",
-   "what": "Tesla reported in an 8-K that special committees at both companies could not agree terms, with valuation the sticking point. Both committees have been dissolved. Tesla shares fell 10.36% on Monday and a further 2.6% on Tuesday afternoon, according to press reports. Some analysts say the talks could still return later.",
-   "why": "Tesla is about 1.3% of your portfolio. The deal hopes that supported the share price have faded for now, and the stock is also caught in the wider tech selloff.",
-   "dir": "neg",
-   "impact": 2,
-   "exposure_pct": 1.3,
-   "holdings": [
-    {
-     "name": "TSLA",
-     "weight": 1.3
-    }
-   ],
-   "verify": "primary",
-   "verify_note": "Checked against Tesla's 8-K; price moves from CNBC and Korea Times",
-   "sources": [
-    {
-     "name": "SEC (Tesla 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-     "tier": "major",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Tesla+SpaceX+merger+talks+end+valuation"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Tesla+SpaceX+merger+talks+end+valuation"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "lilly-retatrutide-buyback",
-   "group": "Healthcare",
-   "headline": "Lilly's next obesity drug beats Zepbound in a trial; board lifts dividend and buyback",
-   "when": "Mon 7 Dec",
-   "what": "Lilly reported that retatrutide produced 25.7% average weight loss at 80 weeks against 20.3% for Zepbound in a head-to-head late-stage study. It plans to file with the FDA in the first quarter of 2027. Separately, an 8-K shows a 15% dividend rise to $1.99 a share and a new $30 billion buyback, starting after about $6 billion remains from the current programme is used.",
-   "why": "Lilly is a leading holding in your two healthcare funds, which together are about 8.7% of the portfolio. A stronger pipeline and bigger capital returns support the stock. The trial numbers come from one outlet and are not yet checked in a company release.",
-   "dir": "pos",
-   "impact": 2,
-   "exposure_pct": 9.1,
-   "holdings": [
-    {
-     "name": "K-GHRMF",
-     "weight": 5.4
-    },
-    {
-     "name": "BCARERMF",
-     "weight": 3.3
-    },
-    {
-     "name": "LLY",
-     "weight": 0.4
-    }
-   ],
-   "verify": "primary",
-   "verify_note": "Dividend and buyback checked in the 8-K; trial figures from CNBC only",
-   "sources": [
-    {
-     "name": "SEC (Lilly 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    },
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/amp/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-     "tier": "major",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Lilly+retatrutide+Zepbound+head-to-head"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Lilly+retatrutide+Zepbound+head-to-head"
+     "url": "https://www.ft.com/search?q=bitcoin+Fed+rate+hike+December+2026"
     }
    ],
    "set_links": []
@@ -446,33 +340,33 @@
  ],
  "briefly": [
   {
-   "headline": "Thai no-confidence debate opens; SET little changed",
-   "text": "The opposition began a no-confidence debate and the prime minister dismissed day one as full of recycled claims. The SET closed 0.02% higher at 1,467.57 on Tuesday.",
-   "exposure_pct": 24.7,
-   "exposure_label": "Thailand",
-   "verify": "single",
-   "verify_note": "Single source",
+   "headline": "Nvidia's filing shows the CEO was reinstated after resigning in November",
+   "text": "An 8-K says Jen-Hsun Huang resigned as CEO on 11 Nov over conduct-policy violations and was later reinstated. Four executives get retention equity grants from 8 Dec. Nvidia's quarterly results are delayed with no new date in the reports I read. The 10-Q was filed on 9 Dec.",
+   "exposure_pct": 0.2,
+   "exposure_label": "United States",
+   "verify": "primary",
+   "verify_note": "Checked against the SEC 8-K",
    "sources": [
     {
-     "name": "Bangkok Post",
-     "url": "https://www.bangkokpost.com/thailand/politics/3368744/anutin-slams-debate-as-shambolic-lieriddled",
-     "tier": "regional",
-     "primary": false,
+     "name": "SEC filing (Nvidia 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
     }
    ],
    "set_links": []
   },
   {
-   "headline": "Meta changes officer status of its technology chief",
-   "text": "An 8-K says the board decided that CTO Andrew Bosworth no longer needs to be designated an executive officer for SEC rules. He stays in his role. It is an administrative change.",
+   "headline": "Meta changes how its technology chief is classified under SEC rules",
+   "text": "A filing says the board decided Andrew Bosworth no longer needs to be designated an executive officer, effective 3 Dec. He stays chief technology officer, so his role itself is unchanged.",
    "exposure_pct": 1.4,
    "exposure_label": "United States",
    "verify": "primary",
-   "verify_note": "Checked against the 8-K",
+   "verify_note": "Checked against the SEC 8-K",
    "sources": [
     {
-     "name": "SEC (Meta 8-K)",
+     "name": "SEC filing (Meta 8-K)",
      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
      "tier": "primary",
      "primary": true,
@@ -484,7 +378,7 @@
  ],
  "upcoming": [
   {
-   "dow": "Tomorrow",
+   "dow": "Today",
    "day": "10",
    "mon": "Dec",
    "date": "2026-12-10",
@@ -492,7 +386,7 @@
    "time_bkt": "02:00",
    "title": "Fed decision and new projections",
    "detail": "Wed 9 Dec, 14:00 ET",
-   "exposure_label": "United States 25.7%",
+   "exposure_label": "United States 25.6%",
    "tab": null,
    "source": {
     "name": "Federal Reserve",
@@ -519,8 +413,23 @@
  "radar": [],
  "quiet": [
   {
+   "name": "K-GHRMF",
+   "weight": 5.4,
+   "set_url": null
+  },
+  {
    "name": "K-VIETNAMRMF",
    "weight": 4.8,
+   "set_url": null
+  },
+  {
+   "name": "BFLRMF",
+   "weight": 3.5,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.3,
    "set_url": null
   },
   {
@@ -529,18 +438,48 @@
    "set_url": null
   },
   {
+   "name": "GULF",
+   "weight": 2.6,
+   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "name": "UTSB-THAIESG",
+   "weight": 2.6,
+   "set_url": null
+  },
+  {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
    "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
    "weight": 2.0,
    "set_url": null
   },
   {
-   "name": "BTC",
-   "weight": 1.9,
+   "name": "SCBTAPX(25D)",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-SME-A",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "BFRMF",
+   "weight": 1.6,
    "set_url": null
   },
   {
    "name": "UOBSG-N",
    "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "B-EQUITY",
+   "weight": 1.3,
    "set_url": null
   },
   {
@@ -554,8 +493,13 @@
    "set_url": null
   },
   {
-   "name": "BNB",
-   "weight": 0.8,
+   "name": "KF-ASET50-L",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "SCBSET-SSFX",
+   "weight": 0.9,
    "set_url": null
   },
   {
@@ -564,13 +508,18 @@
    "set_url": null
   },
   {
-   "name": "REMX",
+   "name": "B-MIXED75",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BERMF",
    "weight": 0.7,
    "set_url": null
   },
   {
-   "name": "ETH",
-   "weight": 0.6,
+   "name": "REMX",
+   "weight": 0.7,
    "set_url": null
   },
   {
@@ -583,17 +532,17 @@
  "thai_stocks": [
   {
    "symbol": "GULF",
-   "weight": 2.68,
+   "weight": 2.64,
    "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
   },
   {
    "symbol": "OSP",
-   "weight": 0.47,
+   "weight": 0.46,
    "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
   },
   {
    "symbol": "BANPU",
-   "weight": 0.42,
+   "weight": 0.43,
    "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
   },
   {
@@ -608,7 +557,7 @@
   },
   {
    "symbol": "SAWAD",
-   "weight": 0.35,
+   "weight": 0.36,
    "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
   },
   {
@@ -643,7 +592,7 @@
   },
   {
    "symbol": "BWG",
-   "weight": 0.06,
+   "weight": 0.07,
    "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
   },
   {
@@ -665,35 +614,35 @@
  "nav_lags": [
   {
    "fund": "ES-US500RMF",
-   "weight": 0.143,
+   "weight": 0.1428,
    "nav_date": "2026-11-25",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-08",
-   "proxy_move_since_nav": 0.0103
+   "proxy_last_date": "2026-12-09",
+   "proxy_move_since_nav": 0.0105
   },
   {
    "fund": "SCBKEQTG",
-   "weight": 0.1391,
+   "weight": 0.1388,
    "nav_date": "2026-11-25",
    "proxy_symbol": "^KS11",
-   "proxy_last_date": "2026-12-07",
-   "proxy_move_since_nav": 0.1121
+   "proxy_last_date": "2026-12-08",
+   "proxy_move_since_nav": 0.1343
   },
   {
    "fund": "K-USA-A(D)",
-   "weight": 0.0263,
+   "weight": 0.0262,
    "nav_date": "2026-11-25",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-08",
-   "proxy_move_since_nav": 0.0103
+   "proxy_last_date": "2026-12-09",
+   "proxy_move_since_nav": 0.0105
   },
   {
    "fund": "UOBSG-N",
    "weight": 0.0156,
    "nav_date": "2026-11-25",
    "proxy_symbol": "GC=F",
-   "proxy_last_date": "2026-12-08",
-   "proxy_move_since_nav": 0.0701
+   "proxy_last_date": "2026-12-09",
+   "proxy_move_since_nav": 0.0914
   }
  ],
  "method": {
