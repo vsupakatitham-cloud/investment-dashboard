@@ -1,0 +1,732 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2026-12-11",
+ "generated_at": "2026-12-11T05:47+07:00",
+ "window": {
+  "from": "2026-12-10T06:00+07:00",
+  "to": "2026-12-11T05:45+07:00"
+ },
+ "portfolio_as_of": "2026-12-11",
+ "read_minutes": 4,
+ "stats": {
+  "stories": 4,
+  "short_items": 3,
+  "outlets": 7,
+  "outlet_names": [
+   "Bloomberg",
+   "Bureau of Labor Statistics",
+   "CNBC",
+   "CoinDesk",
+   "Federal Reserve",
+   "Korea Herald",
+   "VnExpress"
+  ],
+  "primary_checked": 1
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,455.44",
+    "change": "▼ 0.83%",
+    "dir": "neg",
+    "asof_date": "2026-12-09",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.7
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,046.57",
+    "change": "▼ 2.91%",
+    "dir": "neg",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 17.0
+   },
+   {
+    "label": "KOSPI",
+    "value": "5,351.09",
+    "change": "▲ 1.71%",
+    "dir": "pos",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 16.1
+   },
+   {
+    "label": "USD/THB",
+    "value": "34.05",
+    "change": "▲ 0.65%",
+    "dir": "neutral",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.4
+   },
+   {
+    "label": "Nasdaq",
+    "value": "23,334.34",
+    "change": "▼ 3.03%",
+    "dir": "neg",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.0
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,672.03",
+    "change": "▲ 0.00%",
+    "dir": "pos",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 6.3
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$46,974",
+    "change": "▼ 6.85%",
+    "dir": "neg",
+    "asof_date": "2026-12-10",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.1
+   },
+   {
+    "label": "China A50",
+    "value": "12,824.20",
+    "change": "▲ 0.37%",
+    "dir": "pos",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,705",
+    "change": "▼ 2.54%",
+    "dir": "neg",
+    "asof_date": "2026-12-10",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.6
+   },
+   {
+    "label": "US 10-year",
+    "value": "4.93%",
+    "change": "▼ 1 bp",
+    "dir": "neutral",
+    "asof_date": "2026-12-10",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [
+   {
+    "label": "S&P 500 futures",
+    "change": "▼ 3.08%",
+    "dir": "neg"
+   },
+   {
+    "label": "Nasdaq-100 futures",
+    "change": "▼ 3.54%",
+    "dir": "neg"
+   }
+  ],
+  "fetched_at": "2026-12-11T05:45+07:00"
+ },
+ "top3": [
+  {
+   "lead": "The Fed raised rates and US stocks sank: the S&P 500 fell 2.9% and the Nasdaq 3.0%.",
+   "text": "The Fed lifted its rate to 4%–4.25% on Wednesday. Thursday's inflation data did not calm hopes for a pause, and AI funding worries hit tech. Futures point lower again. Your US funds are priced at 25 Nov, so this fall is not in them yet.",
+   "dir": "neg",
+   "exposure_pct": 23.7,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "AI funding fears hit chip stocks, and Nvidia flagged possible material export-control fines.",
+   "text": "A data-centre builder for Anthropic paused work for lack of financing. Nvidia's delayed quarterly report said fines tied to Taiwan deliveries could be material. Both weighed on AI shares, which your tech funds and chip stocks hold.",
+   "dir": "neg",
+   "exposure_pct": 1.2,
+   "exposure_label": "Tech & AI"
+  },
+  {
+   "lead": "Bitcoin fell 6.9% in 24 hours to about $46,970, further below the $50,000 level.",
+   "text": "Rate-hike worries and the global tech sell-off added to a drop that began last week. Crypto is about 4% of your portfolio, and bitcoin is the largest part of it.",
+   "dir": "neg",
+   "exposure_pct": 3.4,
+   "exposure_label": "Crypto"
+  }
+ ],
+ "also": [
+  "KOSPI rose 1.7% on Thursday, before Wall Street's fall",
+  "USD/THB up 0.65% to 34.05 as the dollar jumped",
+  "Healthcare funds are priced at 24-25 Nov; the sector ETF is down about 2.4% since"
+ ],
+ "stories": [
+  {
+   "id": "fed-hike-cpi-us-selloff",
+   "group": "United States",
+   "headline": "Fed raises rates a quarter point; inflation data and AI worries push US stocks sharply lower",
+   "when": "Wed 9 Dec decision · Thu 10 Dec US",
+   "what": "The Fed's rate-setting committee voted 12-0 on Wednesday to raise its target range by a quarter point to 4% to 4.25%. Its statement called activity strong and inflation elevated. On Thursday the Labor Department said November consumer prices fell 0.1% from October, helped by gasoline down 8.6%. Prices were 3.7% higher than a year earlier. Excluding food and energy they rose 0.2% on the month and 2.9% on the year. The S&P 500 closed down 2.91% at 7,046.57 and the Nasdaq down 3.03%. The US dollar had its biggest one-day jump of 2026, and S&P 500 futures were another 3.1% lower early on Friday Bangkok time.",
+   "why": "The two US index funds you hold are about 17% of your portfolio. This morning your dashboard prices ES-US500RMF and K-USA-A(D) at their 25 Nov NAV, so the S&P 500's move since then (about 1.9% lower as of Thursday's close) is not in your numbers yet. The dashboard refreshes again at 11:30. Higher US rates also tend to pressure growth stocks such as Meta and Tesla.",
+   "dir": "neg",
+   "impact": 3,
+   "exposure_pct": 23.7,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.3
+    },
+    {
+     "name": "AAPL",
+     "weight": 4.0
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.6
+    },
+    {
+     "name": "META",
+     "weight": 1.4
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.2
+    }
+   ],
+   "verify": "primary",
+   "verify_note": "Checked on the Fed statement and BLS release",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    },
+    {
+     "name": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "related": [
+    {
+     "label": "Also this morning",
+     "headline": "Korea faces pressure to keep tightening",
+     "text": "The Korea Herald reports that the Fed move widens the rate gap with Korea, so the Bank of Korea may face more pressure to keep raising its own rate.",
+     "sources": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10965709",
+       "tier": "regional",
+       "primary": false,
+       "paywall": false
+      }
+     ]
+    }
+   ],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Fed+rate+hike+December+2026+CPI+stocks"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Fed+rate+hike+December+2026+CPI+stocks"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "ai-funding-nvidia-fines",
+   "group": "Tech & AI",
+   "headline": "Data-centre financing strain and Nvidia's fine warning weigh on AI shares",
+   "when": "Wed 9 – Thu 10 Dec · US trading",
+   "what": "Nscale, a data-centre company backed by Nvidia, paused building a West Virginia site that supports Anthropic. It had not secured full financing. Separately, Nvidia filed its delayed quarterly report on Wednesday. It said fines tied to Taiwan deliveries of controlled products to one customer are reasonably possible and could be material, and that it cannot yet estimate the amount. Nvidia shares fell more than 4% on Thursday, by Bloomberg's and CNBC's counts, and the Nasdaq 100 fell about 3%.",
+   "why": "Your direct Nvidia and chip-equipment holdings are small (Nvidia is 0.16%). The larger exposure is through the AI and semiconductor funds, and through the AI stocks that sit inside the S&P 500 fund. Financing strain at builders is a risk to the AI spending that these companies depend on.",
+   "dir": "neg",
+   "impact": 2,
+   "exposure_pct": 1.6,
+   "holdings": [
+    {
+     "name": "ASP-AIEQ",
+     "weight": 0.5
+    },
+    {
+     "name": "SCBSEMI(A)",
+     "weight": 0.4
+    },
+    {
+     "name": "K-GTECHRMF",
+     "weight": 0.4
+    },
+    {
+     "name": "NVDA",
+     "weight": 0.2
+    },
+    {
+     "name": "AMAT",
+     "weight": 0.1
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "Two outlets agree; Nvidia's filing not read in full",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+     "tier": "major",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Nvidia+10-Q+export+control+fines+Taiwan"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Nvidia+10-Q+export+control+fines+Taiwan"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "bitcoin-below-50k",
+   "group": "Crypto",
+   "headline": "Bitcoin drops another 6.9% as rate and tech worries deepen a weeks-long sell-off",
+   "when": "Thu 10 Dec · 24 hours to Fri morning",
+   "what": "Bitcoin was about $46,970 early Friday, down 6.85% over 24 hours. It first fell below $50,000 on 4 Dec, after a sharp drop on 3 Dec. CoinDesk reported that it dipped under $50,000 again after the Fed's decision on Wednesday. Your dashboard shows Ether down about 2.9% and BNB down about 2.7% in the same period.",
+   "why": "Crypto is about 4.1% of your portfolio, with bitcoin the biggest part at 1.9%. Crypto has been trading with tech shares and rate expectations this week, so another Wall Street fall on Thursday night leaves it exposed today.",
+   "dir": "neg",
+   "impact": 2,
+   "exposure_pct": 3.5,
+   "holdings": [
+    {
+     "name": "BTC",
+     "weight": 1.9
+    },
+    {
+     "name": "BNB",
+     "weight": 0.8
+    },
+    {
+     "name": "ETH",
+     "weight": 0.6
+    },
+    {
+     "name": "ARB",
+     "weight": 0.1
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "CNBC and CoinDesk agree; latest price from dashboard",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "tier": "major",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+below+50000+December+2026"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=bitcoin+below+50000+December+2026"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "kospi-rises-before-us-fall",
+   "group": "Korea",
+   "headline": "Seoul stocks rise 1.7% on chip strength, but the US fall came after the close",
+   "when": "Thu 10 Dec · Seoul close",
+   "what": "The KOSPI closed up 1.71% at 5,351.09. Samsung Electronics gained 2.47% and SK hynix 3.17%. Seoul traded after the Fed decision but before Thursday's US sell-off. Korea Herald linked the rise to eased worries about the Fed and AI, helped by Nvidia filing its report and a strong Broadcom result. The won ended at 1,321.2 per dollar.",
+   "why": "Korea is about 16% of your portfolio. This morning your dashboard prices SCBKEQTG at its 25 Nov NAV, and the KOSPI is about 12% higher than then (as of 9 Dec), so your fund's real value is likely well ahead of that figure. Asian markets were expected to open lower today after the US fall, a risk for the chip stocks that drive Korea.",
+   "dir": "watch",
+   "impact": 3,
+   "exposure_pct": 16.1,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 13.9
+    },
+    {
+     "name": "EWY",
+     "weight": 2.2
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Market data from feed; reason from one outlet",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10965845",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+December+10+2026"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+December+10+2026"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [
+  {
+   "headline": "Baht weaker as the dollar jumps",
+   "text": "USD/THB rose 0.65% to 34.05 after the dollar's biggest one-day gain this year. The SET figure on the dashboard (1,455.44, down 0.83%) is the 9 Dec close; I could not confirm a 10 Dec close. Thai stocks and funds make up about 25% of your portfolio.",
+   "exposure_pct": 24.7,
+   "exposure_label": "Thailand",
+   "verify": "single",
+   "verify_note": "Single outlet; index and FX from dashboard feed",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Gold falls 2.5% with the dollar's jump",
+   "text": "Gold futures ended at $3,705, down 2.54%. Your gold fund UOBSG-N is priced at its 25 Nov NAV this morning, and gold is about 4.8% higher than then, so the fund is likely ahead of the figure shown.",
+   "exposure_pct": 1.6,
+   "exposure_label": "Gold & metals",
+   "verify": "single",
+   "verify_note": "Price from the dashboard feed; reason is inferred",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Vietnam's index flat; dong little changed",
+   "text": "The VN-Index closed at 1,672.03, almost unchanged on Thursday. VnExpress said the dollar slipped 0.04% against the dong after the Fed's hike. Vietnam is about 6% of your portfolio.",
+   "exposure_pct": 6.3,
+   "exposure_label": "Vietnam",
+   "verify": "single",
+   "verify_note": "Single outlet",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-inches-down-0-04-against-dong-5154577.html",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "upcoming": [
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": "Late Dec",
+   "time_bkt": "",
+   "title": "Last chance for 2026 RMF and Thai ESG purchases",
+   "detail": "Cut-off dates vary by fund house",
+   "exposure_label": "See Tax & Lots",
+   "tab": "Tax & Lots",
+   "source": null
+  }
+ ],
+ "radar": [
+  {
+   "topic": "Anthropic IPO",
+   "text": "No IPO news today. Bloomberg reports Nscale paused a data centre built for Anthropic over funding strains. It is one of the AI-financing worries behind Thursday's tech sell-off.",
+   "notes": [
+    "AI Stocks — Anthropic IPO Scenarios (28 Oct 2026)",
+    "Anthropic IPO vs SpaceX (28 Oct 2026)"
+   ],
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ]
+  }
+ ],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.4,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.3,
+   "set_url": null
+  },
+  {
+   "name": "K-CHX",
+   "weight": 2.8,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-JHC",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 62,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.66,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.46,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.43,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.39,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.36,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.24,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.24,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.22,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.21,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.07,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1434,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-10",
+   "proxy_move_since_nav": -0.019
+  },
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1394,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-12-09",
+   "proxy_move_since_nav": 0.1199
+  },
+  {
+   "fund": "K-GHRMF",
+   "weight": 0.0544,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-10",
+   "proxy_move_since_nav": -0.024
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.0331,
+   "nav_date": "2026-11-24",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-10",
+   "proxy_move_since_nav": -0.0249
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0263,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-10",
+   "proxy_move_since_nav": -0.019
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0157,
+   "nav_date": "2026-11-25",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-12-10",
+   "proxy_move_since_nav": 0.048
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}
