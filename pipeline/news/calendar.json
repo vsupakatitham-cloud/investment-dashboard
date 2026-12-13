@@ -172,6 +172,20 @@
     "name": "Federal Reserve",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "time_bkt": "00:00",
+   "title": "MPWR dividend record date",
+   "detail": "$2.00 per share, paid 15 Jan",
+   "holdings": [
+    "MPWR"
+   ],
+   "kind": "dividend",
+   "source": {
+    "name": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm"
+   }
   }
  ]
 }

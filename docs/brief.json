@@ -1,25 +1,26 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-13",
- "generated_at": "2026-12-13T05:47+07:00",
+ "edition_date": "2026-12-14",
+ "generated_at": "2026-12-14T05:47+07:00",
  "window": {
-  "from": "2026-12-12T06:00+07:00",
-  "to": "2026-12-13T05:46+07:00"
+  "from": "2026-12-11T06:00+07:00",
+  "to": "2026-12-14T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-13",
+ "portfolio_as_of": "2026-12-14",
  "read_minutes": 3,
  "stats": {
   "stories": 4,
   "short_items": 2,
-  "outlets": 6,
+  "outlets": 7,
   "outlet_names": [
    "CNBC",
+   "CoinDesk",
    "Federal Reserve",
+   "Korea Herald",
    "Korea Times",
-   "SET",
-   "STAT",
-   "The Block"
+   "SEC EDGAR",
+   "SET"
   ],
   "primary_checked": 2
  },
@@ -60,7 +61,7 @@
     "value": "33.90",
     "change": "▼ 0.44%",
     "dir": "neutral",
-    "asof_date": "2026-12-11",
+    "asof_date": "2026-12-13",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
     "exposure_pct": 13.1
@@ -87,10 +88,10 @@
    },
    {
     "label": "Bitcoin",
-    "value": "$48,058",
-    "change": "▲ 2.39%",
+    "value": "$47,792",
+    "change": "▲ 0.40%",
     "dir": "pos",
-    "asof_date": "2026-12-12",
+    "asof_date": "2026-12-13",
     "window": "24h",
     "exposure_label": "Your crypto",
     "exposure_pct": 4.0
@@ -103,13 +104,13 @@
     "asof_date": "2026-12-11",
     "window": "close",
     "exposure_label": "Your China",
-    "exposure_pct": 3.5
+    "exposure_pct": 3.6
    },
    {
     "label": "Gold",
     "value": "$3,744",
-    "change": "▼ 0.06%",
-    "dir": "neg",
+    "change": "—",
+    "dir": "neutral",
     "asof_date": "2026-12-11",
     "window": "24h",
     "exposure_label": "Your gold",
@@ -126,56 +127,45 @@
     "exposure_pct": null
    }
   ],
-  "early": [
-   {
-    "label": "S&P 500 futures",
-    "change": "▲ 0.22%",
-    "dir": "pos"
-   },
-   {
-    "label": "Nasdaq-100 futures",
-    "change": "▲ 1.18%",
-    "dir": "pos"
-   }
-  ],
-  "fetched_at": "2026-12-13T05:46+07:00"
+  "early": [],
+  "fetched_at": "2026-12-14T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "Korea's KOSPI fell 5.36% on Friday, its worst day in this run of news.",
-   "text": "Chip shares led the drop: SK hynix lost 8.12% and Samsung Electronics 5.89%. Your Korea fund SCBKEQTG is still priced at its 8 Dec NAV, so the dashboard does not show this yet.",
+   "lead": "Korea's KOSPI fell 5.36% on Friday as the US sell-off spread to Asia.",
+   "text": "Samsung lost 5.89% and SK hynix 8.12%. Your Korea fund is priced at 8 Dec, so this drop is not yet in its number.",
    "dir": "neg",
    "exposure_pct": 17.3,
    "exposure_label": "Korea"
   },
   {
-   "lead": "The Fed raised rates a quarter point on 9 Dec and pencilled in more hikes for 2027.",
-   "text": "The target range is now 4% to 4.25%. Higher rates and worry over how AI projects get paid for hit US shares on Thursday, then they steadied on Friday.",
+   "lead": "The Fed raised rates a quarter point and its projections point to more.",
+   "text": "The target range is now 4 to 4.25%. Wall Street fell about 3% on Thursday on AI-financing worries, then steadied on Friday.",
    "dir": "neg",
-   "exposure_pct": 16.7,
+   "exposure_pct": 23.2,
    "exposure_label": "United States"
   },
   {
-   "lead": "Thai shares slipped 1.33% on Friday as Asian tech sold off.",
-   "text": "The SET closed at 1,436.03. Most of your Thai funds are priced at 9 Dec NAVs, so Friday's fall is not in those numbers yet.",
+   "lead": "Thai stocks slid 1.33% on Friday, following the regional sell-off.",
+   "text": "The SET closed at 1,436.03. Your Thai funds are priced at 9 Dec, so they have not caught up yet.",
    "dir": "neg",
    "exposure_pct": 24.4,
    "exposure_label": "Thailand"
   }
  ],
  "also": [
-  "Bitcoin about $48,000, up 2.4% in 24 hours",
-  "Oil fell on Iran de-escalation hopes",
-  "US spot bitcoin funds took in $571 million last week"
+  "Bitcoin about $47,800, up 0.4% in 24 hours",
+  "US 10-year yield 4.88%, down 5 bp on Friday",
+  "Baht stronger at 33.90 per dollar"
  ],
  "stories": [
   {
-   "id": "kospi-chip-rout",
+   "id": "kospi-sell-off",
    "group": "Korea",
-   "headline": "Seoul stocks drop more than 5% as the Wall Street sell-off reaches Korean chipmakers",
+   "headline": "KOSPI drops more than 5% as chip stocks lead a broad sell-off",
    "when": "Fri 11 Dec · Seoul close",
-   "what": "The KOSPI closed at 5,064.32, down 286.77 points or 5.36%. The exchange paused program selling for a time just minutes after the open. SK hynix fell 8.12% and Samsung Electronics 5.89%. The KOSDAQ fell 3.53% to 707.88. The won weakened to 1,327.7 per dollar. Analysts pointed to doubts over how AI projects will be financed and to the chance of more US rate hikes.",
-   "why": "Korea is 17.3% of your portfolio, mostly through SCBKEQTG, which is heavy in the same chip names. The dashboard prices that fund at its 8 Dec NAV, and the KOSPI has fallen about 5.0% since then. Expect the next NAV update to show a large drop. EWY trades in US hours and may reflect part of it first.",
+   "what": "The KOSPI closed at 5,064.32, down 5.36%, after opening almost 4% lower. The exchange paused program selling with a sell-side sidecar about seven minutes after the open. Samsung Electronics fell 5.89% and SK hynix 8.12%. The Kosdaq lost 3.53%. The won weakened to 1,327.7 per dollar.",
+   "why": "Korea is about 17% of your portfolio and SCBKEQTG alone is 15%. The fund is priced at its 8 Dec NAV, and the KOSPI is down about 5% since then, so most of this fall is not yet in the dashboard. A refresh at 11:30 may bring a newer NAV.",
    "dir": "neg",
    "impact": 3,
    "exposure_pct": 17.3,
@@ -190,7 +180,7 @@
     }
    ],
    "verify": "single",
-   "verify_note": "One outlet read in full; the KOSPI close matches the dashboard tile",
+   "verify_note": "Korea Times report; market tile matches",
    "sources": [
     {
      "name": "The Korea Times",
@@ -200,29 +190,44 @@
      "paywall": false
     }
    ],
-   "related": [],
+   "related": [
+    {
+     "label": "Won and retail investors",
+     "headline": "Strong won and falling US stocks hurt Korean retail investors",
+     "text": "The won has strengthened about 14.6% since 1 July to 1,327.7 per dollar. Korean investors held a record $163.77 billion of US stocks on 10 Dec, so the US fall and a firmer won both cut their returns.",
+     "sources": [
+      {
+       "name": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10967852",
+       "tier": "regional",
+       "primary": false,
+       "paywall": false
+      }
+     ]
+    }
+   ],
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+plunges+SK+hynix+Samsung"
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+sell-off"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+plunges+SK+hynix+Samsung"
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+sell-off"
     }
    ],
    "set_links": []
   },
   {
-   "id": "fed-hike-dec-2026",
+   "id": "fed-hike-ai-financing",
    "group": "United States",
-   "headline": "Fed lifts rates by a quarter point and signals two more increases in 2027",
+   "headline": "Fed lifts rates to 4–4.25% as AI funding worries hit US shares",
    "when": "Wed 9 Dec · 14:00 ET",
-   "what": "The Federal Open Market Committee raised its target range to 4% to 4.25% in a unanimous 12-0 vote. Its statement says inflation remains elevated and that the move should help bring it back to 2%. CNBC reports that officials' projections point to two more hikes next year, and that November CPI ran at 3.7% from a year earlier.",
-   "why": "US large caps are about 25% of your portfolio. Higher rates press on share valuations, and they lift the dollar, which moves the baht value of your US holdings. Both US funds are priced at 8 Dec NAVs, before Thursday's drop, so the S&P 500's 2.6% fall since then is not in your numbers yet.",
+   "what": "The Fed's committee voted 12-0 to raise its target range by a quarter point to 4 to 4.25%. Its statement calls activity strong and inflation elevated. Media reports say officials see at least two more rises in 2027. On Thursday the S&P 500 fell about 3% after Nscale halted work on a data-centre site while it seeks funding. The S&P 500 then rose 0.28% on Friday but finished the week down about 3.2%.",
+   "why": "US holdings are about 25% of your portfolio. Your two US funds are priced at 8 Dec, and the S&P 500 is about 2.6% lower since then, so the dashboard is behind. Higher rates and funding stress weigh most on large technology holdings such as Apple, Meta and Tesla.",
    "dir": "neg",
    "impact": 3,
-   "exposure_pct": 22.1,
+   "exposure_pct": 23.2,
    "holdings": [
     {
      "name": "ES-US500RMF",
@@ -239,10 +244,14 @@
     {
      "name": "META",
      "weight": 1.5
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.2
     }
    ],
    "verify": "primary",
-   "verify_note": "Rate and vote checked against the Fed's own statement",
+   "verify_note": "Rate checked against the Fed statement; moves from CNBC",
    "sources": [
     {
      "name": "Federal Reserve",
@@ -253,7 +262,7 @@
     },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+     "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
      "tier": "major",
      "primary": false,
      "paywall": false
@@ -263,83 +272,48 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Fed+raises+rates+2027+hikes"
+     "url": "https://www.reuters.com/site-search/?query=Fed+rate+hike+AI+financing+stocks"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Fed+raises+rates+2027+hikes"
+     "url": "https://www.ft.com/search?q=Fed+rate+hike+AI+financing+stocks"
     }
    ],
    "set_links": []
   },
   {
-   "id": "us-ai-financing-selloff",
-   "group": "United States",
-   "headline": "AI funding worries drive a sharp US sell-off, then a partial rebound on Friday",
-   "when": "Thu 10 Dec – Fri 11 Dec · New York",
-   "what": "On Thursday the S&P 500 fell about 2.9%. Nvidia-backed Nscale paused building a data center campus tied to Anthropic while it seeks funding, and Nvidia fell about 5%. On Friday the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% to 23,587.96, led by Meta and Micron, each up around 6%. The Dow slipped 0.31%. The S&P 500 and Dow each lost more than 3% for the week.",
-   "why": "Your US funds track the S&P 500, which has lost about 2.6% since their 8 Dec NAV. Meta is 1.5% of the portfolio and gained on Friday. The Nasdaq's weekly loss is smaller than the S&P's. Worry over AI financing is also what hit Korean and Taiwan chip shares.",
+   "id": "set-slides",
+   "group": "Thailand",
+   "headline": "Thai stocks fall 1.33% on Friday",
+   "when": "Fri 11 Dec · SET close",
+   "what": "The SET index closed at 1,436.03, down 19.41 points, on about 53.8 billion baht of trading. The fall followed the sell-off in Korea and the US. The baht strengthened to 33.90 per dollar.",
+   "why": "Thailand is about 24% of your portfolio. Most Thai funds are priced at 9 Dec, so Friday's fall is not in their NAVs yet. A stronger baht also trims the baht value of your US dollar holdings.",
    "dir": "neg",
-   "impact": 3,
-   "exposure_pct": 18.3,
+   "impact": 2,
+   "exposure_pct": 8.9,
    "holdings": [
     {
-     "name": "ES-US500RMF",
-     "weight": 14.0
+     "name": "BFLRMF",
+     "weight": 3.5
     },
     {
-     "name": "K-USA-A(D)",
-     "weight": 2.7
+     "name": "GULF",
+     "weight": 2.6
     },
     {
-     "name": "META",
-     "weight": 1.5
+     "name": "UTSB-THAIESG",
+     "weight": 2.5
     },
     {
-     "name": "NVDA",
-     "weight": 0.2
+     "name": "BBL",
+     "weight": 0.4
     }
    ],
    "verify": "single",
-   "verify_note": "One outlet read in full; index closes match the dashboard tiles",
+   "verify_note": "SET index page; market tile matches",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-     "tier": "major",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Nscale+pauses+data+center+Anthropic+stocks"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Nscale+pauses+data+center+Anthropic+stocks"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "set-slips-friday",
-   "group": "Thailand",
-   "headline": "Thai SET index closes 1.33% lower on Friday",
-   "when": "Fri 11 Dec · Bangkok close",
-   "what": "The SET closed at 1,436.03, down 19.41 points or 1.33%, per the exchange. Turnover was about 53.8 billion baht. The baht firmed 0.44% against the dollar to 33.90 in the market data used by this dashboard.",
-   "why": "Thailand is 24.4% of your portfolio, mostly funds. Those funds are priced at 9 Dec NAVs, so Friday's fall is not in them. The dashboard refreshes again at 11:30 this morning and newer NAVs often arrive then. A stronger baht trims the baht value of your dollar holdings.",
-   "dir": "neg",
-   "impact": 2,
-   "exposure_pct": 24.4,
-   "holdings": [],
-   "verify": "primary",
-   "verify_note": "Index close checked on the exchange's own page",
-   "sources": [
-    {
-     "name": "Stock Exchange of Thailand",
+     "name": "SET",
      "url": "https://www.set.or.th/en/market/index/set/overview",
      "tier": "primary",
      "primary": true,
@@ -350,11 +324,68 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=SET+index+Thai+stocks"
+     "url": "https://www.reuters.com/site-search/?query=SET+index+Thailand+stocks"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=SET+index+Thai+stocks"
+     "url": "https://www.ft.com/search?q=SET+index+Thailand+stocks"
+    }
+   ],
+   "set_links": [
+    {
+     "symbol": "GULF",
+     "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+    },
+    {
+     "symbol": "BBL",
+     "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+    }
+   ]
+  },
+  {
+   "id": "lilly-buyback",
+   "group": "Healthcare",
+   "headline": "Lilly plans a $30 billion buyback and a higher dividend",
+   "when": "Mon 7 Dec · Boston",
+   "what": "At its investor day Lilly announced a new $30 billion share repurchase authorisation and a 15% dividend increase. It gave no new long-term targets or guidance changes. Shares dipped slightly that day.",
+   "why": "Lilly is a small direct holding at 0.4%, but it is a large position in global healthcare funds. Your two healthcare funds are priced at 4 and 8 Dec, and the healthcare proxy is down about 3% since.",
+   "dir": "neutral",
+   "impact": 1,
+   "exposure_pct": 9.1,
+   "holdings": [
+    {
+     "name": "K-GHRMF",
+     "weight": 5.4
+    },
+    {
+     "name": "BCARERMF",
+     "weight": 3.3
+    },
+    {
+     "name": "LLY",
+     "weight": 0.4
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One outlet; no Lilly release read",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+     "tier": "major",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Eli+Lilly+buyback+dividend"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Eli+Lilly+buyback+dividend"
     }
    ],
    "set_links": []
@@ -362,16 +393,16 @@
  ],
  "briefly": [
   {
-   "headline": "Bitcoin ETFs end six weeks of outflows, but Friday saw money leave",
-   "text": "US spot bitcoin funds took in about $571 million last week, after six weeks of outflows. They lost $197 million on Friday. Total assets are $54.5 billion, the lowest since September 2024. Bitcoin traded near $47,800 on Saturday.",
-   "exposure_pct": 1.9,
+   "headline": "Bitcoin steadies near $47,800 after a rough week",
+   "text": "Bitcoin fell to about $40,800 on 5–6 Dec, its weakest since January 2024, then recovered. It slipped after the Fed's decision. The tile now shows $47,792.",
+   "exposure_pct": 3.3,
    "exposure_label": "Crypto",
    "verify": "single",
-   "verify_note": "Single source",
+   "verify_note": "CoinDesk reports; no weekend price source read",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -380,18 +411,18 @@
    "set_links": []
   },
   {
-   "headline": "US stopgap funding bill leaves out the bigger health package",
-   "text": "The Senate passed a short-term funding bill that extends some Medicare programs and doctor pay for three months. House Republicans plan a separate vote on the larger health bill next week, and its fate is unclear.",
-   "exposure_pct": 9.0,
-   "exposure_label": "Healthcare",
-   "verify": "single",
-   "verify_note": "Single source; only the opening of a paywalled article was readable",
+   "headline": "Monolithic Power declares a $2.00 quarterly dividend",
+   "text": "The company filed an 8-K on 10 Dec. The dividend is payable on 15 Jan 2027 to holders of record on 31 Dec 2026.",
+   "exposure_pct": 0.2,
+   "exposure_label": "United States",
+   "verify": "primary",
+   "verify_note": "Checked against the SEC filing",
    "sources": [
     {
-     "name": "STAT",
-     "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
-     "tier": "regional",
-     "primary": false,
+     "name": "SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
     }
    ],
@@ -399,6 +430,25 @@
   }
  ],
  "upcoming": [
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": null,
+   "time_bkt": "00:00",
+   "title": "MPWR dividend record date",
+   "detail": "$2.00 per share, paid 15 Jan",
+   "exposure_label": "MPWR 0.2%",
+   "tab": null,
+   "source": {
+    "name": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
   {
    "dow": "Thu",
    "day": "31",
@@ -441,18 +491,8 @@
    "set_url": null
   },
   {
-   "name": "TSLA",
-   "weight": 1.2,
-   "set_url": null
-  },
-  {
    "name": "LionGlobal Vietnam Fund Class A (SGD)",
    "weight": 1.1,
-   "set_url": null
-  },
-  {
-   "name": "BNB",
-   "weight": 0.8,
    "set_url": null
   },
   {
@@ -462,11 +502,6 @@
   },
   {
    "name": "REMX",
-   "weight": 0.6,
-   "set_url": null
-  },
-  {
-   "name": "ETH",
    "weight": 0.6,
    "set_url": null
   },
