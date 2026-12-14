@@ -174,6 +174,20 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "time_bkt": "",
+   "title": "Micron quarterly results",
+   "detail": "Memory read-through for SK hynix",
+   "holdings": [
+    "SCBKEQTG"
+   ],
+   "kind": "earnings",
+   "source": {
+    "name": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261215/wall-street-claws-back-more-of-last-weeks-sell-off-as-ai-related-stocks-climb"
+   }
+  },
+  {
    "date": "2026-12-31",
    "time_bkt": "00:00",
    "title": "MPWR dividend record date",
