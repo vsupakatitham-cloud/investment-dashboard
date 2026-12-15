@@ -188,6 +188,19 @@
    }
   },
   {
+   "date": "2026-12-23",
+   "time_bkt": "",
+   "title": "Bank of Thailand policy meeting",
+   "detail": "Last of 2026; ttb expects a hold at 1.00%",
+   "holdings": [],
+   "group": "Thailand",
+   "kind": "policy",
+   "source": {
+    "name": "Nation Thailand",
+    "url": "https://www.nationthailand.com/business/economy/40074657"
+   }
+  },
+  {
    "date": "2026-12-31",
    "time_bkt": "00:00",
    "title": "MPWR dividend record date",
