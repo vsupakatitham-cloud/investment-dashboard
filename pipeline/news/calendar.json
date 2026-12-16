@@ -188,6 +188,21 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "time_bkt": "",
+   "title": "EU governments vote on 'Made in Europe' rules",
+   "detail": "Draft drops Japan and South Korea",
+   "holdings": [
+    "SCBKEQTG",
+    "EWY"
+   ],
+   "kind": "policy",
+   "source": {
+    "name": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea"
+   }
+  },
+  {
    "date": "2026-12-23",
    "time_bkt": "",
    "title": "Bank of Thailand policy meeting",
