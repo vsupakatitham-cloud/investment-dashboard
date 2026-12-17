@@ -1,24 +1,23 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-17",
- "generated_at": "2026-12-17T05:47+07:00",
+ "edition_date": "2026-12-18",
+ "generated_at": "2026-12-18T05:48+07:00",
  "window": {
-  "from": "2026-12-16T06:00+07:00",
-  "to": "2026-12-17T05:46+07:00"
+  "from": "2026-12-17T06:00+07:00",
+  "to": "2026-12-18T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-17",
- "read_minutes": 3,
+ "portfolio_as_of": "2026-12-18",
+ "read_minutes": 4,
  "stats": {
-  "stories": 3,
+  "stories": 5,
   "short_items": 2,
-  "outlets": 5,
+  "outlets": 4,
   "outlet_names": [
    "Bloomberg",
-   "CoinDesk",
-   "Federal Reserve",
    "Korea Herald",
-   "Korea Times"
+   "Korea Times",
+   "The Block"
   ],
   "primary_checked": 0
  },
@@ -26,100 +25,100 @@
   "tiles": [
    {
     "label": "SET",
-    "value": "1,441.49",
-    "change": "▼ 0.62%",
+    "value": "1,439.80",
+    "change": "▼ 0.12%",
     "dir": "neg",
-    "asof_date": "2026-12-15",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.8
+    "exposure_pct": 24.6
    },
    {
     "label": "KOSPI",
-    "value": "5,039.69",
-    "change": "▲ 0.59%",
+    "value": "5,153.66",
+    "change": "▲ 2.26%",
     "dir": "pos",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your Korea",
     "exposure_pct": 16.9
    },
    {
     "label": "S&P 500",
-    "value": "6,974.08",
-    "change": "▲ 1.17%",
+    "value": "7,196.60",
+    "change": "▲ 3.19%",
     "dir": "pos",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your US large cap",
-    "exposure_pct": 16.6
+    "exposure_pct": 16.5
    },
    {
     "label": "USD/THB",
-    "value": "33.98",
-    "change": "▲ 0.12%",
+    "value": "34.05",
+    "change": "▲ 0.21%",
     "dir": "neutral",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
-    "exposure_pct": 12.9
+    "exposure_pct": 13.2
    },
    {
     "label": "Nasdaq",
-    "value": "23,448.50",
-    "change": "▲ 1.48%",
+    "value": "24,420.18",
+    "change": "▲ 4.14%",
     "dir": "pos",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your US stocks",
-    "exposure_pct": 8.8
+    "exposure_pct": 9.0
    },
    {
     "label": "VN-Index",
-    "value": "1,657.60",
-    "change": "▼ 0.10%",
+    "value": "1,648.63",
+    "change": "▼ 0.54%",
     "dir": "neg",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your Vietnam",
     "exposure_pct": 6.2
    },
    {
     "label": "Bitcoin",
-    "value": "$44,037",
-    "change": "▼ 0.46%",
-    "dir": "neg",
-    "asof_date": "2026-12-16",
+    "value": "$45,708",
+    "change": "▲ 3.92%",
+    "dir": "pos",
+    "asof_date": "2026-12-17",
     "window": "24h",
     "exposure_label": "Your crypto",
-    "exposure_pct": 3.8
+    "exposure_pct": 3.9
    },
    {
     "label": "China A50",
-    "value": "12,735.71",
-    "change": "▲ 0.27%",
+    "value": "12,758.76",
+    "change": "▲ 0.18%",
     "dir": "pos",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Your China",
     "exposure_pct": 3.6
    },
    {
     "label": "Gold",
-    "value": "$3,676",
-    "change": "▼ 1.65%",
-    "dir": "neg",
-    "asof_date": "2026-12-16",
+    "value": "$3,714",
+    "change": "▲ 2.07%",
+    "dir": "pos",
+    "asof_date": "2026-12-17",
     "window": "24h",
     "exposure_label": "Your gold",
     "exposure_pct": 1.9
    },
    {
     "label": "US 10-year",
-    "value": "4.89%",
-    "change": "▲ 6 bp",
+    "value": "4.97%",
+    "change": "▲ 8 bp",
     "dir": "neutral",
-    "asof_date": "2026-12-16",
+    "asof_date": "2026-12-17",
     "window": "close",
     "exposure_label": "Rates",
     "exposure_pct": null
@@ -128,56 +127,116 @@
   "early": [
    {
     "label": "S&P 500 futures",
-    "change": "▲ 1.17%",
+    "change": "▲ 3.05%",
     "dir": "pos"
    },
    {
     "label": "Nasdaq-100 futures",
-    "change": "▲ 2.11%",
+    "change": "▲ 3.86%",
     "dir": "pos"
    }
   ],
-  "fetched_at": "2026-12-17T05:46+07:00"
+  "fetched_at": "2026-12-18T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "US stocks rebounded on Wednesday, led by chipmakers.",
-   "text": "The S&P 500 rose 1.17% to 6,974.08 and the Nasdaq 1.48%. ES-US500RMF is still priced at its 11 Dec NAV, and the S&P 500 is 1.3% lower than it was then.",
+   "lead": "Wall Street had one of its best days of 2026, led by Nvidia and other AI stocks.",
+   "text": "The S&P 500 closed up 3.19% and the Nasdaq 4.14%. Your US funds are priced at 11 Dec this morning, so the S&P 500 is up about 1.85% since their last NAV.",
    "dir": "pos",
+   "exposure_pct": 16.6,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Two Fed officials point to more rate rises, and the 10-year yield rose to 4.97%.",
+   "text": "Cleveland's Hammack expects a few more hikes in 2027. Chicago's Goolsbee ties the path to how fast inflation cools. Higher yields are the main risk to the AI rally.",
+   "dir": "watch",
    "exposure_pct": 16.5,
    "exposure_label": "United States"
   },
   {
-   "lead": "Korea held 5,000 after a sharp dip, but foreigners sold.",
-   "text": "The KOSPI closed at 5,039.69, up 0.59%, after touching 4,862.12. Foreign investors sold a net ₩941.8 billion. SCBKEQTG is still priced at its 11 Dec NAV.",
-   "dir": "watch",
+   "lead": "Seoul followed the AI rebound: KOSPI closed up 2.26%, with Samsung and SK hynix higher.",
+   "text": "This is your second-largest equity theme. SCBKEQTG is still priced at its 11 Dec NAV this morning, so Thursday's gain is not in your numbers yet.",
+   "dir": "pos",
    "exposure_pct": 16.9,
    "exposure_label": "Korea"
-  },
-  {
-   "lead": "Bitcoin dipped under $43,000 as the dollar strengthened.",
-   "text": "It later recovered to about $44,000. The dollar index hit a new high for this cycle, and Fed rate-hike expectations weigh on risk assets.",
-   "dir": "neg",
-   "exposure_pct": 3.4,
-   "exposure_label": "Crypto"
   }
  ],
  "also": [
-  "Micron reports results today; memory read-through for SK hynix",
-  "Bank of Thailand meets on 23 Dec",
-  "Gold fell 1.65% to $3,676"
+  "SET slipped 0.12% to 1,439.80; VN-Index fell 0.54%",
+  "Gold rose 2.07% to $3,714 an ounce",
+  "Bank of Thailand meets 23 Dec; ttb expects no change"
  ],
  "stories": [
   {
-   "id": "us-chip-rebound",
+   "id": "us-ai-rally",
    "group": "United States",
-   "headline": "Wall Street rebounds as chip stocks rally on hopes of easier US-China chip trade",
-   "when": "Wed 16 Dec · New York session",
-   "what": "The S&P 500 closed up 1.17% at 6,974.08 and the Nasdaq rose 1.48% to 23,448.50. Early in the session stocks had slid after a preliminary S&P Global survey showed US business activity growth at a nine-month low, with factory activity shrinking. Chip shares then led a recovery after reports that the US and China agreed to cooperate on semiconductors. Mid-session, Micron was up 5.7% and AMD 5.6%. The 10-year Treasury yield rose to about 4.89%.",
-   "why": "The US is your largest exposure through ES-US500RMF and K-USA-A(D). Both funds are priced at their 11 Dec NAV, and the S&P 500 is about 1.3% lower than at that date, so this morning's dashboard value is ahead of the market's current level. The dashboard refreshes again at 11:30, when newer NAVs usually arrive. The chip rally also touches your semiconductor holdings, such as NVDA and AMAT.",
+   "headline": "US stocks jump as AI shares rebound from a sharp sell-off",
+   "when": "Thu 17 Dec · US session",
+   "what": "The S&P 500 closed at 7,196.60, up 3.19%. The Nasdaq rose 4.14% to 24,420.18. Midday, Nvidia was up 10.6% and was the biggest single lift to the S&P 500. Oracle beat forecasts and Jabil guided to a 92% rise in AI-related revenue. Senators also questioned the Commerce Secretary on how advanced Nvidia chips reached China. Midday gains in the report were smaller than the final close.",
+   "why": "Your US exposure is mostly the S&P 500 funds, so a move like this lifts the largest single theme in the portfolio. ES-US500RMF and K-USA-A(D) are priced at 11 Dec this morning; the S&P 500 is up about 1.85% since then. The dashboard refreshes again at 11:30. The rally follows a steep AI sell-off, and the S&P 500 was still about 8% under its October record at midday.",
    "dir": "pos",
    "impact": 3,
-   "exposure_pct": 18.1,
+   "exposure_pct": 23.3,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 13.9
+    },
+    {
+     "name": "AAPL",
+     "weight": 3.8
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.6
+    },
+    {
+     "name": "META",
+     "weight": 1.5
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.3
+    },
+    {
+     "name": "NVDA",
+     "weight": 0.2
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Market close from the dashboard tiles; company detail from one outlet",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Wall+Street+S%26P+500+Nvidia+AI+stocks+rally"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Wall+Street+S%26P+500+Nvidia+AI+stocks+rally"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "fed-yields",
+   "group": "United States",
+   "headline": "Fed speakers lean toward more rate rises; 10-year yield reaches 4.97%",
+   "when": "Thu 17 Dec · US session",
+   "what": "Cleveland Fed President Hammack said policymakers will likely need to raise rates a few more times next year to cool inflation. Chicago Fed President Goolsbee said future moves depend on whether inflation keeps cooling. The 10-year Treasury yield rose to 4.97% from 4.90%. Weekly jobless claims fell back to very low levels. The European Central Bank raised rates, while the Bank of England left its rate unchanged.",
+   "why": "Higher yields are the main thing that could cut short the AI-led rally, because they raise the discount on growth stocks. They matter most for your two US index funds and for single stocks such as Apple, Meta and Tesla.",
+   "dir": "watch",
+   "impact": 3,
+   "exposure_pct": 16.5,
    "holdings": [
     {
      "name": "ES-US500RMF",
@@ -186,26 +245,21 @@
     {
      "name": "K-USA-A(D)",
      "weight": 2.6
-    },
-    {
-     "name": "TSLA",
-     "weight": 1.2
-    },
-    {
-     "name": "NVDA",
-     "weight": 0.2
-    },
-    {
-     "name": "AMAT",
-     "weight": 0.1
     }
    ],
-   "verify": "single",
-   "verify_note": "One outlet for the session detail; index closes from market data",
+   "verify": "multi",
+   "verify_note": "Two outlets agree on a tightening bias; Fed speeches not read in full",
    "sources": [
     {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    },
+    {
      "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/video/20261217/wall-street-gains-ground-as-influential-tech-stocks-lead-market-past-turbulent-start",
+     "url": "https://www.koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -213,16 +267,16 @@
    ],
    "related": [
     {
-     "label": "Fed backdrop",
-     "headline": "The Fed raised rates on 9 Dec",
-     "text": "The FOMC voted 12-0 to lift its target range by a quarter point to 4% to 4.25%. It described activity as expanding at a strong pace and inflation as elevated. Higher yields and a stronger dollar are the main pressure on stocks, gold and crypto this week.",
+     "label": "Also this morning",
+     "headline": "Chicago Fed's Goolsbee on the rate path",
+     "text": "Goolsbee said the next moves depend on the pace of disinflation, a softer tone than Hammack's call for several more rises.",
      "sources": [
       {
-       "name": "Federal Reserve",
-       "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
-       "tier": "primary",
-       "primary": true,
-       "paywall": false
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-goolsbee-says-fed-rate-path-depends-on-disinflation-pace",
+       "tier": "major",
+       "primary": false,
+       "paywall": true
       }
      ]
     }
@@ -230,23 +284,23 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Wall+Street+chip+stocks+S%26P+500+Fed"
+     "url": "https://www.reuters.com/site-search/?query=Fed+Hammack+rate+hikes+2027+Treasury+yields"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Wall+Street+chip+stocks+S%26P+500+Fed"
+     "url": "https://www.ft.com/search?q=Fed+Hammack+rate+hikes+2027+Treasury+yields"
     }
    ],
    "set_links": []
   },
   {
-   "id": "korea-5000",
+   "id": "kospi-ai-rebound",
    "group": "Korea",
-   "headline": "KOSPI holds the 5,000 line after a deep intraday dip, with foreigners selling",
-   "when": "Wed 16 Dec · Seoul close",
-   "what": "The KOSPI rose 29.65 points, or 0.59%, to 5,039.69 after falling as low as 4,862.12. Samsung Electronics gained 1.34% to ₩174,000 and SK hynix 1.82% to ₩1.18 million. Foreign investors were net sellers of ₩941.8 billion, while institutions bought ₩215.6 billion. The won weakened to about ₩1,350 per dollar. Gains followed a report that Presidents Trump and Xi agreed to cooperate on semiconductors.",
-   "why": "Korea is 16.9% of your portfolio, mostly SCBKEQTG. This morning your dashboard prices it at its 11 Dec NAV. The KOSPI was 1.1% lower than that date at the 15 Dec close and has risen 0.6% since, so the fund's next NAV should show that move. EWY, which you hold directly, trades in New York and is already current. Micron reports today, which gives a read on memory demand for SK hynix.",
-   "dir": "watch",
+   "headline": "KOSPI rises 2.26% as chipmakers lead a rebound",
+   "when": "Thu 17 Dec · Seoul close",
+   "what": "The KOSPI closed up 113.97 points at 5,153.66. Samsung Electronics gained 2.87% to 179,000 won and SK hynix gained 4.08% to 1,224,000 won. Foreign and retail investors together were net outflows of 859 billion won, while institutions were net buyers of 837.4 billion won. The won traded at 1,344.8 per dollar, 5.2 won stronger. Caution before Micron's results kept the gain in check.",
+   "why": "Korea is 16.9% of your portfolio and most of it is SCBKEQTG, which is heavy in Samsung and SK hynix. SCBKEQTG is priced at its 11 Dec NAV this morning, so this gain is not yet in your dashboard. EWY trades in the US and already reflects it.",
+   "dir": "pos",
    "impact": 3,
    "exposure_pct": 16.9,
    "holdings": [
@@ -259,19 +313,12 @@
      "weight": 1.9
     }
    ],
-   "verify": "multi",
-   "verify_note": "Reported by two outlets",
+   "verify": "single",
+   "verify_note": "Index close matches the dashboard tile; detail from one outlet",
    "sources": [
     {
      "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10971589",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/video/20261217/wall-street-gains-ground-as-influential-tech-stocks-lead-market-past-turbulent-start",
+     "url": "https://www.koreaherald.com/article/10972985",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -279,13 +326,13 @@
    ],
    "related": [
     {
-     "label": "Also this morning",
-     "headline": "EU draft rules would leave Korea out of 'Made in Europe' list",
-     "text": "Ireland, which chairs the EU this term, proposed dropping Japan and South Korea from countries eligible under planned local-content rules for public procurement and subsidies. EU governments are due to vote on Thursday.",
+     "label": "Next up",
+     "headline": "Lee and Trump meet on Friday",
+     "text": "Attention now turns to Friday's summit between the two presidents. Korean press has noted a controversy over an alleged US request for a stake in Samsung Electronics, which adds a headline risk for Korean chip stocks.",
      "sources": [
       {
-       "name": "Korea Times",
-       "url": "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea",
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10972910",
        "tier": "regional",
        "primary": false,
        "paywall": false
@@ -296,25 +343,73 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+foreign+selling"
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix+chipmakers+rally"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+foreign+selling"
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix+chipmakers+rally"
     }
    ],
    "set_links": []
   },
   {
-   "id": "bitcoin-43k",
-   "group": "Crypto",
-   "headline": "Bitcoin slips under $43,000 before bouncing, as the dollar hits a cycle high",
-   "when": "Wed 16 Dec",
-   "what": "Bitcoin fell below $43,000 for the first time since early December, then recovered about $1,000 to trade near $44,000. The dollar index reached 106.24, a new high for this cycle. Coinbase shares fell 5.8% in New York and Strategy 8.5%. Analysts cited a hawkish Fed and weak sentiment.",
-   "why": "Crypto is 3.8% of your portfolio, and BTC is the largest part at 1.8%. COIN, a small US holding, fell with bitcoin. A stronger dollar and rising rate expectations have been the common pressure on bitcoin this week.",
-   "dir": "neg",
+   "id": "samsung-texas",
+   "group": "Korea",
+   "headline": "Samsung plans to lift its Texas chip investment to as much as $133 billion",
+   "when": "Thu 17 Dec",
+   "what": "Samsung Electronics plans to more than triple its Texas semiconductor spending to as much as $133 billion, about $96 billion of it new. Around $75 billion goes to three more fabs in Taylor for 2nm and newer chips. The first Taylor fab is running, with mass production aimed at 2027. Tesla will use Taylor for its next AI chips under a $16.5 billion supply deal. Samsung has not named customers for the new fabs.",
+   "why": "It shows Samsung pushing harder into contract chip-making, where it trails TSMC badly. The spending is large and the payoff depends on winning orders and on early yields. It also links Samsung to Tesla, a holding of yours.",
+   "dir": "neutral",
    "impact": 2,
-   "exposure_pct": 3.4,
+   "exposure_pct": 18.2,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 15.0
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.3
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single source; company release not found",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10972847",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Samsung+Texas+Taylor+investment+%24133+billion"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Samsung+Texas+Taylor+investment+%24133+billion"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "bitcoin-rebound",
+   "group": "Crypto",
+   "headline": "Bitcoin bounces back above $45,000 after a heavy sell-off",
+   "when": "Thu 17 Dec",
+   "what": "The Block put bitcoin near $45,500, up 6.3% over 24 hours, with more than $500 million of derivatives positions liquidated. Short positions made up at least $374 million of that. The dashboard tile shows $45,708, up 3.9% over its own 24-hour window, so the two figures differ.",
+   "why": "Crypto is 3.9% of your portfolio and BTC is nearly half of it. A rebound driven by forced closing of short bets can fade fast, and one analyst quoted sees $51,000 as the level to clear.",
+   "dir": "pos",
+   "impact": 1,
+   "exposure_pct": 3.2,
    "holdings": [
     {
      "name": "BTC",
@@ -326,26 +421,15 @@
     },
     {
      "name": "ETH",
-     "weight": 0.5
-    },
-    {
-     "name": "COIN",
-     "weight": 0.3
+     "weight": 0.6
     }
    ],
-   "verify": "multi",
-   "verify_note": "Reported by two outlets",
+   "verify": "single",
+   "verify_note": "Single source; figures differ from the dashboard tile",
    "sources": [
     {
-     "name": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/video/20261217/wall-street-gains-ground-as-influential-tech-stocks-lead-market-past-turbulent-start",
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -355,11 +439,11 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=bitcoin+dollar+index+Coinbase"
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+rebounds+above+%2445%2C000+liquidations"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=bitcoin+dollar+index+Coinbase"
+     "url": "https://www.ft.com/search?q=bitcoin+rebounds+above+%2445%2C000+liquidations"
     }
    ],
    "set_links": []
@@ -367,16 +451,16 @@
  ],
  "briefly": [
   {
-   "headline": "EU approval of Tesla's supervised driving software adds pressure on Korea",
-   "text": "EU member states voted on Tuesday to clear Tesla's supervised Full Self-Driving software across the bloc. Korea still limits it to a narrow range of models. Tesla registrations in Korea nearly doubled to 111,019 from January to November.",
-   "exposure_pct": 1.2,
-   "exposure_label": "United States",
+   "headline": "Moderna and Merck cancer vaccine data lift healthcare names",
+   "text": "Moderna rose 24.6% and Merck 2.2% at midday after encouraging cancer-vaccine trial results. Your healthcare funds, K-GHRMF and BCARERMF, are priced at 9 and 11 Dec, and their market proxy is down since then.",
+   "exposure_pct": 8.6,
+   "exposure_label": "Healthcare",
    "verify": "single",
-   "verify_note": "Single source",
+   "verify_note": "Single source; midday figures",
    "sources": [
     {
      "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/business/companies/20261217/korea-stuck-in-self-driving-limbo-despite-eus-fsd-approval",
+     "url": "https://www.koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -385,63 +469,25 @@
    "set_links": []
   },
   {
-   "headline": "Gold fell as the dollar rallied and Fed hike worries grew",
-   "text": "Gold futures closed down 1.65% at $3,676. Bloomberg tied the drop to a stronger dollar and resilient US consumer spending, which supports further Fed rate rises. UOBSG-N is priced at its 11 Dec NAV, and gold is 1.8% lower than at that date.",
-   "exposure_pct": 1.9,
-   "exposure_label": "Gold & metals",
+   "headline": "Foreign investors cut Korean stocks for a third month",
+   "text": "Foreign investors had net outflows of 19.92 trillion won from Korean stocks in November, after 25.97 trillion won in October, citing geopolitical risk and doubts about AI profits.",
+   "exposure_pct": 16.9,
+   "exposure_label": "Korea",
    "verify": "single",
    "verify_note": "Single source",
    "sources": [
     {
-     "name": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-     "tier": "major",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20261218/foreigners-offload-korean-stocks-for-3rd-month-in-nov",
+     "tier": "regional",
      "primary": false,
-     "paywall": true
+     "paywall": false
     }
    ],
    "set_links": []
   }
  ],
  "upcoming": [
-  {
-   "dow": "Today",
-   "day": "17",
-   "mon": "Dec",
-   "date": "2026-12-17",
-   "date_label": null,
-   "time_bkt": "",
-   "title": "Micron quarterly results",
-   "detail": "Memory read-through for SK hynix",
-   "exposure_label": "SCBKEQTG 15.0%",
-   "tab": null,
-   "source": {
-    "name": "Korea Times",
-    "url": "https://www.koreatimes.co.kr/world/20261215/wall-street-claws-back-more-of-last-weeks-sell-off-as-ai-related-stocks-climb",
-    "tier": "regional",
-    "primary": false,
-    "paywall": false
-   }
-  },
-  {
-   "dow": "Today",
-   "day": "17",
-   "mon": "Dec",
-   "date": "2026-12-17",
-   "date_label": null,
-   "time_bkt": "",
-   "title": "EU governments vote on 'Made in Europe' rules",
-   "detail": "Draft drops Japan and South Korea",
-   "exposure_label": "SCBKEQTG 15.0%, EWY 1.9%",
-   "tab": null,
-   "source": {
-    "name": "Korea Times",
-    "url": "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea",
-    "tier": "regional",
-    "primary": false,
-    "paywall": false
-   }
-  },
   {
    "dow": "Wed",
    "day": "23",
@@ -451,7 +497,7 @@
    "time_bkt": "",
    "title": "Bank of Thailand policy meeting",
    "detail": "Last of 2026; ttb expects a hold at 1.00%",
-   "exposure_label": "Thailand 24.8%",
+   "exposure_label": "Thailand 24.6%",
    "tab": null,
    "source": {
     "name": "Nation Thailand",
@@ -497,28 +543,13 @@
  "radar": [],
  "quiet": [
   {
-   "name": "K-GHRMF",
-   "weight": 5.3,
-   "set_url": null
-  },
-  {
    "name": "K-VIETNAMRMF",
    "weight": 4.6,
    "set_url": null
   },
   {
-   "name": "AAPL",
-   "weight": 3.8,
-   "set_url": null
-  },
-  {
    "name": "BFLRMF",
    "weight": 3.5,
-   "set_url": null
-  },
-  {
-   "name": "BCARERMF",
-   "weight": 3.3,
    "set_url": null
   },
   {
@@ -547,6 +578,11 @@
    "set_url": null
   },
   {
+   "name": "UOBSG-N",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
    "name": "ASP-SME-A",
    "weight": 1.7,
    "set_url": null
@@ -559,11 +595,6 @@
   {
    "name": "BFRMF",
    "weight": 1.6,
-   "set_url": null
-  },
-  {
-   "name": "META",
-   "weight": 1.5,
    "set_url": null
   },
   {
@@ -626,12 +657,12 @@
  "thai_stocks": [
   {
    "symbol": "GULF",
-   "weight": 2.61,
+   "weight": 2.57,
    "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
   },
   {
    "symbol": "OSP",
-   "weight": 0.46,
+   "weight": 0.45,
    "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
   },
   {
@@ -641,7 +672,7 @@
   },
   {
    "symbol": "RJH",
-   "weight": 0.39,
+   "weight": 0.38,
    "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
   },
   {
@@ -651,12 +682,12 @@
   },
   {
    "symbol": "SAWAD",
-   "weight": 0.36,
+   "weight": 0.35,
    "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
   },
   {
    "symbol": "NCAP",
-   "weight": 0.24,
+   "weight": 0.23,
    "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
   },
   {
@@ -707,52 +738,36 @@
  ],
  "nav_lags": [
   {
-   "fund": "SCBKEQTG",
-   "weight": 0.1504,
-   "nav_date": "2026-12-11",
-   "proxy_symbol": "^KS11",
-   "proxy_last_date": "2026-12-15",
-   "proxy_move_since_nav": -0.0107
-  },
-  {
    "fund": "ES-US500RMF",
-   "weight": 0.1393,
+   "weight": 0.1386,
    "nav_date": "2026-12-11",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-16",
-   "proxy_move_since_nav": -0.013
+   "proxy_last_date": "2026-12-17",
+   "proxy_move_since_nav": 0.0185
   },
   {
    "fund": "K-GHRMF",
-   "weight": 0.0533,
+   "weight": 0.0531,
    "nav_date": "2026-12-11",
    "proxy_symbol": "IXJ",
-   "proxy_last_date": "2026-12-16",
-   "proxy_move_since_nav": -0.0238
+   "proxy_last_date": "2026-12-17",
+   "proxy_move_since_nav": -0.0161
   },
   {
    "fund": "BCARERMF",
-   "weight": 0.0332,
+   "weight": 0.0331,
    "nav_date": "2026-12-09",
    "proxy_symbol": "IXJ",
-   "proxy_last_date": "2026-12-16",
-   "proxy_move_since_nav": -0.0475
+   "proxy_last_date": "2026-12-17",
+   "proxy_move_since_nav": -0.0399
   },
   {
    "fund": "K-USA-A(D)",
-   "weight": 0.0262,
+   "weight": 0.0261,
    "nav_date": "2026-12-11",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-16",
-   "proxy_move_since_nav": -0.013
-  },
-  {
-   "fund": "UOBSG-N",
-   "weight": 0.0192,
-   "nav_date": "2026-12-11",
-   "proxy_symbol": "GC=F",
-   "proxy_last_date": "2026-12-16",
-   "proxy_move_since_nav": -0.018
+   "proxy_last_date": "2026-12-17",
+   "proxy_move_since_nav": 0.0185
   }
  ],
  "method": {
