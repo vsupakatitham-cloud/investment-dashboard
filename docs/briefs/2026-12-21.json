@@ -1,0 +1,639 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2026-12-21",
+ "generated_at": "2026-12-21T05:47+07:00",
+ "window": {
+  "from": "2026-12-18T06:00+07:00",
+  "to": "2026-12-21T05:46+07:00"
+ },
+ "portfolio_as_of": "2026-12-21",
+ "read_minutes": 2,
+ "stats": {
+  "stories": 4,
+  "short_items": 0,
+  "outlets": 2,
+  "outlet_names": [
+   "Korea Herald",
+   "The Nation"
+  ],
+  "primary_checked": 0
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,441.21",
+    "change": "▲ 0.10%",
+    "dir": "pos",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.8
+   },
+   {
+    "label": "KOSPI",
+    "value": "5,150.48",
+    "change": "▼ 0.06%",
+    "dir": "neg",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 16.3
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,301.33",
+    "change": "▲ 1.46%",
+    "dir": "pos",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 16.3
+   },
+   {
+    "label": "USD/THB",
+    "value": "34.19",
+    "change": "▲ 0.41%",
+    "dir": "neutral",
+    "asof_date": "2026-12-20",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.6
+   },
+   {
+    "label": "Nasdaq",
+    "value": "24,888.18",
+    "change": "▲ 1.92%",
+    "dir": "pos",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.4
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,643.33",
+    "change": "▼ 0.32%",
+    "dir": "neg",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 6.1
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$46,117",
+    "change": "▼ 1.96%",
+    "dir": "neg",
+    "asof_date": "2026-12-20",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.1
+   },
+   {
+    "label": "China A50",
+    "value": "12,788.88",
+    "change": "▲ 0.24%",
+    "dir": "pos",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,678",
+    "change": "—",
+    "dir": "neutral",
+    "asof_date": "2026-12-18",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.9
+   },
+   {
+    "label": "US 10-year",
+    "value": "4.98%",
+    "change": "▲ 1 bp",
+    "dir": "neutral",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [],
+  "fetched_at": "2026-12-21T05:46+07:00"
+ },
+ "top3": [
+  {
+   "lead": "Your US and Korea funds are priced days behind their markets.",
+   "text": "This morning your dashboard prices SCBKEQTG and ES-US500RMF at their 15 Dec NAV. KOSPI has moved 2.8% since then and the S&P 500 5.9%, to Friday's close. The dashboard refreshes again at 11:30, when newer NAVs usually arrive.",
+   "dir": "watch",
+   "exposure_pct": 30.7,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "Thailand's central bank meets Wednesday, with a hold at 1.00% expected.",
+   "text": "One bank forecast says the gap to US rates is the widest in over three years and the baht could weaken toward 34.50 per dollar in early 2027. USD/THB is 34.19 now.",
+   "dir": "watch",
+   "exposure_pct": 24.8,
+   "exposure_label": "Thailand"
+  },
+  {
+   "lead": "Korea's leaders talked security and trade, with no firm dates.",
+   "text": "The Lee-Trump meeting set no timetable. Trump also raised the trade deficit. Korea's central bank is also facing criticism over a possible move out of Seoul.",
+   "dir": "watch",
+   "exposure_pct": 16.3,
+   "exposure_label": "Korea"
+  }
+ ],
+ "also": [
+  "Bitcoin fell 1.96% to $46,117 over 24 hours",
+  "Nasdaq rose 1.92% on Friday",
+  "US 10-year yield stood near 4.98%"
+ ],
+ "stories": [
+  {
+   "id": "korea-us-summit",
+   "group": "Korea",
+   "headline": "Korea-US summit ends without dates on security or trade deals",
+   "when": "Fri 18 Dec · Mar-a-Lago",
+   "what": "President Lee Jae Myung met President Trump for nearly two hours. They agreed to speed up talks on nuclear-powered submarines and civilian nuclear fuel rights, but set no timetable. Trump raised the roughly $90 billion US trade deficit with Korea and the cost of US troops there. Seoul pointed to Samsung and SK investment plans in the US.",
+   "why": "Korean equity funds lean on chipmakers, and trade terms with the US matter for them. With no new agreement, the tariff and investment questions stay open into next year.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 16.3,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.4
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet; not checked against an official statement",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975108",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Lee+Trump+summit+Korea+trade"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Lee+Trump+summit+Korea+trade"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "bok-relocation",
+   "group": "Korea",
+   "headline": "Possible Bank of Korea move to Sejong draws outside warnings",
+   "when": "Sun 20 Dec",
+   "what": "The Bank of Korea may relocate to Sejong. Economists Kenneth Rogoff and Gita Gopinath and the Bank for International Settlements have raised independence concerns. Rogoff warned of higher risk premiums on Korean bonds. The bank's staff union and managers also object. No timeline or decision is reported.",
+   "why": "Doubts about central bank independence can lift bond risk premiums and weigh on sentiment toward Korean assets. It is only a proposal so far.",
+   "dir": "neg",
+   "impact": 1,
+   "exposure_pct": 16.3,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.4
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975134",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Bank+of+Korea+relocation+Sejong"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Bank+of+Korea+relocation+Sejong"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "thai-bot-baht",
+   "group": "Thailand",
+   "headline": "Thai rate gap to the US widens ahead of Wednesday's meeting",
+   "when": "Published Tue 15 Dec",
+   "what": "ttb analytics expects the Bank of Thailand to hold at 1.00% on 23 Dec, the last meeting of the year. It says the US rate is 4.00-4.25%, a gap of 300-325 basis points. The baht was down about 7.1% against the dollar this year as of 8 Dec. The forecast sees the baht near 34.50 in the first half of 2027.",
+   "why": "A weaker baht lifts the baht value of your USD holdings but signals pressure on Thai assets. A hold is the base case, so a surprise would matter more to Thai funds.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 24.8,
+   "holdings": [],
+   "verify": "single",
+   "verify_note": "One bank forecast; the decision itself is not out yet",
+   "sources": [
+    {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/business/economy/40074657",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Bank+of+Thailand+rate+decision"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Bank+of+Thailand+rate+decision"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "korea-chip-retail",
+   "group": "Tech & AI",
+   "headline": "Korean retail cools on leveraged chip funds as the chip index drops",
+   "when": "Sat 19 Dec",
+   "what": "Korean investors bought $2.25 billion of overseas stocks from 1 to 17 Dec. Nvidia led purchases at about $739 million. Purchases of the leveraged SOXL fund fell to about 5% of November's level. The Philadelphia Semiconductor Index has fallen from above 13,000 in October to below 9,000, a drop of more than 30%.",
+   "why": "A fall of that size in chip shares hits semiconductor and global tech funds and Korea's chip-heavy market.",
+   "dir": "neg",
+   "impact": 1,
+   "exposure_pct": 0.6,
+   "holdings": [
+    {
+     "name": "SCBSEMI(A)",
+     "weight": 0.4
+    },
+    {
+     "name": "NVDA",
+     "weight": 0.2
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet, citing Korea Securities Depository data",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975175",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=semiconductor+index+Korean+retail+investors"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=semiconductor+index+Korean+retail+investors"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [],
+ "upcoming": [
+  {
+   "dow": "Wed",
+   "day": "23",
+   "mon": "Dec",
+   "date": "2026-12-23",
+   "date_label": null,
+   "time_bkt": "",
+   "title": "Bank of Thailand policy meeting",
+   "detail": "Last of 2026; ttb expects a hold at 1.00%",
+   "exposure_label": "Thailand 24.8%",
+   "tab": null,
+   "source": {
+    "name": "Nation Thailand",
+    "url": "https://www.nationthailand.com/business/economy/40074657",
+    "tier": "regional",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": null,
+   "time_bkt": "00:00",
+   "title": "MPWR dividend record date",
+   "detail": "$2.00 per share, paid 15 Jan",
+   "exposure_label": "MPWR 0.2%",
+   "tab": null,
+   "source": {
+    "name": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": "Late Dec",
+   "time_bkt": "",
+   "title": "Last chance for 2026 RMF and Thai ESG purchases",
+   "detail": "Cut-off dates vary by fund house",
+   "exposure_label": "See Tax & Lots",
+   "tab": "Tax & Lots",
+   "source": null
+  }
+ ],
+ "radar": [],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.3,
+   "set_url": null
+  },
+  {
+   "name": "K-VIETNAMRMF",
+   "weight": 4.6,
+   "set_url": null
+  },
+  {
+   "name": "AAPL",
+   "weight": 4.0,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.3,
+   "set_url": null
+  },
+  {
+   "name": "K-CHX",
+   "weight": 2.8,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
+   "name": "BTC",
+   "weight": 1.9,
+   "set_url": null
+  },
+  {
+   "name": "META",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "TSLA",
+   "weight": 1.4,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "LionGlobal Vietnam Fund Class A (SGD)",
+   "weight": 1.1,
+   "set_url": null
+  },
+  {
+   "name": "BNB",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ETH",
+   "weight": 0.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-AIEQ",
+   "weight": 0.5,
+   "set_url": null
+  },
+  {
+   "name": "ASP-JHC",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 62,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.64,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.45,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.4,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.38,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.35,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.22,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.2,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.07,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1438,
+   "nav_date": "2026-12-15",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-12-18",
+   "proxy_move_since_nav": 0.028
+  },
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1367,
+   "nav_date": "2026-12-15",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-18",
+   "proxy_move_since_nav": 0.0592
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.0326,
+   "nav_date": "2026-12-14",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-18",
+   "proxy_move_since_nav": -0.0107
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0262,
+   "nav_date": "2026-12-15",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-18",
+   "proxy_move_since_nav": 0.0592
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0192,
+   "nav_date": "2026-12-15",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-12-18",
+   "proxy_move_since_nav": -0.0161
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}

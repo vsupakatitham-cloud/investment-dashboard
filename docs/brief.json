@@ -1,26 +1,23 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-20",
- "generated_at": "2026-12-20T05:47+07:00",
+ "edition_date": "2026-12-21",
+ "generated_at": "2026-12-21T05:47+07:00",
  "window": {
-  "from": "2026-12-19T06:00+07:00",
-  "to": "2026-12-20T05:46+07:00"
+  "from": "2026-12-18T06:00+07:00",
+  "to": "2026-12-21T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-20",
+ "portfolio_as_of": "2026-12-21",
  "read_minutes": 2,
  "stats": {
-  "stories": 3,
-  "short_items": 1,
-  "outlets": 5,
+  "stories": 4,
+  "short_items": 0,
+  "outlets": 2,
   "outlet_names": [
-   "Bank of Japan",
-   "Bloomberg",
-   "European Central Bank",
-   "Federal Reserve",
-   "Korea Herald"
+   "Korea Herald",
+   "The Nation"
   ],
-  "primary_checked": 1
+  "primary_checked": 0
  },
  "markets": {
   "tiles": [
@@ -32,17 +29,7 @@
     "asof_date": "2026-12-18",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.7
-   },
-   {
-    "label": "S&P 500",
-    "value": "7,301.33",
-    "change": "▲ 1.46%",
-    "dir": "pos",
-    "asof_date": "2026-12-18",
-    "window": "close",
-    "exposure_label": "Your US large cap",
-    "exposure_pct": 16.3
+    "exposure_pct": 24.8
    },
    {
     "label": "KOSPI",
@@ -55,11 +42,21 @@
     "exposure_pct": 16.3
    },
    {
+    "label": "S&P 500",
+    "value": "7,301.33",
+    "change": "▲ 1.46%",
+    "dir": "pos",
+    "asof_date": "2026-12-18",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 16.3
+   },
+   {
     "label": "USD/THB",
     "value": "34.19",
     "change": "▲ 0.41%",
     "dir": "neutral",
-    "asof_date": "2026-12-19",
+    "asof_date": "2026-12-20",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
     "exposure_pct": 13.6
@@ -86,10 +83,10 @@
    },
    {
     "label": "Bitcoin",
-    "value": "$47,186",
-    "change": "▲ 3.24%",
-    "dir": "pos",
-    "asof_date": "2026-12-19",
+    "value": "$46,117",
+    "change": "▼ 1.96%",
+    "dir": "neg",
+    "asof_date": "2026-12-20",
     "window": "24h",
     "exposure_label": "Your crypto",
     "exposure_pct": 4.1
@@ -107,8 +104,8 @@
    {
     "label": "Gold",
     "value": "$3,678",
-    "change": "▼ 1.52%",
-    "dir": "neg",
+    "change": "—",
+    "dir": "neutral",
     "asof_date": "2026-12-18",
     "window": "24h",
     "exposure_label": "Your gold",
@@ -125,161 +122,45 @@
     "exposure_pct": null
    }
   ],
-  "early": [
-   {
-    "label": "S&P 500 futures",
-    "change": "▲ 1.53%",
-    "dir": "pos"
-   },
-   {
-    "label": "Nasdaq-100 futures",
-    "change": "▲ 1.63%",
-    "dir": "pos"
-   }
-  ],
-  "fetched_at": "2026-12-20T05:46+07:00"
+  "early": [],
+  "fetched_at": "2026-12-21T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "Wall Street rallied hard on Friday: S&P 500 up 1.46%, Nasdaq up 1.92%.",
-   "text": "ES-US500RMF and K-USA-A(D) are priced at 15 Dec, and the S&P 500 is about 5.9% higher since. Most of that gain is not in your dashboard numbers yet.",
-   "dir": "pos",
-   "exposure_pct": 16.3,
-   "exposure_label": "United States"
-  },
-  {
-   "lead": "Three central banks have now raised rates in ten days.",
-   "text": "The Fed moved on 9 Dec, the ECB on 17 Dec and the Bank of Japan on 18 Dec. The US 10-year yield is near 4.98%.",
+   "lead": "Your US and Korea funds are priced days behind their markets.",
+   "text": "This morning your dashboard prices SCBKEQTG and ES-US500RMF at their 15 Dec NAV. KOSPI has moved 2.8% since then and the S&P 500 5.9%, to Friday's close. The dashboard refreshes again at 11:30, when newer NAVs usually arrive.",
    "dir": "watch",
-   "exposure_pct": 25.3,
-   "exposure_label": "United States"
+   "exposure_pct": 30.7,
+   "exposure_label": "Korea"
   },
   {
-   "lead": "Trump tied US troops in Korea to the trade deficit.",
-   "text": "The KOSPI barely moved on Friday (down 0.06%), but SCBKEQTG is priced at 15 Dec and the index is about 2.8% higher since.",
+   "lead": "Thailand's central bank meets Wednesday, with a hold at 1.00% expected.",
+   "text": "One bank forecast says the gap to US rates is the widest in over three years and the baht could weaken toward 34.50 per dollar in early 2027. USD/THB is 34.19 now.",
+   "dir": "watch",
+   "exposure_pct": 24.8,
+   "exposure_label": "Thailand"
+  },
+  {
+   "lead": "Korea's leaders talked security and trade, with no firm dates.",
+   "text": "The Lee-Trump meeting set no timetable. Trump also raised the trade deficit. Korea's central bank is also facing criticism over a possible move out of Seoul.",
    "dir": "watch",
    "exposure_pct": 16.3,
    "exposure_label": "Korea"
   }
  ],
  "also": [
-  "Bitcoin up 3.2% to about $47,200",
-  "Gold down 1.5% on Friday",
-  "Bank of Thailand meets Wed 23 Dec"
+  "Bitcoin fell 1.96% to $46,117 over 24 hours",
+  "Nasdaq rose 1.92% on Friday",
+  "US 10-year yield stood near 4.98%"
  ],
  "stories": [
   {
-   "id": "us-rally",
-   "group": "United States",
-   "headline": "US stocks jump on Friday as the rally broadens to consumer and energy shares",
-   "when": "Fri 18 Dec · US close",
-   "what": "The S&P 500 closed at 7,301.33, up 1.46%, and the Nasdaq closed at 24,888.18, up 1.92%. Bloomberg's close programme described the rally as broadening, led by consumer and energy stocks. S&P 500 futures were up about 1.5% at the end of Friday's session. The US 10-year yield finished near 4.98%, up about 1 basis point.",
-   "why": "The US is your largest group at about 25%. Your S&P 500 funds are priced at 15 Dec, and the index is about 5.9% higher since, so this morning your dashboard does not yet show that move. The 11:30 refresh may bring newer fund NAVs.",
-   "dir": "pos",
-   "impact": 3,
-   "exposure_pct": 23.2,
-   "holdings": [
-    {
-     "name": "ES-US500RMF",
-     "weight": 13.7
-    },
-    {
-     "name": "AAPL",
-     "weight": 4.0
-    },
-    {
-     "name": "K-USA-A(D)",
-     "weight": 2.6
-    },
-    {
-     "name": "META",
-     "weight": 1.6
-    },
-    {
-     "name": "TSLA",
-     "weight": 1.4
-    }
-   ],
-   "verify": "single",
-   "verify_note": "One outlet for the description · index levels from market data",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video",
-     "tier": "major",
-     "primary": false,
-     "paywall": true
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Wall+Street+close"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Wall+Street+close"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "central-banks",
-   "group": "United States",
-   "headline": "Fed, ECB and Bank of Japan have all raised rates since 9 December",
-   "when": "9 Dec to 18 Dec",
-   "what": "The Fed raised its target range by a quarter point to 4–4.25% on 9 Dec in a unanimous vote, and its median projection points to about 4.6% by end-2027. The ECB raised its deposit rate by 25 basis points to 2.75% on 17 Dec, citing a persistent energy shock. The Bank of Japan lifted its overnight rate to around 1.5% from around 1.25% on 18 Dec and said it will keep tightening.",
-   "why": "Higher rates tend to weigh on share valuations and support the dollar, which matters for your US, Korea and tech holdings. Bloomberg says US inflation data due next may not change the Fed's path. The ECB and BOJ moves touch your small Europe and Japan funds.",
-   "dir": "watch",
-   "impact": 3,
-   "exposure_pct": 25.3,
-   "holdings": [],
-   "verify": "primary",
-   "verify_note": "Checked against Fed, ECB and BOJ releases",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    },
-    {
-     "name": "European Central Bank",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    },
-    {
-     "name": "Bank of Japan",
-     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Fed+ECB+BOJ+rate+hikes"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Fed+ECB+BOJ+rate+hikes"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "korea-troops",
+   "id": "korea-us-summit",
    "group": "Korea",
-   "headline": "Trump links future of US troops in Korea to the trade deficit after summit",
+   "headline": "Korea-US summit ends without dates on security or trade deals",
    "when": "Fri 18 Dec · Mar-a-Lago",
-   "what": "Before meeting President Lee Jae Myung, Trump said the troops' future depends on the trade gap, and called for reviving a cost-sharing deal. The Korea Herald says about 28,500 US troops are in Korea. Lee asked Trump to speed up talks on nuclear-powered submarines. The KOSPI closed Friday at 5,150.48, down 0.06%.",
-   "why": "Korea is 16% of your portfolio. Markets barely reacted on Friday, but security and trade headlines can move Korean shares. SCBKEQTG is priced at 15 Dec and the KOSPI is about 2.8% higher since, so this morning the dashboard does not show that gain.",
+   "what": "President Lee Jae Myung met President Trump for nearly two hours. They agreed to speed up talks on nuclear-powered submarines and civilian nuclear fuel rights, but set no timetable. Trump raised the roughly $90 billion US trade deficit with Korea and the cost of US troops there. Seoul pointed to Samsung and SK investment plans in the US.",
+   "why": "Korean equity funds lean on chipmakers, and trade terms with the US matter for them. With no new agreement, the tariff and investment questions stay open into next year.",
    "dir": "watch",
    "impact": 2,
    "exposure_pct": 16.3,
@@ -294,18 +175,11 @@
     }
    ],
    "verify": "single",
-   "verify_note": "Single outlet (Korea Herald)",
+   "verify_note": "Single outlet; not checked against an official statement",
    "sources": [
     {
      "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10974551",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    },
-    {
-     "name": "Korea Herald summit report",
-     "url": "https://www.koreaherald.com/article/10974787",
+     "url": "https://www.koreaherald.com/article/10975108",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -315,36 +189,140 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Trump+Korea+troops+trade+deficit"
+     "url": "https://www.reuters.com/site-search/?query=Lee+Trump+summit+Korea+trade"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Trump+Korea+troops+trade+deficit"
+     "url": "https://www.ft.com/search?q=Lee+Trump+summit+Korea+trade"
     }
    ],
    "set_links": []
-  }
- ],
- "briefly": [
+  },
   {
-   "headline": "Bitcoin rises 3.2% to about $47,200",
-   "text": "Bloomberg describes 2026 as a brutal year for crypto stocks, with bitcoin giving up its post-2024-election gains in early December. Prices are from market data.",
-   "exposure_pct": 4.1,
-   "exposure_label": "Crypto",
+   "id": "bok-relocation",
+   "group": "Korea",
+   "headline": "Possible Bank of Korea move to Sejong draws outside warnings",
+   "when": "Sun 20 Dec",
+   "what": "The Bank of Korea may relocate to Sejong. Economists Kenneth Rogoff and Gita Gopinath and the Bank for International Settlements have raised independence concerns. Rogoff warned of higher risk premiums on Korean bonds. The bank's staff union and managers also object. No timeline or decision is reported.",
+   "why": "Doubts about central bank independence can lift bond risk premiums and weigh on sentiment toward Korean assets. It is only a proposal so far.",
+   "dir": "neg",
+   "impact": 1,
+   "exposure_pct": 16.3,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.4
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
+    }
+   ],
    "verify": "single",
-   "verify_note": "Single news source · prices from market data",
+   "verify_note": "Single outlet",
    "sources": [
     {
-     "name": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-     "tier": "major",
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975134",
+     "tier": "regional",
      "primary": false,
-     "paywall": true
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Bank+of+Korea+relocation+Sejong"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Bank+of+Korea+relocation+Sejong"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "thai-bot-baht",
+   "group": "Thailand",
+   "headline": "Thai rate gap to the US widens ahead of Wednesday's meeting",
+   "when": "Published Tue 15 Dec",
+   "what": "ttb analytics expects the Bank of Thailand to hold at 1.00% on 23 Dec, the last meeting of the year. It says the US rate is 4.00-4.25%, a gap of 300-325 basis points. The baht was down about 7.1% against the dollar this year as of 8 Dec. The forecast sees the baht near 34.50 in the first half of 2027.",
+   "why": "A weaker baht lifts the baht value of your USD holdings but signals pressure on Thai assets. A hold is the base case, so a surprise would matter more to Thai funds.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 24.8,
+   "holdings": [],
+   "verify": "single",
+   "verify_note": "One bank forecast; the decision itself is not out yet",
+   "sources": [
+    {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/business/economy/40074657",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Bank+of+Thailand+rate+decision"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Bank+of+Thailand+rate+decision"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "korea-chip-retail",
+   "group": "Tech & AI",
+   "headline": "Korean retail cools on leveraged chip funds as the chip index drops",
+   "when": "Sat 19 Dec",
+   "what": "Korean investors bought $2.25 billion of overseas stocks from 1 to 17 Dec. Nvidia led purchases at about $739 million. Purchases of the leveraged SOXL fund fell to about 5% of November's level. The Philadelphia Semiconductor Index has fallen from above 13,000 in October to below 9,000, a drop of more than 30%.",
+   "why": "A fall of that size in chip shares hits semiconductor and global tech funds and Korea's chip-heavy market.",
+   "dir": "neg",
+   "impact": 1,
+   "exposure_pct": 0.6,
+   "holdings": [
+    {
+     "name": "SCBSEMI(A)",
+     "weight": 0.4
+    },
+    {
+     "name": "NVDA",
+     "weight": 0.2
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet, citing Korea Securities Depository data",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10975175",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=semiconductor+index+Korean+retail+investors"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=semiconductor+index+Korean+retail+investors"
     }
    ],
    "set_links": []
   }
  ],
+ "briefly": [],
  "upcoming": [
   {
    "dow": "Wed",
@@ -355,7 +333,7 @@
    "time_bkt": "",
    "title": "Bank of Thailand policy meeting",
    "detail": "Last of 2026; ttb expects a hold at 1.00%",
-   "exposure_label": "Thailand 24.7%",
+   "exposure_label": "Thailand 24.8%",
    "tab": null,
    "source": {
     "name": "Nation Thailand",
@@ -411,8 +389,8 @@
    "set_url": null
   },
   {
-   "name": "BFLRMF",
-   "weight": 3.5,
+   "name": "AAPL",
+   "weight": 4.0,
    "set_url": null
   },
   {
@@ -426,22 +404,7 @@
    "set_url": null
   },
   {
-   "name": "GULF",
-   "weight": 2.6,
-   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
-  },
-  {
-   "name": "UTSB-THAIESG",
-   "weight": 2.6,
-   "set_url": null
-  },
-  {
    "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
-   "weight": 2.0,
-   "set_url": null
-  },
-  {
-   "name": "K-TNZ-ThaiESG",
    "weight": 2.0,
    "set_url": null
   },
@@ -451,23 +414,18 @@
    "set_url": null
   },
   {
-   "name": "ASP-SME-A",
-   "weight": 1.7,
+   "name": "BTC",
+   "weight": 1.9,
    "set_url": null
   },
   {
-   "name": "SCBTAPX(25D)",
-   "weight": 1.7,
-   "set_url": null
-  },
-  {
-   "name": "BFRMF",
+   "name": "META",
    "weight": 1.6,
    "set_url": null
   },
   {
-   "name": "B-EQUITY",
-   "weight": 1.3,
+   "name": "TSLA",
+   "weight": 1.4,
    "set_url": null
   },
   {
@@ -481,18 +439,8 @@
    "set_url": null
   },
   {
-   "name": "KF-ASET50-L",
-   "weight": 1.0,
-   "set_url": null
-  },
-  {
-   "name": "SCBSET-SSFX",
+   "name": "BNB",
    "weight": 0.9,
-   "set_url": null
-  },
-  {
-   "name": "B-MIXED75",
-   "weight": 0.8,
    "set_url": null
   },
   {
@@ -501,13 +449,13 @@
    "set_url": null
   },
   {
-   "name": "BERMF",
+   "name": "REMX",
    "weight": 0.7,
    "set_url": null
   },
   {
-   "name": "REMX",
-   "weight": 0.7,
+   "name": "ETH",
+   "weight": 0.6,
    "set_url": null
   },
   {
@@ -607,7 +555,7 @@
  "nav_lags": [
   {
    "fund": "SCBKEQTG",
-   "weight": 0.1437,
+   "weight": 0.1438,
    "nav_date": "2026-12-15",
    "proxy_symbol": "^KS11",
    "proxy_last_date": "2026-12-18",
@@ -615,7 +563,7 @@
   },
   {
    "fund": "ES-US500RMF",
-   "weight": 0.1366,
+   "weight": 0.1367,
    "nav_date": "2026-12-15",
    "proxy_symbol": "^GSPC",
    "proxy_last_date": "2026-12-18",
