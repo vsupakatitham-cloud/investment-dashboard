@@ -1,0 +1,683 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2026-12-25",
+ "generated_at": "2026-12-25T05:47+07:00",
+ "window": {
+  "from": "2026-12-24T06:00+07:00",
+  "to": "2026-12-25T05:46+07:00"
+ },
+ "portfolio_as_of": "2026-12-25",
+ "read_minutes": 2,
+ "stats": {
+  "stories": 3,
+  "short_items": 2,
+  "outlets": 5,
+  "outlet_names": [
+   "Bangkok Post",
+   "CoinDesk",
+   "Korea Herald",
+   "Korea Times",
+   "VnExpress"
+  ],
+  "primary_checked": 0
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,464.37",
+    "change": "▲ 0.75%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.5
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,430.93",
+    "change": "▲ 0.71%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 17.0
+   },
+   {
+    "label": "KOSPI",
+    "value": "5,246.43",
+    "change": "▲ 0.44%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 16.4
+   },
+   {
+    "label": "USD/THB",
+    "value": "33.89",
+    "change": "▼ 0.47%",
+    "dir": "neutral",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.4
+   },
+   {
+    "label": "Nasdaq",
+    "value": "25,187.15",
+    "change": "▲ 0.63%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.3
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,571.11",
+    "change": "▼ 2.15%",
+    "dir": "neg",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 5.8
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$48,850",
+    "change": "▲ 3.94%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.1
+   },
+   {
+    "label": "China A50",
+    "value": "12,699.18",
+    "change": "▼ 0.34%",
+    "dir": "neg",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,647",
+    "change": "▲ 0.78%",
+    "dir": "pos",
+    "asof_date": "2026-12-24",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.8
+   },
+   {
+    "label": "US 10-year",
+    "value": "5.03%",
+    "change": "—",
+    "dir": "neutral",
+    "asof_date": "2026-12-24",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [
+   {
+    "label": "S&P 500 futures",
+    "change": "▲ 0.71%",
+    "dir": "pos"
+   },
+   {
+    "label": "Nasdaq-100 futures",
+    "change": "▲ 0.46%",
+    "dir": "pos"
+   }
+  ],
+  "fetched_at": "2026-12-25T05:46+07:00"
+ },
+ "top3": [
+  {
+   "lead": "Wall Street ended a second winning week on the US-China truce extension.",
+   "text": "The S&P 500 rose 0.7% in a short pre-holiday session and US markets are shut today. Your S&P 500 funds are priced at 22 Dec, so they do not yet show the roughly 1.5% rise since.",
+   "dir": "pos",
+   "exposure_pct": 17.0,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Seoul stocks rose for a second day, but gave back most of an early 1% jump.",
+   "text": "KOSPI closed up 0.44% at 5,246.43 as Washington and Beijing extended their trade truce by six months. Samsung Electronics gained 1.6%; SK hynix was nearly flat.",
+   "dir": "pos",
+   "exposure_pct": 16.4,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "Vietnam was the weak spot: the VN-Index fell 2.15%.",
+   "text": "We could not find a readable source that explains the drop, so treat the cause as unknown. It touches your Vietnam funds.",
+   "dir": "neg",
+   "exposure_pct": 4.8,
+   "exposure_label": "Vietnam"
+  }
+ ],
+ "also": [
+  "Bitcoin up about 4% to near $48,850 on the truce",
+  "Gold up 0.78% to $3,647",
+  "Thai SET rose 0.75% at Wednesday's close"
+ ],
+ "stories": [
+  {
+   "id": "us-truce-weekly-gain",
+   "group": "United States",
+   "headline": "US stocks close a second straight weekly gain after trade truce extended",
+   "when": "Thu 24 Dec · short session, ET",
+   "what": "The S&P 500 rose 0.7% to 7,430.93 in an abbreviated session. The Dow added 432 points, or 0.9%, and the Nasdaq gained 0.6%. The US and China agreed to extend their trade truce by six months; it had been due to lapse on 10 January. US markets are closed today for Christmas.",
+   "why": "Most of your US exposure sits in S&P 500 funds that track this index. Those funds are priced at their 22 Dec NAV this morning, while the index is about 1.5% higher since then. The dashboard refreshes again at 11:30, when newer NAVs usually arrive.",
+   "dir": "pos",
+   "impact": 3,
+   "exposure_pct": 23.9,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.2
+    },
+    {
+     "name": "AAPL",
+     "weight": 4.0
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.7
+    },
+    {
+     "name": "META",
+     "weight": 1.6
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.3
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "Two outlets agree on the index move and the truce",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10979979",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=S%26P+500+weekly+gain+US+China+truce"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=S%26P+500+weekly+gain+US+China+truce"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "kospi-second-gain",
+   "group": "Korea",
+   "headline": "KOSPI edges up again as early gains fade",
+   "when": "Thu 24 Dec · Seoul close",
+   "what": "KOSPI closed 22.99 points higher, up 0.44%, at 5,246.43. It opened more than 1% up but lost most of that. Samsung Electronics rose 1.6% to 183,700 won and SK hynix gained 0.08%. The won firmed to 1,335.4 per dollar. Foreign and retail investors sold a combined 1.59 trillion won, while institutions bought 1.54 trillion won.",
+   "why": "Korea is your third-largest market. Your Korea fund SCBKEQTG is priced at its 22 Dec NAV this morning, so it does not yet include the last two sessions' gains. A stronger won also helps the baht value of Korean assets.",
+   "dir": "pos",
+   "impact": 3,
+   "exposure_pct": 16.4,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.6
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet; index level matches the dashboard tile",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10979979",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+close+Samsung+SK+hynix"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=KOSPI+close+Samsung+SK+hynix"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "meta-dutch-glasses-ban",
+   "group": "United States",
+   "headline": "Dutch court halts Meta smart-glasses sales over privacy",
+   "when": "Thu 24 Dec · Amsterdam",
+   "what": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands right away. It also barred Meta from processing recordings of people there or using them to train AI. The ruling is interim. Fines of 100,000 euros a day start on 18 January, capped at 10 million euros. Consumer and digital-rights groups brought the case. Meta's response was not reported.",
+   "why": "The ban covers one small market and the fines are modest. The wider risk is precedent: other European courts or regulators could look at the same privacy argument. META is about 1.6% of your portfolio.",
+   "dir": "watch",
+   "impact": 1,
+   "exposure_pct": 1.6,
+   "holdings": [
+    {
+     "name": "META",
+     "weight": 1.6
+    }
+   ],
+   "verify": "multi",
+   "verify_note": "Two outlets report the ruling",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10980135",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/world/3378479/dutch-court-bans-sales-of-meta-smart-glasses",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Meta+smart+glasses+Dutch+court+ban"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Meta+smart+glasses+Dutch+court+ban"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [
+  {
+   "headline": "Bitcoin rebounds toward $49,000",
+   "text": "The dashboard shows bitcoin up 3.94% at about $48,850 over 24 hours. CoinDesk's price page gave a similar gain, but its figures varied between 3.4% and 5.6%, so the exact move is unclear.",
+   "exposure_pct": 2.6,
+   "exposure_label": "Crypto",
+   "verify": "single",
+   "verify_note": "Single outlet; its daily gain figures differ",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/price/bitcoin",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Vietnam stocks fall 2.15%; cause not confirmed",
+   "text": "The VN-Index closed at 1,571.11 on the dashboard tile, down 2.15%. Searches of the listed Vietnamese outlets found no report on Thursday's session, so we cannot say what drove it.",
+   "exposure_pct": 5.8,
+   "exposure_label": "Vietnam",
+   "verify": "single",
+   "verify_note": "Index level only, from the dashboard; no source for the cause",
+   "sources": [
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/business/markets/gold-prices-increase-by-0-45-5159679.html",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "upcoming": [
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": null,
+   "time_bkt": "00:00",
+   "title": "MPWR dividend record date",
+   "detail": "$2.00 per share, paid 15 Jan",
+   "exposure_label": "MPWR 0.2%",
+   "tab": null,
+   "source": {
+    "name": "SEC filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  },
+  {
+   "dow": "Thu",
+   "day": "31",
+   "mon": "Dec",
+   "date": "2026-12-31",
+   "date_label": "Late Dec",
+   "time_bkt": "",
+   "title": "Last chance for 2026 RMF and Thai ESG purchases",
+   "detail": "Cut-off dates vary by fund house",
+   "exposure_label": "See Tax & Lots",
+   "tab": "Tax & Lots",
+   "source": null
+  }
+ ],
+ "radar": [],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.3,
+   "set_url": null
+  },
+  {
+   "name": "BFLRMF",
+   "weight": 3.5,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.2,
+   "set_url": null
+  },
+  {
+   "name": "K-CHX",
+   "weight": 2.8,
+   "set_url": null
+  },
+  {
+   "name": "GULF",
+   "weight": 2.6,
+   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "name": "UTSB-THAIESG",
+   "weight": 2.5,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.8,
+   "set_url": null
+  },
+  {
+   "name": "ASP-SME-A",
+   "weight": 1.7,
+   "set_url": null
+  },
+  {
+   "name": "SCBTAPX(25D)",
+   "weight": 1.7,
+   "set_url": null
+  },
+  {
+   "name": "BFRMF",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "B-EQUITY",
+   "weight": 1.3,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "KF-ASET50-L",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "SCBSET-SSFX",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "BNB",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "B-MIXED75",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BERMF",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-AIEQ",
+   "weight": 0.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-JHC",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 62,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.61,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.43,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.4,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.4,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.35,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.22,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.21,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.08,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.07,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1424,
+   "nav_date": "2026-12-22",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-24",
+   "proxy_move_since_nav": 0.0154
+  },
+  {
+   "fund": "K-GHRMF",
+   "weight": 0.0527,
+   "nav_date": "2026-12-22",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-24",
+   "proxy_move_since_nav": 0.0154
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.0319,
+   "nav_date": "2026-12-21",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-24",
+   "proxy_move_since_nav": 0.0212
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0273,
+   "nav_date": "2026-12-22",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-24",
+   "proxy_move_since_nav": 0.0154
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0184,
+   "nav_date": "2026-12-22",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-12-24",
+   "proxy_move_since_nav": 0.0109
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}
