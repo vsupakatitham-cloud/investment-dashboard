@@ -2608,13 +2608,13 @@
   },
   {
     "date": "2026-12-24",
-    "total_value": 23208899,
-    "total_invested": 22918915,
-    "total_pnl": 289984,
-    "pnl_pct": 0.0127,
-    "mf_value": 16347590,
-    "eq_value": 4626182,
-    "crypto_value": 947048,
-    "fx_rate": 34.05
+    "total_value": 23555456,
+    "total_invested": 22906716,
+    "total_pnl": 648739,
+    "pnl_pct": 0.0283,
+    "mf_value": 16703559,
+    "eq_value": 4616091,
+    "crypto_value": 943284,
+    "fx_rate": 33.94
   }
 ]
