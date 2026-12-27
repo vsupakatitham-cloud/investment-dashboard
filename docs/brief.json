@@ -1,23 +1,25 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-27",
- "generated_at": "2026-12-27T05:47+07:00",
+ "edition_date": "2026-12-28",
+ "generated_at": "2026-12-28T05:47+07:00",
  "window": {
-  "from": "2026-12-26T06:00+07:00",
-  "to": "2026-12-27T05:46+07:00"
+  "from": "2026-12-25T06:00+07:00",
+  "to": "2026-12-28T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-27",
+ "portfolio_as_of": "2026-12-28",
  "read_minutes": 2,
  "stats": {
-  "stories": 2,
-  "short_items": 1,
-  "outlets": 2,
+  "stories": 3,
+  "short_items": 2,
+  "outlets": 4,
   "outlet_names": [
-   "Korea Times",
-   "The Block"
+   "Bangkok Post",
+   "Bank of Korea",
+   "Bloomberg",
+   "Korea Herald"
   ],
-  "primary_checked": 0
+  "primary_checked": 1
  },
  "markets": {
   "tiles": [
@@ -29,7 +31,7 @@
     "asof_date": "2026-12-25",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.5
+    "exposure_pct": 24.4
    },
    {
     "label": "S&P 500",
@@ -56,7 +58,7 @@
     "value": "34.02",
     "change": "▲ 0.41%",
     "dir": "neutral",
-    "asof_date": "2026-12-26",
+    "asof_date": "2026-12-27",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
     "exposure_pct": 13.4
@@ -83,10 +85,10 @@
    },
    {
     "label": "Bitcoin",
-    "value": "$49,153",
-    "change": "▼ 1.41%",
-    "dir": "neg",
-    "asof_date": "2026-12-26",
+    "value": "$49,474",
+    "change": "▲ 0.36%",
+    "dir": "pos",
+    "asof_date": "2026-12-27",
     "window": "24h",
     "exposure_label": "Your crypto",
     "exposure_pct": 4.1
@@ -103,9 +105,9 @@
    },
    {
     "label": "Gold",
-    "value": "$3,647",
-    "change": "—",
-    "dir": "neutral",
+    "value": "$3,652",
+    "change": "▲ 0.13%",
+    "dir": "pos",
     "asof_date": "2026-12-24",
     "window": "24h",
     "exposure_label": "Your gold",
@@ -122,46 +124,57 @@
     "exposure_pct": null
    }
   ],
-  "early": [],
-  "fetched_at": "2026-12-27T05:46+07:00"
+  "early": [
+   {
+    "label": "S&P 500 futures",
+    "change": "▼ 0.05%",
+    "dir": "neg"
+   },
+   {
+    "label": "Nasdaq-100 futures",
+    "change": "▼ 0.09%",
+    "dir": "neg"
+   }
+  ],
+  "fetched_at": "2026-12-28T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "Korea ends 2026 about halfway back from its June peak.",
-   "text": "The KOSPI roughly doubled in the first half, then fell nearly half by late November. It is back near 5,000 now. SCBKEQTG is priced at its 24 Dec NAV this morning.",
-   "dir": "watch",
+   "lead": "SK hynix starts mass output of its next memory chip early.",
+   "text": "The eight-layer HBM4E chip is in volume production ahead of plan, and Samsung says its own start comes in the first half of 2027. Korea is 16.6% of your portfolio, mostly through one fund.",
+   "dir": "pos",
    "exposure_pct": 16.6,
    "exposure_label": "Korea"
   },
   {
-   "lead": "Coinbase lost an estimated $86 million in a Christmas Day hack.",
-   "text": "The company says customer funds were not affected and the bug is fixed. The loss figure is an onchain estimate, not a Coinbase number.",
-   "dir": "neg",
-   "exposure_pct": 0.4,
-   "exposure_label": "Crypto"
+   "lead": "Asia opens quietly as fresh US chip export limits on China weigh.",
+   "text": "Bloomberg's morning wrap describes a cautious start to the holiday-shortened week. Bitcoin is near $49,500 after a 0.36% daily gain on the dashboard.",
+   "dir": "watch",
+   "exposure_pct": 3.5,
+   "exposure_label": "Tech & AI"
   },
   {
-   "lead": "Bitcoin is down 1.4% over 24 hours, near $49,150.",
-   "text": "Two exchange-security stories broke over the holiday. Neither source ties them to price moves, so treat the link as unproven.",
-   "dir": "neg",
-   "exposure_pct": 2.8,
-   "exposure_label": "Crypto"
+   "lead": "Bond traders turn to the Fed minutes in a thin year-end week.",
+   "text": "Treasury trading winds down for the holidays, so the minutes could move yields more than usual. The US is 26% of your portfolio.",
+   "dir": "watch",
+   "exposure_pct": 14.4,
+   "exposure_label": "United States"
   }
  ],
  "also": [
-  "Quiet holiday weekend: US and Asian closes are from 24–25 Dec",
-  "RMF and Thai ESG purchase cut-offs fall in late December",
-  "MPWR dividend record date is 31 Dec"
+  "Thai exports rose 29.7% in November, a 65-month high",
+  "Thailand-EFTA trade deal starts 1 Jan",
+  "Korea plans to move the central bank to Sejong"
  ],
  "stories": [
   {
-   "id": "korea-year-end",
+   "id": "sk-hynix-hbm4e",
    "group": "Korea",
-   "headline": "KOSPI's 2026 round trip: a 101% first half, then a near-halving to November",
-   "when": "Sun 27 Dec · year-end review",
-   "what": "The KOSPI started the year at 4,224.53 and gained 101.4% in the first half. It hit an intraday record of 9,385.59 on 19 June. It then fell to an intraday low of 4,586.80 on 23 November and is back around the 5,000 level in December. The last close the dashboard has is 5,246.43 on 24 December, up 0.44%. Average daily turnover fell from 50 trillion won in May and June to 17 trillion in December.",
-   "why": "Korea is your second-largest exposure at about 16.6%, mostly through SCBKEQTG. The dashboard prices that fund at its 24 Dec NAV this morning, and refreshes again at 11:30. The sharp swings show how much the fund's value depends on a few chip-heavy stocks.",
-   "dir": "watch",
+   "headline": "SK hynix begins volume production of HBM4E memory ahead of schedule",
+   "when": "Sun 27 Dec",
+   "what": "SK hynix said it has started mass production of HBM4E, an eight-layer 32 GB chip running at 16 Gbps or more per pin, with at least 20% better power efficiency than HBM4. Samsung sent 12-layer samples in May and has said it plans mass production in the first half of 2027.",
+   "why": "SK hynix and Samsung are the two biggest names in Korean equity funds, so this race affects SCBKEQTG and EWY. An early start can help with customer qualification, but the memory sector has swung sharply this year.",
+   "dir": "pos",
    "impact": 2,
    "exposure_pct": 16.6,
    "holdings": [
@@ -174,26 +187,33 @@
      "weight": 1.9
     }
    ],
-   "verify": "single",
-   "verify_note": "One outlet, a year-end review",
+   "verify": "multi",
+   "verify_note": "Korea Herald and Bloomberg both report the start",
    "sources": [
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/economy/20261227/korean-stocks-see-record-rally-sharp-reversal-in-2026",
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10980844",
      "tier": "regional",
      "primary": false,
      "paywall": false
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
     }
    ],
    "related": [
     {
-     "label": "Also: Korea's AI-driven exports",
-     "headline": "Korean exports passed $1 trillion, led by chips",
-     "text": "January to November exports totalled $1.05 trillion, and chips were 51.8% of November shipments. The OECD expects growth to slow to 3.1% in 2027 from 3.8% in 2026. The regional lender group AMRO warned that a fall in AI investment or chip prices could hit stocks.",
+     "label": "Year in review",
+     "headline": "Seoul's stock market ends 2026 near where it began",
+     "text": "The Korea Herald says the KOSPI topped 9,000 in June, then fell to an intraday low of 4,586.80 on 23 Nov. It was around 5,000 in December. Oil, rate hikes and doubts over AI profits are cited. The dashboard shows KOSPI at 5,246.43 on 24 Dec.",
      "sources": [
       {
-       "name": "Korea Times",
-       "url": "https://www.koreatimes.co.kr/economy/20261227/s-korea-reaps-benefits-of-ai-boom-in-2026-but-worries-grow-over-what-comes-next",
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10980837",
        "tier": "regional",
        "primary": false,
        "paywall": false
@@ -204,51 +224,106 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+2026+year-end"
+     "url": "https://www.reuters.com/site-search/?query=SK+hynix+HBM4E+mass+production"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+2026+year-end"
+     "url": "https://www.ft.com/search?q=SK+hynix+HBM4E+mass+production"
     }
    ],
    "set_links": []
   },
   {
-   "id": "coinbase-christmas-hack",
-   "group": "Crypto",
-   "headline": "Coinbase loses an estimated $86 million to a bug in deposit handling",
-   "when": "Fri 25 Dec",
-   "what": "Per The Block's reading of onchain data, 43 wallets drew out about $81.4 million of USDC and $5 million of cbBTC on Christmas Day. The loss is larger than Coinbase's $61.7 million operating income last quarter. Coinbase's security chief called it a small amount of corporate cash, said customer funds were not affected, and said the bug is patched. Coinbase has not confirmed the exact amount.",
-   "why": "You hold COIN directly, a very small position. The reported loss is large against one quarter's operating income but small against the company's size. The main questions are whether the bug was truly confined and whether any regulators respond.",
-   "dir": "neg",
+   "id": "bok-rates",
+   "group": "Korea",
+   "headline": "Bank of Korea keeps rate path open after November hike to 3.25%",
+   "when": "Thu 26 Nov and Sun 27 Dec",
+   "what": "On 26 Nov the Bank raised its base rate by 0.25 points to 3.25%, with two of seven board members voting to hold. It gave no fixed path and said it would weigh inflation, growth and financial stability. Bloomberg reports its year-ahead statement dropped wording on possible further hikes.",
+   "why": "Higher Korean rates weigh on equity valuations and the won, which feed into SCBKEQTG and EWY. Dropping the hike wording suggests a pause is more open, but this rests on one press report of the statement, which I could not open.",
+   "dir": "neutral",
    "impact": 1,
-   "exposure_pct": 0.4,
+   "exposure_pct": 16.6,
    "holdings": [
     {
-     "name": "COIN",
-     "weight": 0.4
+     "name": "SCBKEQTG",
+     "weight": 14.7
+    },
+    {
+     "name": "EWY",
+     "weight": 1.9
     }
    ],
-   "verify": "single",
-   "verify_note": "Single outlet; loss figure is an onchain estimate",
+   "verify": "primary",
+   "verify_note": "Nov decision on BOK page; 27 Dec wording Bloomberg only",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-     "tier": "regional",
-     "primary": false,
+     "name": "Bank of Korea",
+     "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11067086&menuNo=400423",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
     }
    ],
    "related": [],
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Coinbase+Christmas+Day+hack"
+     "url": "https://www.reuters.com/site-search/?query=Bank+of+Korea+2027+policy+statement"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Coinbase+Christmas+Day+hack"
+     "url": "https://www.ft.com/search?q=Bank+of+Korea+2027+policy+statement"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "fed-minutes-week",
+   "group": "United States",
+   "headline": "Fed minutes are the main event for Treasuries in a holiday week",
+   "when": "Sun 27 Dec",
+   "what": "Bloomberg says bond markets will focus on the minutes of the latest Fed meeting as trading thins out. The dashboard shows the S&P 500 at 7,430.93 on 24 Dec (up 0.71%) and the 10-year yield at 5.03%.",
+   "why": "Your largest holding is the S&P 500 feeder, ES-US500RMF. Thin holiday trading can exaggerate moves, so a surprise in the minutes may show up in US stocks and the baht value of your US funds.",
+   "dir": "watch",
+   "impact": 2,
+   "exposure_pct": 17.1,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.4
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.7
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Single outlet; minutes not yet released",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Fed+minutes+December+Treasury+yields"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Fed+minutes+December+Treasury+yields"
     }
    ],
    "set_links": []
@@ -256,19 +331,37 @@
  ],
  "briefly": [
   {
-   "headline": "Report: North Korean hackers breached Binance staff computers",
-   "text": "The Block, relaying another outlet's report, says at least five Binance staff were hit, two of them executives. Binance says it handled the incidents and found no sign institutional client assets were at risk. The report links no price move to BNB.",
-   "exposure_pct": 0.9,
-   "exposure_label": "Crypto",
+   "headline": "Thai exports hit a 65-month high growth rate in November",
+   "text": "A Bangkok Post summary of Trade Policy and Strategy Office data says exports grew 29.7% year on year to $35.7 billion. That supports the Thai holdings, 24.4% of your portfolio. I could not open the full article, as Bangkok Post sends AI tools to a paid gateway.",
+   "exposure_pct": 24.4,
+   "exposure_label": "Thailand",
    "verify": "single",
-   "verify_note": "Single outlet, secondhand report",
+   "verify_note": "Single source, feed summary only",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/business/general/3378669/exports-record-robust-november-expansion",
      "tier": "regional",
      "primary": false,
      "paywall": false
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Bitcoin approaches $50,000 as Asia opens",
+   "text": "Bloomberg's wrap says bitcoin climbed toward $50,000. The dashboard shows $49,474, up 0.36% in 24 hours. Crypto is 4.1% of your portfolio.",
+   "exposure_pct": 2.0,
+   "exposure_label": "Crypto",
+   "verify": "single",
+   "verify_note": "Single source",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
     }
    ],
    "set_links": []
@@ -311,11 +404,6 @@
  "radar": [],
  "quiet": [
   {
-   "name": "ES-US500RMF",
-   "weight": 14.4,
-   "set_url": null
-  },
-  {
    "name": "K-GHRMF",
    "weight": 5.3,
    "set_url": null
@@ -331,11 +419,6 @@
    "set_url": null
   },
   {
-   "name": "BFLRMF",
-   "weight": 3.5,
-   "set_url": null
-  },
-  {
    "name": "BCARERMF",
    "weight": 3.2,
    "set_url": null
@@ -346,48 +429,8 @@
    "set_url": null
   },
   {
-   "name": "K-USA-A(D)",
-   "weight": 2.7,
-   "set_url": null
-  },
-  {
-   "name": "GULF",
-   "weight": 2.6,
-   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
-  },
-  {
-   "name": "UTSB-THAIESG",
-   "weight": 2.5,
-   "set_url": null
-  },
-  {
-   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
-   "weight": 2.0,
-   "set_url": null
-  },
-  {
-   "name": "K-TNZ-ThaiESG",
-   "weight": 2.0,
-   "set_url": null
-  },
-  {
    "name": "UOBSG-N",
    "weight": 1.8,
-   "set_url": null
-  },
-  {
-   "name": "ASP-SME-A",
-   "weight": 1.7,
-   "set_url": null
-  },
-  {
-   "name": "SCBTAPX(25D)",
-   "weight": 1.7,
-   "set_url": null
-  },
-  {
-   "name": "BFRMF",
-   "weight": 1.6,
    "set_url": null
   },
   {
@@ -401,18 +444,8 @@
    "set_url": null
   },
   {
-   "name": "B-EQUITY",
-   "weight": 1.3,
-   "set_url": null
-  },
-  {
    "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
    "weight": 1.2,
-   "set_url": null
-  },
-  {
-   "name": "KF-ASET50-L",
-   "weight": 1.0,
    "set_url": null
   },
   {
@@ -421,23 +454,13 @@
    "set_url": null
   },
   {
-   "name": "SCBSET-SSFX",
+   "name": "BNB",
    "weight": 0.9,
-   "set_url": null
-  },
-  {
-   "name": "B-MIXED75",
-   "weight": 0.8,
    "set_url": null
   },
   {
    "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
    "weight": 0.8,
-   "set_url": null
-  },
-  {
-   "name": "BERMF",
-   "weight": 0.7,
    "set_url": null
   },
   {
@@ -451,11 +474,6 @@
    "set_url": null
   },
   {
-   "name": "ASP-AIEQ",
-   "weight": 0.6,
-   "set_url": null
-  },
-  {
    "name": "ASP-JHC",
    "weight": 0.5,
    "set_url": null
@@ -465,7 +483,7 @@
  "thai_stocks": [
   {
    "symbol": "GULF",
-   "weight": 2.59,
+   "weight": 2.58,
    "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
   },
   {
@@ -475,7 +493,7 @@
   },
   {
    "symbol": "BANPU",
-   "weight": 0.41,
+   "weight": 0.4,
    "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
   },
   {
