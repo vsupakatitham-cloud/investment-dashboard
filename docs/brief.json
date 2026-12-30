@@ -1,123 +1,123 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-29",
- "generated_at": "2026-12-29T05:47+07:00",
+ "edition_date": "2026-12-31",
+ "generated_at": "2026-12-31T05:47+07:00",
  "window": {
-  "from": "2026-12-28T06:00+07:00",
-  "to": "2026-12-29T05:46+07:00"
+  "from": "2026-12-30T06:00+07:00",
+  "to": "2026-12-31T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-29",
+ "portfolio_as_of": "2026-12-31",
  "read_minutes": 3,
  "stats": {
   "stories": 3,
-  "short_items": 2,
+  "short_items": 1,
   "outlets": 3,
   "outlet_names": [
+   "Federal Reserve",
    "Korea Herald",
-   "Korea Times",
-   "The Block"
+   "Korea Times"
   ],
-  "primary_checked": 0
+  "primary_checked": 1
  },
  "markets": {
   "tiles": [
    {
     "label": "SET",
-    "value": "1,468.94",
+    "value": "1,487.13",
     "change": "▲ 0.09%",
     "dir": "pos",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.5
+    "exposure_pct": 24.7
    },
    {
     "label": "S&P 500",
-    "value": "7,418.97",
-    "change": "▼ 0.16%",
+    "value": "7,331.44",
+    "change": "▼ 0.84%",
     "dir": "neg",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your US large cap",
     "exposure_pct": 17.1
    },
    {
     "label": "KOSPI",
-    "value": "5,139.09",
-    "change": "▼ 2.05%",
+    "value": "5,177.80",
+    "change": "▼ 1.16%",
     "dir": "neg",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your Korea",
-    "exposure_pct": 16.6
+    "exposure_pct": 16.4
    },
    {
     "label": "USD/THB",
-    "value": "34.01",
+    "value": "33.98",
     "change": "▼ 0.03%",
     "dir": "neutral",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
-    "exposure_pct": 13.3
+    "exposure_pct": 13.2
    },
    {
     "label": "Nasdaq",
-    "value": "25,090.63",
-    "change": "▼ 0.38%",
+    "value": "24,729.82",
+    "change": "▼ 0.83%",
     "dir": "neg",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your US stocks",
-    "exposure_pct": 9.2
+    "exposure_pct": 9.1
    },
    {
     "label": "VN-Index",
-    "value": "1,556.94",
-    "change": "▼ 1.03%",
-    "dir": "neg",
-    "asof_date": "2026-12-28",
+    "value": "1,574.46",
+    "change": "▲ 0.18%",
+    "dir": "pos",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your Vietnam",
     "exposure_pct": 5.7
    },
    {
     "label": "Bitcoin",
-    "value": "$48,620",
-    "change": "▼ 1.26%",
-    "dir": "neg",
-    "asof_date": "2026-12-28",
+    "value": "$49,773",
+    "change": "▲ 3.62%",
+    "dir": "pos",
+    "asof_date": "2026-12-30",
     "window": "24h",
     "exposure_label": "Your crypto",
-    "exposure_pct": 4.0
+    "exposure_pct": 4.1
    },
    {
     "label": "China A50",
-    "value": "12,672.79",
-    "change": "▼ 0.54%",
-    "dir": "neg",
-    "asof_date": "2026-12-28",
+    "value": "12,959.01",
+    "change": "▲ 1.69%",
+    "dir": "pos",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your China",
     "exposure_pct": 3.6
    },
    {
     "label": "Gold",
-    "value": "$3,607",
-    "change": "▼ 1.09%",
+    "value": "$3,537",
+    "change": "▼ 0.76%",
     "dir": "neg",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "24h",
     "exposure_label": "Your gold",
     "exposure_pct": 1.8
    },
    {
     "label": "US 10-year",
-    "value": "5.04%",
-    "change": "▲ 1 bp",
+    "value": "5.06%",
+    "change": "▼ 1 bp",
     "dir": "neutral",
-    "asof_date": "2026-12-28",
+    "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Rates",
     "exposure_pct": null
@@ -126,115 +126,56 @@
   "early": [
    {
     "label": "S&P 500 futures",
-    "change": "▼ 0.16%",
+    "change": "▼ 0.93%",
     "dir": "neg"
    },
    {
     "label": "Nasdaq-100 futures",
-    "change": "▼ 0.25%",
+    "change": "▼ 0.78%",
     "dir": "neg"
    }
   ],
-  "fetched_at": "2026-12-29T05:46+07:00"
+  "fetched_at": "2026-12-31T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "Seoul stocks fell 2% on worries about tighter US chip export rules.",
-   "text": "KOSPI closed at 5,139.09, down 2.05%. SK hynix lost 3.74% and Samsung Electronics 2.72%. Your dashboard still prices SCBKEQTG at its 24 Dec NAV, so Monday's fall is not in that number yet.",
-   "dir": "neg",
-   "exposure_pct": 16.6,
-   "exposure_label": "Korea"
-  },
-  {
-   "lead": "US stocks slipped, with the 10-year yield above 5% and rate-hike worries alive.",
-   "text": "The S&P 500 fell 0.16% and the Nasdaq 0.38% on Monday. The 10-year yield sits at 5.04%. US strikes on Cuba add a geopolitical headline, but no market impact is reported yet.",
-   "dir": "neg",
-   "exposure_pct": 21.1,
+   "lead": "Fed minutes: almost all officials expect more rate hikes.",
+   "text": "The December hike to 4–4.25% was unanimous. Inflation is seen as stuck, with core PCE at 3.3%. The 10-year Treasury yield is about 5.06%, and US stocks fell again.",
+   "dir": "watch",
+   "exposure_pct": 17.1,
    "exposure_label": "United States"
   },
   {
-   "lead": "Bitcoin is near $48,600 as Strategy paused its buying for a week.",
-   "text": "Strategy bought no bitcoin last week and spent $243 million buying back preferred shares. Its paper loss on bitcoin is reported at about $23 billion. Bitcoin is down 1.26% in 24 hours.",
+   "lead": "KOSPI fell 1.16% on the last trading day of 2026.",
+   "text": "Chip stocks led the drop on worries about US limits on chips going to China. SCBKEQTG is still priced at its 28 Dec NAV, so this fall is not in your numbers yet.",
    "dir": "neg",
-   "exposure_pct": 1.9,
-   "exposure_label": "Crypto"
+   "exposure_pct": 16.4,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "The S&P 500 fell for a third day, down 0.84%.",
+   "text": "Big tech and chip names led the slide in thin year-end trading. Your two US index funds are priced at 28 Dec, so about a 1.2% market drop since then is not yet in them.",
+   "dir": "neg",
+   "exposure_pct": 22.6,
+   "exposure_label": "United States"
   }
  ],
  "also": [
-  "VN-Index fell 1.03% on Monday",
-  "Gold dropped 1.09% to $3,607",
-  "SET index edged up 0.09% to 1,468.94"
+  "Bitcoin up 3.6% to about $49,800 over 24 hours",
+  "Gold down 0.8% to $3,537; UOBSG-N is priced at 28 Dec",
+  "MPWR dividend record date is today; last day for 2026 RMF/ESG buys"
  ],
  "stories": [
   {
-   "id": "kospi-chip-export-worries",
-   "group": "Korea",
-   "headline": "KOSPI drops over 2% as chip export curb fears hit Samsung and SK hynix",
-   "when": "Mon 28 Dec · close, Seoul",
-   "what": "KOSPI lost 107.34 points, or 2.05%, to close at 5,139.09, ending a two-day gain. Investors worried that tighter US limits on chip exports to China would become law. SK hynix fell 3.74% to 1.13 million won and Samsung Electronics fell 2.72% to 178,700 won. Hyundai Motor dropped 4.75%. Foreign investors were net buyers of 1.7 trillion won, while individuals sold 2.16 trillion won. Year-end selling to avoid a large-shareholder tax status was also cited.",
-   "why": "Chipmakers are the biggest weights in Korean equity funds, so your Korea holdings (about 16.6% of the portfolio) are exposed to this move. This morning your dashboard prices SCBKEQTG at its 24 Dec NAV, so Monday's fall is not in it yet. The dashboard refreshes again at 11:30, when newer fund NAVs usually arrive.",
-   "dir": "neg",
-   "impact": 3,
-   "exposure_pct": 16.6,
-   "holdings": [
-    {
-     "name": "SCBKEQTG",
-     "weight": 14.7
-    },
-    {
-     "name": "EWY",
-     "weight": 1.9
-    }
-   ],
-   "verify": "single",
-   "verify_note": "Single outlet; index level matches the dashboard tile",
-   "sources": [
-    {
-     "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10981915",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [
-    {
-     "label": "Also in Seoul",
-     "headline": "SK hynix US-listed shares trade far above the Seoul price",
-     "text": "SK hynix depositary receipts in the US trade more than 40% above the Seoul price. A cap on converting ordinary shares limits arbitrage. The monthly average gap was 43.8% in November.",
-     "sources": [
-      {
-       "name": "Korea Herald",
-       "url": "https://www.koreaherald.com/article/10981822",
-       "tier": "regional",
-       "primary": false,
-       "paywall": false
-      }
-     ]
-    }
-   ],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+chip+export+curbs+SK+hynix+Samsung"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+chip+export+curbs+SK+hynix+Samsung"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "us-stocks-yields-cuba",
+   "id": "fed-minutes-more-hikes",
    "group": "United States",
-   "headline": "Wall Street eases on Monday; yields stay above 5% as US strikes Cuba",
-   "when": "Mon 28 Dec · US close",
-   "what": "The S&P 500 closed at 7,418.97, down 0.16%, and the Nasdaq at 25,090.63, down 0.38%. The 10-year Treasury yield is 5.04%. Futures point slightly lower this morning, S&P 500 down 0.16% and Nasdaq-100 down 0.25%. President Trump said US forces struck military sites in Havana; Cuba cut diplomatic ties and asked for a UN Security Council meeting. Russia and China condemned the strike. Reports did not describe any market effect.",
-   "why": "US funds and shares make up about 26% of the portfolio, so a modest dip plus high yields matter mostly for sentiment. Last week's reports said markets expect more Fed rate rises in 2027. ES-US500RMF and K-USA-A(D) are priced at 23-24 Dec NAVs this morning, so Monday's small fall is not in them yet.",
+   "headline": "Fed minutes show unanimous December hike and broad support for more increases",
+   "when": "Wed 30 Dec · 14:00 ET",
+   "what": "The minutes of the 8–9 December meeting say the Fed raised its target range by a quarter point to 4–4.25%, with no dissent. Almost all participants judged that further increases would likely be appropriate. A couple said larger moves could be needed if inflation does not improve. PCE inflation was 3.8% in October (core 3.3%), and most said progress had stalled. Unemployment was 4.0% in November.",
+   "why": "Higher-for-longer US rates tend to pressure share valuations and support the dollar against the baht. The US is your largest region at about 26%, mostly through S&P 500 funds, so this is the main driver behind today's weaker US tone. Korea Times reports traders see about an 85% chance of another quarter-point hike.",
    "dir": "watch",
-   "impact": 2,
-   "exposure_pct": 24.0,
+   "impact": 3,
+   "exposure_pct": 23.9,
    "holdings": [
     {
      "name": "ES-US500RMF",
@@ -242,82 +183,34 @@
     },
     {
      "name": "AAPL",
-     "weight": 4.0
+     "weight": 3.9
     },
     {
      "name": "K-USA-A(D)",
-     "weight": 2.7
+     "weight": 2.8
     },
     {
      "name": "META",
-     "weight": 1.6
+     "weight": 1.5
     },
     {
      "name": "TSLA",
      "weight": 1.3
     }
    ],
-   "verify": "single",
-   "verify_note": "Index levels from the dashboard tiles; Cuba details from one outlet",
+   "verify": "primary",
+   "verify_note": "Checked against the FOMC minutes",
    "sources": [
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261229/what-we-know-so-far-about-us-strikes-on-cuba?utm_source=rss",
-     "tier": "regional",
-     "primary": false,
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
-    }
-   ],
-   "related": [
-    {
-     "label": "Last week's rate backdrop",
-     "headline": "Markets lean toward more Fed hikes",
-     "text": "A report on the 25 Dec session said investors expect at least two more Fed rate increases in 2027 after food and living costs rose 3.8% from a year earlier.",
-     "sources": [
-      {
-       "name": "Korea Times",
-       "url": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-in-final-abbreviated-day-of-trading-for-the-week",
-       "tier": "regional",
-       "primary": false,
-       "paywall": false
-      }
-     ]
-    }
-   ],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Wall+Street+stocks+Treasury+yield+Fed+hikes"
     },
     {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Wall+Street+stocks+Treasury+yield+Fed+hikes"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "strategy-pauses-bitcoin-buying",
-   "group": "Crypto",
-   "headline": "Strategy skips bitcoin buying and repurchases preferred stock",
-   "when": "Mon 28 Dec · filing week 21-27 Dec",
-   "what": "Strategy raised $300 million by selling common shares in the week to 27 December. It spent $242.6 million repurchasing its STRC preferred stock and bought no bitcoin. Its holding stays at 855,000 BTC, bought at an average of $75,340, against a price near $48,500. Strive added 94 BTC. Bitcoin is $48,620, down 1.26% in 24 hours.",
-   "why": "Bitcoin is your largest crypto position, at about 1.9% of the portfolio. The largest corporate buyer stepping back removes one source of demand and shows strain on the funding of these treasury firms. It does not change what you hold.",
-   "dir": "neg",
-   "impact": 1,
-   "exposure_pct": 1.9,
-   "holdings": [
-    {
-     "name": "BTC",
-     "weight": 1.9
-    }
-   ],
-   "verify": "single",
-   "verify_note": "Single outlet reporting the company filing; filing itself not opened",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -327,11 +220,107 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Strategy+bitcoin+pause+STRC+buyback"
+     "url": "https://www.reuters.com/site-search/?query=Fed+minutes+December+2026"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Strategy+bitcoin+pause+STRC+buyback"
+     "url": "https://www.ft.com/search?q=Fed+minutes+December+2026"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "us-stocks-third-drop",
+   "group": "United States",
+   "headline": "Wall Street slips for a third day as tech and chip shares lead losses",
+   "when": "Wed 30 Dec · US session",
+   "what": "The S&P 500 closed down 0.84% at 7,331 and the Nasdaq down 0.83%. Korea Times reports Meta fell 2.6%, Apple 1.5% and Nvidia 2.5% in the afternoon. Chip shares lagged ahead of a US law that tightens China's access to advanced chips, which starts Friday. The S&P is still up about 7% for 2026. S&P 500 futures were down 0.93% this morning.",
+   "why": "ES-US500RMF and K-USA-A(D) are priced at their 28 Dec NAV. The S&P 500 is down about 1.2% since then, so that fall will show up in the next NAV update. Your Apple and Meta shares are priced as of this morning.",
+   "dir": "neg",
+   "impact": 2,
+   "exposure_pct": 22.6,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.4
+    },
+    {
+     "name": "AAPL",
+     "weight": 3.9
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.8
+    },
+    {
+     "name": "META",
+     "weight": 1.5
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One news source; index levels from market data",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Wall+Street+stocks+third+day"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Wall+Street+stocks+third+day"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "kospi-chip-curbs",
+   "group": "Korea",
+   "headline": "KOSPI drops 1.16% on chip-export worries as the year's trading ends",
+   "when": "Wed 30 Dec · Seoul close",
+   "what": "The KOSPI fell 60.64 points to 5,177.80. Samsung Electronics lost 2.76% and SK hynix 2.85%. The won traded at about 1,333 per dollar. Foreign investors sold a net 919.5 billion won, while individuals bought a net 1.14 trillion won. The Korea Herald cites worries about limits on AI development and a US bill tightening chip exports to China. Markets are shut Thursday and Friday.",
+   "why": "Korea is about 16% of your portfolio. This morning your dashboard prices SCBKEQTG at its 28 Dec NAV, and the KOSPI had gained about 1.9% by the 29 Dec close, before Wednesday's fall. Neither move is in your numbers yet. Newer NAVs usually arrive at the 11:30 refresh. EWY trades in New York, so its price already moves with US sentiment.",
+   "dir": "neg",
+   "impact": 3,
+   "exposure_pct": 16.4,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.6
+    },
+    {
+     "name": "EWY",
+     "weight": 1.8
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One news source; index level from market data",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10984416",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix"
     }
    ],
    "set_links": []
@@ -339,34 +328,16 @@
  ],
  "briefly": [
   {
-   "headline": "Vietnam licenses its first crypto exchange",
-   "text": "Vietnam approved Sacom Crypto Asset Exchange as its first licensed exchange, the company said on Monday. VN-Index fell 1.03% on the day.",
-   "exposure_pct": 4.2,
-   "exposure_label": "Vietnam",
-   "verify": "single",
-   "verify_note": "Single source",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "headline": "Korea plans a quantum-proof upgrade for banking and crypto systems",
-   "text": "South Korea's financial regulator plans a public-private body in January 2027 to draw up a roadmap for post-quantum encryption across finance and crypto.",
-   "exposure_pct": 16.6,
+   "headline": "Korea blocks Naver Financial's takeover of Upbit operator Dunamu",
+   "text": "The Fair Trade Commission rejected the deal over competition concerns in search, payments and digital asset trading. It cited won-backed stablecoins as one reason. It matters little to your holdings directly, but it shows regulators in Korea are wary of crypto consolidation.",
+   "exposure_pct": 16.4,
    "exposure_label": "Korea",
    "verify": "single",
    "verify_note": "Single source",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10984177",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -377,7 +348,7 @@
  ],
  "upcoming": [
   {
-   "dow": "Thu",
+   "dow": "Today",
    "day": "31",
    "mon": "Dec",
    "date": "2026-12-31",
@@ -396,7 +367,7 @@
    }
   },
   {
-   "dow": "Thu",
+   "dow": "Today",
    "day": "31",
    "mon": "Dec",
    "date": "2026-12-31",
@@ -417,6 +388,11 @@
    "set_url": null
   },
   {
+   "name": "K-VIETNAMRMF",
+   "weight": 4.2,
+   "set_url": null
+  },
+  {
    "name": "BFLRMF",
    "weight": 3.5,
    "set_url": null
@@ -428,7 +404,7 @@
   },
   {
    "name": "K-CHX",
-   "weight": 2.7,
+   "weight": 2.8,
    "set_url": null
   },
   {
@@ -442,12 +418,17 @@
    "set_url": null
   },
   {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
    "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
    "weight": 2.0,
    "set_url": null
   },
   {
-   "name": "K-TNZ-ThaiESG",
+   "name": "BTC",
    "weight": 2.0,
    "set_url": null
   },
@@ -513,7 +494,7 @@
   },
   {
    "name": "BERMF",
-   "weight": 0.7,
+   "weight": 0.8,
    "set_url": null
   },
   {
@@ -541,7 +522,7 @@
  "thai_stocks": [
   {
    "symbol": "GULF",
-   "weight": 2.58,
+   "weight": 2.6,
    "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
   },
   {
@@ -550,18 +531,18 @@
    "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
   },
   {
+   "symbol": "BBL",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
    "symbol": "BANPU",
    "weight": 0.41,
    "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
   },
   {
-   "symbol": "BBL",
-   "weight": 0.4,
-   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
-  },
-  {
    "symbol": "RJH",
-   "weight": 0.4,
+   "weight": 0.41,
    "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
   },
   {
@@ -575,14 +556,14 @@
    "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
   },
   {
+   "symbol": "NCAP",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
    "symbol": "HUMAN",
    "weight": 0.22,
    "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
-  },
-  {
-   "symbol": "NCAP",
-   "weight": 0.22,
-   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
   },
   {
    "symbol": "NETBAY",
@@ -620,7 +601,40 @@
    "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
   }
  ],
- "nav_lags": [],
+ "nav_lags": [
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1457,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-12-29",
+   "proxy_move_since_nav": 0.0193
+  },
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1438,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-30",
+   "proxy_move_since_nav": -0.0118
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0275,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-30",
+   "proxy_move_since_nav": -0.0118
+  },
+  {
+   "fund": "UOBSG-N",
+   "weight": 0.0184,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "GC=F",
+   "proxy_last_date": "2026-12-30",
+   "proxy_move_since_nav": -0.0183
+  }
+ ],
  "method": {
   "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
   "press": [
