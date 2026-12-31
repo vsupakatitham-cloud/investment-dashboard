@@ -1,24 +1,25 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2026-12-31",
- "generated_at": "2026-12-31T05:47+07:00",
+ "edition_date": "2027-01-01",
+ "generated_at": "2027-01-01T05:48+07:00",
  "window": {
-  "from": "2026-12-30T06:00+07:00",
-  "to": "2026-12-31T05:46+07:00"
+  "from": "2026-12-31T06:00+07:00",
+  "to": "2027-01-01T05:46+07:00"
  },
- "portfolio_as_of": "2026-12-31",
- "read_minutes": 3,
+ "portfolio_as_of": "2027-01-01",
+ "read_minutes": 4,
  "stats": {
-  "stories": 3,
-  "short_items": 1,
-  "outlets": 3,
+  "stories": 5,
+  "short_items": 2,
+  "outlets": 4,
   "outlet_names": [
    "Federal Reserve",
    "Korea Herald",
-   "Korea Times"
+   "Korea Times",
+   "The Block"
   ],
-  "primary_checked": 1
+  "primary_checked": 2
  },
  "markets": {
   "tiles": [
@@ -34,10 +35,10 @@
    },
    {
     "label": "S&P 500",
-    "value": "7,331.44",
-    "change": "▼ 0.84%",
+    "value": "7,265.61",
+    "change": "▼ 0.90%",
     "dir": "neg",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Your US large cap",
     "exposure_pct": 17.1
@@ -54,70 +55,70 @@
    },
    {
     "label": "USD/THB",
-    "value": "33.98",
-    "change": "▼ 0.03%",
+    "value": "34.09",
+    "change": "▲ 0.32%",
     "dir": "neutral",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Your USD-priced holdings",
     "exposure_pct": 13.2
    },
    {
     "label": "Nasdaq",
-    "value": "24,729.82",
-    "change": "▼ 0.83%",
+    "value": "24,493.17",
+    "change": "▼ 0.96%",
     "dir": "neg",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Your US stocks",
     "exposure_pct": 9.1
    },
    {
     "label": "VN-Index",
-    "value": "1,574.46",
-    "change": "▲ 0.18%",
+    "value": "1,579.95",
+    "change": "▲ 0.35%",
     "dir": "pos",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Your Vietnam",
     "exposure_pct": 5.7
    },
    {
     "label": "Bitcoin",
-    "value": "$49,773",
-    "change": "▲ 3.62%",
-    "dir": "pos",
-    "asof_date": "2026-12-30",
+    "value": "$49,593",
+    "change": "▼ 0.70%",
+    "dir": "neg",
+    "asof_date": "2026-12-31",
     "window": "24h",
     "exposure_label": "Your crypto",
     "exposure_pct": 4.1
    },
    {
     "label": "China A50",
-    "value": "12,959.01",
-    "change": "▲ 1.69%",
+    "value": "12,975.44",
+    "change": "▲ 0.13%",
     "dir": "pos",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Your China",
     "exposure_pct": 3.6
    },
    {
     "label": "Gold",
-    "value": "$3,537",
-    "change": "▼ 0.76%",
-    "dir": "neg",
-    "asof_date": "2026-12-30",
+    "value": "$3,589",
+    "change": "▲ 1.56%",
+    "dir": "pos",
+    "asof_date": "2026-12-31",
     "window": "24h",
     "exposure_label": "Your gold",
     "exposure_pct": 1.8
    },
    {
     "label": "US 10-year",
-    "value": "5.06%",
-    "change": "▼ 1 bp",
+    "value": "5.20%",
+    "change": "▲ 14 bp",
     "dir": "neutral",
-    "asof_date": "2026-12-30",
+    "asof_date": "2026-12-31",
     "window": "close",
     "exposure_label": "Rates",
     "exposure_pct": null
@@ -126,60 +127,60 @@
   "early": [
    {
     "label": "S&P 500 futures",
-    "change": "▼ 0.93%",
+    "change": "▼ 1.16%",
     "dir": "neg"
    },
    {
     "label": "Nasdaq-100 futures",
-    "change": "▼ 0.78%",
+    "change": "▼ 1.25%",
     "dir": "neg"
    }
   ],
-  "fetched_at": "2026-12-31T05:46+07:00"
+  "fetched_at": "2027-01-01T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "Fed minutes: almost all officials expect more rate hikes.",
-   "text": "The December hike to 4–4.25% was unanimous. Inflation is seen as stuck, with core PCE at 3.3%. The 10-year Treasury yield is about 5.06%, and US stocks fell again.",
-   "dir": "watch",
+   "lead": "US stocks ended 2026 lower as oil and bond yields jumped.",
+   "text": "The S&P 500 fell 0.90% to 7,265.61 and the Nasdaq fell 0.96%. The 10-year yield rose 14 bp to 5.20%. This morning your dashboard prices ES-US500RMF at its 29 Dec NAV, so a further S&P move of about 1.7% is not in it yet.",
+   "dir": "neg",
    "exposure_pct": 17.1,
    "exposure_label": "United States"
   },
   {
-   "lead": "KOSPI fell 1.16% on the last trading day of 2026.",
-   "text": "Chip stocks led the drop on worries about US limits on chips going to China. SCBKEQTG is still priced at its 28 Dec NAV, so this fall is not in your numbers yet.",
+   "lead": "The Fed minutes point to more rate rises in 2027.",
+   "text": "Nearly all officials saw further increases as likely appropriate. Inflation progress had stalled in their view. Markets lean toward a hike at the 26-27 Jan meeting, which keeps pressure on yields and growth stocks.",
+   "dir": "watch",
+   "exposure_pct": 25.8,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Your Korea fund has not yet priced the latest KOSPI drop.",
+   "text": "SCBKEQTG uses its 29 Dec NAV this morning. KOSPI fell 1.16% at its 30 Dec close. Korean inflation hit 2.9% in December, which keeps rate worries alive.",
    "dir": "neg",
    "exposure_pct": 16.4,
    "exposure_label": "Korea"
-  },
-  {
-   "lead": "The S&P 500 fell for a third day, down 0.84%.",
-   "text": "Big tech and chip names led the slide in thin year-end trading. Your two US index funds are priced at 28 Dec, so about a 1.2% market drop since then is not yet in them.",
-   "dir": "neg",
-   "exposure_pct": 22.6,
-   "exposure_label": "United States"
   }
  ],
  "also": [
-  "Bitcoin up 3.6% to about $49,800 over 24 hours",
-  "Gold down 0.8% to $3,537; UOBSG-N is priced at 28 Dec",
-  "MPWR dividend record date is today; last day for 2026 RMF/ESG buys"
+  "Healthcare funds price at 28-29 Dec NAV; proxy ETF is down about 1% since",
+  "Thai SET closed 30 Dec at 1,487.13, up 0.09%",
+  "Vietnam's VN-Index rose 0.35% to 1,579.95"
  ],
  "stories": [
   {
-   "id": "fed-minutes-more-hikes",
+   "id": "us-year-end-selloff",
    "group": "United States",
-   "headline": "Fed minutes show unanimous December hike and broad support for more increases",
-   "when": "Wed 30 Dec · 14:00 ET",
-   "what": "The minutes of the 8–9 December meeting say the Fed raised its target range by a quarter point to 4–4.25%, with no dissent. Almost all participants judged that further increases would likely be appropriate. A couple said larger moves could be needed if inflation does not improve. PCE inflation was 3.8% in October (core 3.3%), and most said progress had stalled. Unemployment was 4.0% in November.",
-   "why": "Higher-for-longer US rates tend to pressure share valuations and support the dollar against the baht. The US is your largest region at about 26%, mostly through S&P 500 funds, so this is the main driver behind today's weaker US tone. Korea Times reports traders see about an 85% chance of another quarter-point hike.",
-   "dir": "watch",
+   "headline": "Wall Street closes a weak year with a sharp last-day slide",
+   "when": "Thu 31 Dec · US close",
+   "what": "The S&P 500 closed at 7,265.61, down 0.90%, and the Nasdaq closed 0.96% lower. The 10-year Treasury yield ended at 5.20%, up 14 bp. Midday reports said all three main indexes were set for their smallest annual gains since 2022, with the S&P 500 up roughly 6% for 2026 and headed for four straight monthly declines. Chip stocks were up about 31% on the year. S&P 500 futures were down 1.16% in early trade.",
+   "why": "About 26% of your portfolio is US-linked. Your two US funds are priced at 29 Dec, so today's NAVs will show part of this fall. Apple is mostly a US large-cap story and was reported up about 24% for the year. A higher yield also pressures long-duration growth shares.",
+   "dir": "neg",
    "impact": 3,
-   "exposure_pct": 23.9,
+   "exposure_pct": 23.8,
    "holdings": [
     {
      "name": "ES-US500RMF",
-     "weight": 14.4
+     "weight": 14.3
     },
     {
      "name": "AAPL",
@@ -199,20 +200,79 @@
     }
    ],
    "verify": "primary",
-   "verify_note": "Checked against the FOMC minutes",
+   "verify_note": "Rates checked in Fed minutes; index moves from Korea Times",
    "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
     {
      "name": "Federal Reserve",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
      "tier": "primary",
      "primary": true,
      "paywall": false
+    }
+   ],
+   "related": [
+    {
+     "label": "Copper tariff",
+     "headline": "New US copper duty starts today",
+     "text": "A 15% tariff on refined copper imports took effect on 1 Jan. Copper miners rose on the news, and the report linked it to fresh inflation worries.",
+     "sources": [
+      {
+       "name": "Korea Times",
+       "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+       "tier": "regional",
+       "primary": false,
+       "paywall": false
+      }
+     ]
+    }
+   ],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Wall+Street+year-end+S%26P+500+yields"
     },
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026",
-     "tier": "regional",
-     "primary": false,
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Wall+Street+year-end+S%26P+500+yields"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "fed-minutes-more-hikes",
+   "group": "United States",
+   "headline": "Fed minutes: officials expect more rate rises next year",
+   "when": "Wed 30 Dec · 14:00 ET",
+   "what": "The Fed published minutes of its 8-9 Dec meeting. The committee voted 12-0 to lift its target range by a quarter point to 4%-4.25%. Nearly all participants saw further increases as likely appropriate. A couple said bigger moves could be needed without clear progress on inflation. October PCE inflation was 3.8%, with core at 3.3%. Unemployment was 4.0% in November. The next meeting is 26-27 Jan.",
+   "why": "Higher-for-longer rates weigh on US shares and on the funds that track them, and they lift the dollar against the baht. The USD/THB rate was 34.09 this morning, up 0.32%. It also strengthens the case against gold.",
+   "dir": "watch",
+   "impact": 3,
+   "exposure_pct": 17.1,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.3
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.8
+    }
+   ],
+   "verify": "primary",
+   "verify_note": "Checked against the Fed minutes",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "tier": "primary",
+     "primary": true,
      "paywall": false
     }
    ],
@@ -230,39 +290,22 @@
    "set_links": []
   },
   {
-   "id": "us-stocks-third-drop",
+   "id": "oil-jumps-iran",
    "group": "United States",
-   "headline": "Wall Street slips for a third day as tech and chip shares lead losses",
-   "when": "Wed 30 Dec · US session",
-   "what": "The S&P 500 closed down 0.84% at 7,331 and the Nasdaq down 0.83%. Korea Times reports Meta fell 2.6%, Apple 1.5% and Nvidia 2.5% in the afternoon. Chip shares lagged ahead of a US law that tightens China's access to advanced chips, which starts Friday. The S&P is still up about 7% for 2026. S&P 500 futures were down 0.93% this morning.",
-   "why": "ES-US500RMF and K-USA-A(D) are priced at their 28 Dec NAV. The S&P 500 is down about 1.2% since then, so that fall will show up in the next NAV update. Your Apple and Meta shares are priced as of this morning.",
+   "headline": "Oil jumps almost 7% on fears of renewed US-Iran fighting",
+   "when": "Thu 31 Dec · 11:39 ET",
+   "what": "Brent crude rose $5.63, or 6.7%, to $89.96 a barrel, and US crude rose about 6% to $80.90. Prices followed a meeting of US security officials on Iran, plus Houthi attacks on Saudi energy sites. Iran said it was ready for war. Thin holiday trading likely exaggerated the move. Brent is up about 48% for the year.",
+   "why": "Dearer oil feeds inflation, which is the reason yields and rate-hike bets rose. That hurts shares across your US, Korea and Thai holdings. Korea's 2026 inflation reached 2.7%, helped by petrol prices.",
    "dir": "neg",
    "impact": 2,
-   "exposure_pct": 22.6,
-   "holdings": [
-    {
-     "name": "ES-US500RMF",
-     "weight": 14.4
-    },
-    {
-     "name": "AAPL",
-     "weight": 3.9
-    },
-    {
-     "name": "K-USA-A(D)",
-     "weight": 2.8
-    },
-    {
-     "name": "META",
-     "weight": 1.5
-    }
-   ],
+   "exposure_pct": 25.8,
+   "holdings": [],
    "verify": "single",
-   "verify_note": "One news source; index levels from market data",
+   "verify_note": "One outlet; prices as of mid-session",
    "sources": [
     {
      "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026",
+     "url": "https://www.koreatimes.co.kr/world/20270101/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -272,41 +315,48 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Wall+Street+stocks+third+day"
+     "url": "https://www.reuters.com/site-search/?query=oil+prices+Iran+Brent+year-end"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Wall+Street+stocks+third+day"
+     "url": "https://www.ft.com/search?q=oil+prices+Iran+Brent+year-end"
     }
    ],
    "set_links": []
   },
   {
-   "id": "kospi-chip-curbs",
+   "id": "korea-kospi-inflation",
    "group": "Korea",
-   "headline": "KOSPI drops 1.16% on chip-export worries as the year's trading ends",
-   "when": "Wed 30 Dec · Seoul close",
-   "what": "The KOSPI fell 60.64 points to 5,177.80. Samsung Electronics lost 2.76% and SK hynix 2.85%. The won traded at about 1,333 per dollar. Foreign investors sold a net 919.5 billion won, while individuals bought a net 1.14 trillion won. The Korea Herald cites worries about limits on AI development and a US bill tightening chip exports to China. Markets are shut Thursday and Friday.",
-   "why": "Korea is about 16% of your portfolio. This morning your dashboard prices SCBKEQTG at its 28 Dec NAV, and the KOSPI had gained about 1.9% by the 29 Dec close, before Wednesday's fall. Neither move is in your numbers yet. Newer NAVs usually arrive at the 11:30 refresh. EWY trades in New York, so its price already moves with US sentiment.",
+   "headline": "KOSPI slips as Korean inflation hits a three-year high",
+   "when": "Wed 30 Dec close · Thu 31 Dec data",
+   "what": "KOSPI closed at 5,177.80 on 30 Dec, down 1.16%. It hit a record 9,385.59 on 19 June, then fell back toward 5,000 as foreign investors sold a net 73 trillion won from August to 22 Dec. Korea's 2026 consumer prices rose 2.7%, the most since 2023. December inflation was 2.9% and core 3.0%. Banks including Goldman Sachs and Morgan Stanley see KOSPI at 7,000-7,500 in 2027.",
+   "why": "Korea is 16% of your portfolio, mostly in SCBKEQTG, which is priced at its 29 Dec NAV this morning. The KOSPI drop since then is not in your numbers yet. The funds refresh again at 11:30. Sticky inflation could keep Korean rates high.",
    "dir": "neg",
    "impact": 3,
    "exposure_pct": 16.4,
    "holdings": [
     {
      "name": "SCBKEQTG",
-     "weight": 14.6
+     "weight": 14.5
     },
     {
      "name": "EWY",
      "weight": 1.8
     }
    ],
-   "verify": "single",
-   "verify_note": "One news source; index level from market data",
+   "verify": "multi",
+   "verify_note": "Two outlets agree on inflation; bank forecasts are single-source",
    "sources": [
     {
      "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10984416",
+     "url": "https://www.koreaherald.com/article/10985303",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    },
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/new-year-special-global-ibs-see-kospi-reclaiming-7000-in-2027-as-seoul-stocks-too-cheap-to-stay-down",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -316,11 +366,55 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+Samsung+SK+hynix"
+     "url": "https://www.reuters.com/site-search/?query=KOSPI+2026+inflation+Korea"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+Samsung+SK+hynix"
+     "url": "https://www.ft.com/search?q=KOSPI+2026+inflation+Korea"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "gold-rebound-weak-year",
+   "group": "Gold & metals",
+   "headline": "Gold bounces 1.6% but still ends its worst year since 2013",
+   "when": "Thu 31 Dec · 00:14 ET",
+   "what": "Spot gold rose 1.6% to $3,579.73 an ounce, and futures settled near $3,589 on our market tiles. It is down about 17% in 2026 and roughly 36% below its January record of $5,594.82. Hike bets and a dollar at a 22-month high weighed on it. Silver is on track for a 41% annual fall.",
+   "why": "Gold is 2.5% of your portfolio, mostly UOBSG-N, priced at its 29 Dec NAV after a 1.9% daily drop. The rebound since then is not in it yet. A strong dollar and rising rates remain headwinds.",
+   "dir": "watch",
+   "impact": 1,
+   "exposure_pct": 1.8,
+   "holdings": [
+    {
+     "name": "UOBSG-N",
+     "weight": 1.8
+    },
+    {
+     "name": "SCBGOLDH",
+     "weight": 0.0
+    }
+   ],
+   "verify": "single",
+   "verify_note": "One outlet for annual figures",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20270101/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=gold+worst+year+since+2013"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=gold+worst+year+since+2013"
     }
    ],
    "set_links": []
@@ -328,16 +422,34 @@
  ],
  "briefly": [
   {
-   "headline": "Korea blocks Naver Financial's takeover of Upbit operator Dunamu",
-   "text": "The Fair Trade Commission rejected the deal over competition concerns in search, payments and digital asset trading. It cited won-backed stablecoins as one reason. It matters little to your holdings directly, but it shows regulators in Korea are wary of crypto consolidation.",
-   "exposure_pct": 16.4,
-   "exposure_label": "Korea",
+   "headline": "Bitcoin dips below $50,000 as a 2027 forecast lands",
+   "text": "Bitcoin is down 0.70% at about $49,593. CryptoQuant sees its 2027 high at $74,000, $84,000 or $99,000 in its downside, base and upside cases, depending on the Fed and quantum-computing risks.",
+   "exposure_pct": 2.0,
+   "exposure_label": "Crypto",
+   "verify": "single",
+   "verify_note": "Single source, from the site summary",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Cybersecurity shares in focus after AI-linked attacks",
+   "text": "Fortinet has nearly tripled this year, according to a midday market report, as investors favour cybersecurity names after AI-linked cyberattacks.",
+   "exposure_pct": 0.2,
+   "exposure_label": "United States",
    "verify": "single",
    "verify_note": "Single source",
    "sources": [
     {
-     "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10984177",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -348,36 +460,23 @@
  ],
  "upcoming": [
   {
-   "dow": "Today",
-   "day": "31",
-   "mon": "Dec",
-   "date": "2026-12-31",
+   "dow": "Wed",
+   "day": "27",
+   "mon": "Jan",
+   "date": "2027-01-27",
    "date_label": null,
-   "time_bkt": "00:00",
-   "title": "MPWR dividend record date",
-   "detail": "$2.00 per share, paid 15 Jan",
-   "exposure_label": "MPWR 0.2%",
+   "time_bkt": "",
+   "title": "Fed policy meeting ends (26-27 Jan)",
+   "detail": "Markets expect a rate rise",
+   "exposure_label": "United States 25.8%",
    "tab": null,
    "source": {
-    "name": "SEC filing",
-    "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026078385/mpwr-20261210.htm",
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "tier": "primary",
     "primary": false,
     "paywall": false
    }
-  },
-  {
-   "dow": "Today",
-   "day": "31",
-   "mon": "Dec",
-   "date": "2026-12-31",
-   "date_label": "Late Dec",
-   "time_bkt": "",
-   "title": "Last chance for 2026 RMF and Thai ESG purchases",
-   "detail": "Cut-off dates vary by fund house",
-   "exposure_label": "See Tax & Lots",
-   "tab": "Tax & Lots",
-   "source": null
   }
  ],
  "radar": [],
@@ -389,7 +488,7 @@
   },
   {
    "name": "K-VIETNAMRMF",
-   "weight": 4.2,
+   "weight": 4.3,
    "set_url": null
   },
   {
@@ -428,22 +527,12 @@
    "set_url": null
   },
   {
-   "name": "BTC",
-   "weight": 2.0,
-   "set_url": null
-  },
-  {
-   "name": "UOBSG-N",
-   "weight": 1.8,
-   "set_url": null
-  },
-  {
-   "name": "ASP-SME-A",
+   "name": "SCBTAPX(25D)",
    "weight": 1.7,
    "set_url": null
   },
   {
-   "name": "SCBTAPX(25D)",
+   "name": "ASP-SME-A",
    "weight": 1.7,
    "set_url": null
   },
@@ -562,7 +651,7 @@
   },
   {
    "symbol": "HUMAN",
-   "weight": 0.22,
+   "weight": 0.23,
    "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
   },
   {
@@ -604,35 +693,43 @@
  "nav_lags": [
   {
    "fund": "SCBKEQTG",
-   "weight": 0.1457,
-   "nav_date": "2026-12-28",
+   "weight": 0.1452,
+   "nav_date": "2026-12-29",
    "proxy_symbol": "^KS11",
-   "proxy_last_date": "2026-12-29",
-   "proxy_move_since_nav": 0.0193
+   "proxy_last_date": "2026-12-30",
+   "proxy_move_since_nav": -0.0116
   },
   {
    "fund": "ES-US500RMF",
-   "weight": 0.1438,
-   "nav_date": "2026-12-28",
+   "weight": 0.1434,
+   "nav_date": "2026-12-29",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-30",
-   "proxy_move_since_nav": -0.0118
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0173
+  },
+  {
+   "fund": "K-GHRMF",
+   "weight": 0.053,
+   "nav_date": "2026-12-29",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0102
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.032,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0114
   },
   {
    "fund": "K-USA-A(D)",
-   "weight": 0.0275,
-   "nav_date": "2026-12-28",
+   "weight": 0.0276,
+   "nav_date": "2026-12-29",
    "proxy_symbol": "^GSPC",
-   "proxy_last_date": "2026-12-30",
-   "proxy_move_since_nav": -0.0118
-  },
-  {
-   "fund": "UOBSG-N",
-   "weight": 0.0184,
-   "nav_date": "2026-12-28",
-   "proxy_symbol": "GC=F",
-   "proxy_last_date": "2026-12-30",
-   "proxy_move_since_nav": -0.0183
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0173
   }
  ],
  "method": {
