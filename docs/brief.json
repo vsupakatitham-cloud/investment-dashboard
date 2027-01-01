@@ -1,25 +1,26 @@
 {
  "schema": 1,
  "status": "live",
- "edition_date": "2027-01-01",
- "generated_at": "2027-01-01T05:48+07:00",
+ "edition_date": "2027-01-02",
+ "generated_at": "2027-01-02T05:47+07:00",
  "window": {
-  "from": "2026-12-31T06:00+07:00",
-  "to": "2027-01-01T05:46+07:00"
+  "from": "2027-01-01T06:00+07:00",
+  "to": "2027-01-02T05:46+07:00"
  },
- "portfolio_as_of": "2027-01-01",
- "read_minutes": 4,
+ "portfolio_as_of": "2027-01-02",
+ "read_minutes": 2,
  "stats": {
-  "stories": 5,
+  "stories": 3,
   "short_items": 2,
-  "outlets": 4,
+  "outlets": 5,
   "outlet_names": [
+   "Bloomberg",
    "Federal Reserve",
    "Korea Herald",
-   "Korea Times",
+   "SCMP",
    "The Block"
   ],
-  "primary_checked": 2
+  "primary_checked": 1
  },
  "markets": {
   "tiles": [
@@ -31,7 +32,7 @@
     "asof_date": "2026-12-30",
     "window": "close",
     "exposure_label": "Your Thailand",
-    "exposure_pct": 24.7
+    "exposure_pct": 24.8
    },
    {
     "label": "S&P 500",
@@ -56,7 +57,7 @@
    {
     "label": "USD/THB",
     "value": "34.09",
-    "change": "▲ 0.32%",
+    "change": "—",
     "dir": "neutral",
     "asof_date": "2026-12-31",
     "window": "close",
@@ -85,13 +86,13 @@
    },
    {
     "label": "Bitcoin",
-    "value": "$49,593",
-    "change": "▼ 0.70%",
+    "value": "$47,397",
+    "change": "▼ 3.90%",
     "dir": "neg",
-    "asof_date": "2026-12-31",
+    "asof_date": "2027-01-01",
     "window": "24h",
     "exposure_label": "Your crypto",
-    "exposure_pct": 4.1
+    "exposure_pct": 4.0
    },
    {
     "label": "China A50",
@@ -136,51 +137,51 @@
     "dir": "neg"
    }
   ],
-  "fetched_at": "2027-01-01T05:46+07:00"
+  "fetched_at": "2027-01-02T05:46+07:00"
  },
  "top3": [
   {
-   "lead": "US stocks ended 2026 lower as oil and bond yields jumped.",
-   "text": "The S&P 500 fell 0.90% to 7,265.61 and the Nasdaq fell 0.96%. The 10-year yield rose 14 bp to 5.20%. This morning your dashboard prices ES-US500RMF at its 29 Dec NAV, so a further S&P move of about 1.7% is not in it yet.",
+   "lead": "US stocks ended 2026 lower as the 10-year yield climbed to 5.20%.",
+   "text": "The S&P 500 fell 0.90% on the last trading day and futures point lower again. The Fed's December minutes show more rate rises are likely. This reaches your US funds, which are priced a few days behind.",
    "dir": "neg",
-   "exposure_pct": 17.1,
+   "exposure_pct": 21.0,
    "exposure_label": "United States"
   },
   {
-   "lead": "The Fed minutes point to more rate rises in 2027.",
-   "text": "Nearly all officials saw further increases as likely appropriate. Inflation progress had stalled in their view. Markets lean toward a hike at the 26-27 Jan meeting, which keeps pressure on yields and growth stocks.",
-   "dir": "watch",
-   "exposure_pct": 25.8,
-   "exposure_label": "United States"
-  },
-  {
-   "lead": "Your Korea fund has not yet priced the latest KOSPI drop.",
-   "text": "SCBKEQTG uses its 29 Dec NAV this morning. KOSPI fell 1.16% at its 30 Dec close. Korean inflation hit 2.9% in December, which keeps rate worries alive.",
-   "dir": "neg",
+   "lead": "Korea's December exports hit a record, led by chips.",
+   "text": "Exports rose 103.3% from a year earlier to $141.3 billion, and chip shipments were $74.45 billion. The strength is good news for your largest single fund, but KOSPI was down 1.16% at its last close.",
+   "dir": "pos",
    "exposure_pct": 16.4,
    "exposure_label": "Korea"
+  },
+  {
+   "lead": "Bitcoin slid 3.90% over 24 hours to about $47,400.",
+   "text": "The drop follows a weak December for crypto. Crypto is about 4% of your portfolio, so the direct effect is small.",
+   "dir": "neg",
+   "exposure_pct": 3.4,
+   "exposure_label": "Crypto"
   }
  ],
  "also": [
-  "Healthcare funds price at 28-29 Dec NAV; proxy ETF is down about 1% since",
-  "Thai SET closed 30 Dec at 1,487.13, up 0.09%",
-  "Vietnam's VN-Index rose 0.35% to 1,579.95"
+  "Gold rose 1.56% to about $3,589",
+  "Vietnam's VN-Index gained 0.35% at the last close",
+  "Evergrande's main onshore unit ruled bankrupt"
  ],
  "stories": [
   {
-   "id": "us-year-end-selloff",
+   "id": "us-year-end-yields",
    "group": "United States",
-   "headline": "Wall Street closes a weak year with a sharp last-day slide",
+   "headline": "US stocks close the year lower as bond yields keep rising",
    "when": "Thu 31 Dec · US close",
-   "what": "The S&P 500 closed at 7,265.61, down 0.90%, and the Nasdaq closed 0.96% lower. The 10-year Treasury yield ended at 5.20%, up 14 bp. Midday reports said all three main indexes were set for their smallest annual gains since 2022, with the S&P 500 up roughly 6% for 2026 and headed for four straight monthly declines. Chip stocks were up about 31% on the year. S&P 500 futures were down 1.16% in early trade.",
-   "why": "About 26% of your portfolio is US-linked. Your two US funds are priced at 29 Dec, so today's NAVs will show part of this fall. Apple is mostly a US large-cap story and was reported up about 24% for the year. A higher yield also pressures long-duration growth shares.",
+   "what": "The S&P 500 fell 0.90% to 7,265.61 and the Nasdaq fell 0.96%. The 10-year Treasury yield rose about 14 basis points to 5.20%. S&P 500 futures were down 1.16% and Nasdaq-100 futures down 1.25% in early trade. The Fed's December minutes show a 25 basis point rise to 4%-4.25% by a 12-0 vote, with almost all participants expecting more increases.",
+   "why": "Higher yields make shares look less attractive and raise borrowing costs. Your two US index funds and the big US stocks move with the S&P 500. Those funds are priced at 29 Dec NAVs, so the market's fall since then is not yet in your dashboard numbers.",
    "dir": "neg",
    "impact": 3,
-   "exposure_pct": 23.8,
+   "exposure_pct": 23.9,
    "holdings": [
     {
      "name": "ES-US500RMF",
-     "weight": 14.3
+     "weight": 14.4
     },
     {
      "name": "AAPL",
@@ -200,73 +201,7 @@
     }
    ],
    "verify": "primary",
-   "verify_note": "Rates checked in Fed minutes; index moves from Korea Times",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    },
-    {
-     "name": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-     "tier": "primary",
-     "primary": true,
-     "paywall": false
-    }
-   ],
-   "related": [
-    {
-     "label": "Copper tariff",
-     "headline": "New US copper duty starts today",
-     "text": "A 15% tariff on refined copper imports took effect on 1 Jan. Copper miners rose on the news, and the report linked it to fresh inflation worries.",
-     "sources": [
-      {
-       "name": "Korea Times",
-       "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
-       "tier": "regional",
-       "primary": false,
-       "paywall": false
-      }
-     ]
-    }
-   ],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Wall+Street+year-end+S%26P+500+yields"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=Wall+Street+year-end+S%26P+500+yields"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "fed-minutes-more-hikes",
-   "group": "United States",
-   "headline": "Fed minutes: officials expect more rate rises next year",
-   "when": "Wed 30 Dec · 14:00 ET",
-   "what": "The Fed published minutes of its 8-9 Dec meeting. The committee voted 12-0 to lift its target range by a quarter point to 4%-4.25%. Nearly all participants saw further increases as likely appropriate. A couple said bigger moves could be needed without clear progress on inflation. October PCE inflation was 3.8%, with core at 3.3%. Unemployment was 4.0% in November. The next meeting is 26-27 Jan.",
-   "why": "Higher-for-longer rates weigh on US shares and on the funds that track them, and they lift the dollar against the baht. The USD/THB rate was 34.09 this morning, up 0.32%. It also strengthens the case against gold.",
-   "dir": "watch",
-   "impact": 3,
-   "exposure_pct": 17.1,
-   "holdings": [
-    {
-     "name": "ES-US500RMF",
-     "weight": 14.3
-    },
-    {
-     "name": "K-USA-A(D)",
-     "weight": 2.8
-    }
-   ],
-   "verify": "primary",
-   "verify_note": "Checked against the Fed minutes",
+   "verify_note": "Fed decision checked in the December minutes",
    "sources": [
     {
      "name": "Federal Reserve",
@@ -280,58 +215,23 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=Fed+minutes+December+2026"
+     "url": "https://www.reuters.com/site-search/?query=S%26P+500+year-end+10-year+yield+5.2%25"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=Fed+minutes+December+2026"
+     "url": "https://www.ft.com/search?q=S%26P+500+year-end+10-year+yield+5.2%25"
     }
    ],
    "set_links": []
   },
   {
-   "id": "oil-jumps-iran",
-   "group": "United States",
-   "headline": "Oil jumps almost 7% on fears of renewed US-Iran fighting",
-   "when": "Thu 31 Dec · 11:39 ET",
-   "what": "Brent crude rose $5.63, or 6.7%, to $89.96 a barrel, and US crude rose about 6% to $80.90. Prices followed a meeting of US security officials on Iran, plus Houthi attacks on Saudi energy sites. Iran said it was ready for war. Thin holiday trading likely exaggerated the move. Brent is up about 48% for the year.",
-   "why": "Dearer oil feeds inflation, which is the reason yields and rate-hike bets rose. That hurts shares across your US, Korea and Thai holdings. Korea's 2026 inflation reached 2.7%, helped by petrol prices.",
-   "dir": "neg",
-   "impact": 2,
-   "exposure_pct": 25.8,
-   "holdings": [],
-   "verify": "single",
-   "verify_note": "One outlet; prices as of mid-session",
-   "sources": [
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20270101/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    }
-   ],
-   "related": [],
-   "find": [
-    {
-     "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=oil+prices+Iran+Brent+year-end"
-    },
-    {
-     "name": "FT",
-     "url": "https://www.ft.com/search?q=oil+prices+Iran+Brent+year-end"
-    }
-   ],
-   "set_links": []
-  },
-  {
-   "id": "korea-kospi-inflation",
+   "id": "korea-record-exports",
    "group": "Korea",
-   "headline": "KOSPI slips as Korean inflation hits a three-year high",
-   "when": "Wed 30 Dec close · Thu 31 Dec data",
-   "what": "KOSPI closed at 5,177.80 on 30 Dec, down 1.16%. It hit a record 9,385.59 on 19 June, then fell back toward 5,000 as foreign investors sold a net 73 trillion won from August to 22 Dec. Korea's 2026 consumer prices rose 2.7%, the most since 2023. December inflation was 2.9% and core 3.0%. Banks including Goldman Sachs and Morgan Stanley see KOSPI at 7,000-7,500 in 2027.",
-   "why": "Korea is 16% of your portfolio, mostly in SCBKEQTG, which is priced at its 29 Dec NAV this morning. The KOSPI drop since then is not in your numbers yet. The funds refresh again at 11:30. Sticky inflation could keep Korean rates high.",
-   "dir": "neg",
+   "headline": "Korean exports more than double on chip demand",
+   "when": "Fri 1 Jan · 09:00 KST",
+   "what": "Korea's exports reached a record $141.3 billion in December, up 103.3% from a year earlier and the 19th straight monthly rise. Chip exports were $74.45 billion, up 258%. Full-year 2026 exports were $1.19 trillion, up 68%, the first year above $1 trillion. The trade ministry warned of rising protectionism in the US and EU and shifting supply chains.",
+   "why": "Chips drive most of your Korea exposure, so the data supports earnings for the big Korean chip makers. Against that, KOSPI fell 1.16% at its 30 Dec close, and this morning your dashboard prices SCBKEQTG at its 29 Dec NAV, so that fall is not yet in the number.",
+   "dir": "pos",
    "impact": 3,
    "exposure_pct": 16.4,
    "holdings": [
@@ -344,19 +244,12 @@
      "weight": 1.8
     }
    ],
-   "verify": "multi",
-   "verify_note": "Two outlets agree on inflation; bank forecasts are single-source",
+   "verify": "single",
+   "verify_note": "Read at Korea Herald; ministry data not opened directly",
    "sources": [
     {
      "name": "Korea Herald",
-     "url": "https://www.koreaherald.com/article/10985303",
-     "tier": "regional",
-     "primary": false,
-     "paywall": false
-    },
-    {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/economy/20270101/new-year-special-global-ibs-see-kospi-reclaiming-7000-in-2027-as-seoul-stocks-too-cheap-to-stay-down",
+     "url": "https://www.koreaherald.com/article/10985947",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -366,41 +259,45 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=KOSPI+2026+inflation+Korea"
+     "url": "https://www.reuters.com/site-search/?query=Korea+December+exports+record+chips"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=KOSPI+2026+inflation+Korea"
+     "url": "https://www.ft.com/search?q=Korea+December+exports+record+chips"
     }
    ],
    "set_links": []
   },
   {
-   "id": "gold-rebound-weak-year",
-   "group": "Gold & metals",
-   "headline": "Gold bounces 1.6% but still ends its worst year since 2013",
-   "when": "Thu 31 Dec · 00:14 ET",
-   "what": "Spot gold rose 1.6% to $3,579.73 an ounce, and futures settled near $3,589 on our market tiles. It is down about 17% in 2026 and roughly 36% below its January record of $5,594.82. Hike bets and a dollar at a 22-month high weighed on it. Silver is on track for a 41% annual fall.",
-   "why": "Gold is 2.5% of your portfolio, mostly UOBSG-N, priced at its 29 Dec NAV after a 1.9% daily drop. The rebound since then is not in it yet. A strong dollar and rising rates remain headwinds.",
-   "dir": "watch",
+   "id": "crypto-bitcoin-slide",
+   "group": "Crypto",
+   "headline": "Bitcoin falls again, and a new US Congress may be tougher on crypto",
+   "when": "Fri 1 Jan",
+   "what": "Bitcoin traded near $47,397 after a 3.90% drop over 24 hours. Your dashboard shows ETH and BNB lower as well. A year-end piece from The Block says more than 100 new lawmakers take their seats this year and are expected to reshape how Congress handles digital assets.",
+   "why": "Crypto is about 4% of your portfolio, led by bitcoin at 1.9%. A tougher Congress is a regulatory risk to watch, but nothing has changed in law yet.",
+   "dir": "neg",
    "impact": 1,
-   "exposure_pct": 1.8,
+   "exposure_pct": 3.4,
    "holdings": [
     {
-     "name": "UOBSG-N",
-     "weight": 1.8
+     "name": "BTC",
+     "weight": 1.9
     },
     {
-     "name": "SCBGOLDH",
-     "weight": 0.0
+     "name": "BNB",
+     "weight": 0.8
+    },
+    {
+     "name": "ETH",
+     "weight": 0.6
     }
    ],
    "verify": "single",
-   "verify_note": "One outlet for annual figures",
+   "verify_note": "Price from market data; policy view from one outlet",
    "sources": [
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20270101/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013",
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -410,11 +307,11 @@
    "find": [
     {
      "name": "Reuters",
-     "url": "https://www.reuters.com/site-search/?query=gold+worst+year+since+2013"
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+price+new+Congress+crypto"
     },
     {
      "name": "FT",
-     "url": "https://www.ft.com/search?q=gold+worst+year+since+2013"
+     "url": "https://www.ft.com/search?q=bitcoin+price+new+Congress+crypto"
     }
    ],
    "set_links": []
@@ -422,34 +319,34 @@
  ],
  "briefly": [
   {
-   "headline": "Bitcoin dips below $50,000 as a 2027 forecast lands",
-   "text": "Bitcoin is down 0.70% at about $49,593. CryptoQuant sees its 2027 high at $74,000, $84,000 or $99,000 in its downside, base and upside cases, depending on the Fed and quantum-computing risks.",
-   "exposure_pct": 2.0,
-   "exposure_label": "Crypto",
+   "headline": "Evergrande's main onshore unit declared bankrupt",
+   "text": "A Chinese court declared the developer's main onshore property unit bankrupt, a further step in unwinding the company. Your China funds are about 3.6% of the portfolio, and this has been expected for some time.",
+   "exposure_pct": 2.8,
+   "exposure_label": "China",
    "verify": "single",
-   "verify_note": "Single source, from the site summary",
+   "verify_note": "Single source",
    "sources": [
     {
-     "name": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-     "tier": "regional",
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+     "tier": "major",
      "primary": false,
-     "paywall": false
+     "paywall": true
     }
    ],
    "set_links": []
   },
   {
-   "headline": "Cybersecurity shares in focus after AI-linked attacks",
-   "text": "Fortinet has nearly tripled this year, according to a midday market report, as investors favour cybersecurity names after AI-linked cyberattacks.",
-   "exposure_pct": 0.2,
-   "exposure_label": "United States",
+   "headline": "Hong Kong banks may raise rates again in 2027",
+   "text": "Analysts expect further Hong Kong rate rises, following the Fed, which they say may add up to half a point this year. It shows how the Fed's path carries into Asian funding costs.",
+   "exposure_pct": 3.6,
+   "exposure_label": "China",
    "verify": "single",
    "verify_note": "Single source",
    "sources": [
     {
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20270101/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh",
+     "name": "SCMP",
+     "url": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
      "tier": "regional",
      "primary": false,
      "paywall": false
@@ -493,17 +390,12 @@
   },
   {
    "name": "BFLRMF",
-   "weight": 3.5,
+   "weight": 3.6,
    "set_url": null
   },
   {
    "name": "BCARERMF",
    "weight": 3.2,
-   "set_url": null
-  },
-  {
-   "name": "K-CHX",
-   "weight": 2.8,
    "set_url": null
   },
   {
@@ -518,12 +410,17 @@
   },
   {
    "name": "K-TNZ-ThaiESG",
-   "weight": 2.0,
+   "weight": 2.1,
    "set_url": null
   },
   {
    "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
    "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.8,
    "set_url": null
   },
   {
@@ -567,11 +464,6 @@
    "set_url": null
   },
   {
-   "name": "BNB",
-   "weight": 0.9,
-   "set_url": null
-  },
-  {
    "name": "B-MIXED75",
    "weight": 0.8,
    "set_url": null
@@ -592,11 +484,6 @@
    "set_url": null
   },
   {
-   "name": "ETH",
-   "weight": 0.6,
-   "set_url": null
-  },
-  {
    "name": "ASP-AIEQ",
    "weight": 0.6,
    "set_url": null
@@ -605,13 +492,18 @@
    "name": "ASP-JHC",
    "weight": 0.5,
    "set_url": null
+  },
+  {
+   "name": "ASP-THGEQ-T",
+   "weight": 0.5,
+   "set_url": null
   }
  ],
- "quiet_small_count": 62,
+ "quiet_small_count": 61,
  "thai_stocks": [
   {
    "symbol": "GULF",
-   "weight": 2.6,
+   "weight": 2.61,
    "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
   },
   {
@@ -693,7 +585,7 @@
  "nav_lags": [
   {
    "fund": "SCBKEQTG",
-   "weight": 0.1452,
+   "weight": 0.1454,
    "nav_date": "2026-12-29",
    "proxy_symbol": "^KS11",
    "proxy_last_date": "2026-12-30",
@@ -701,7 +593,7 @@
   },
   {
    "fund": "ES-US500RMF",
-   "weight": 0.1434,
+   "weight": 0.1436,
    "nav_date": "2026-12-29",
    "proxy_symbol": "^GSPC",
    "proxy_last_date": "2026-12-31",
@@ -709,7 +601,7 @@
   },
   {
    "fund": "K-GHRMF",
-   "weight": 0.053,
+   "weight": 0.0531,
    "nav_date": "2026-12-29",
    "proxy_symbol": "IXJ",
    "proxy_last_date": "2026-12-31",
@@ -717,7 +609,7 @@
   },
   {
    "fund": "BCARERMF",
-   "weight": 0.032,
+   "weight": 0.0321,
    "nav_date": "2026-12-28",
    "proxy_symbol": "IXJ",
    "proxy_last_date": "2026-12-31",
@@ -725,7 +617,7 @@
   },
   {
    "fund": "K-USA-A(D)",
-   "weight": 0.0276,
+   "weight": 0.0277,
    "nav_date": "2026-12-29",
    "proxy_symbol": "^GSPC",
    "proxy_last_date": "2026-12-31",

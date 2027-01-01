@@ -1,0 +1,669 @@
+{
+ "schema": 1,
+ "status": "live",
+ "edition_date": "2027-01-02",
+ "generated_at": "2027-01-02T05:47+07:00",
+ "window": {
+  "from": "2027-01-01T06:00+07:00",
+  "to": "2027-01-02T05:46+07:00"
+ },
+ "portfolio_as_of": "2027-01-02",
+ "read_minutes": 2,
+ "stats": {
+  "stories": 3,
+  "short_items": 2,
+  "outlets": 5,
+  "outlet_names": [
+   "Bloomberg",
+   "Federal Reserve",
+   "Korea Herald",
+   "SCMP",
+   "The Block"
+  ],
+  "primary_checked": 1
+ },
+ "markets": {
+  "tiles": [
+   {
+    "label": "SET",
+    "value": "1,487.13",
+    "change": "▲ 0.09%",
+    "dir": "pos",
+    "asof_date": "2026-12-30",
+    "window": "close",
+    "exposure_label": "Your Thailand",
+    "exposure_pct": 24.8
+   },
+   {
+    "label": "S&P 500",
+    "value": "7,265.61",
+    "change": "▼ 0.90%",
+    "dir": "neg",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Your US large cap",
+    "exposure_pct": 17.1
+   },
+   {
+    "label": "KOSPI",
+    "value": "5,177.80",
+    "change": "▼ 1.16%",
+    "dir": "neg",
+    "asof_date": "2026-12-30",
+    "window": "close",
+    "exposure_label": "Your Korea",
+    "exposure_pct": 16.4
+   },
+   {
+    "label": "USD/THB",
+    "value": "34.09",
+    "change": "—",
+    "dir": "neutral",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Your USD-priced holdings",
+    "exposure_pct": 13.2
+   },
+   {
+    "label": "Nasdaq",
+    "value": "24,493.17",
+    "change": "▼ 0.96%",
+    "dir": "neg",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Your US stocks",
+    "exposure_pct": 9.1
+   },
+   {
+    "label": "VN-Index",
+    "value": "1,579.95",
+    "change": "▲ 0.35%",
+    "dir": "pos",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Your Vietnam",
+    "exposure_pct": 5.7
+   },
+   {
+    "label": "Bitcoin",
+    "value": "$47,397",
+    "change": "▼ 3.90%",
+    "dir": "neg",
+    "asof_date": "2027-01-01",
+    "window": "24h",
+    "exposure_label": "Your crypto",
+    "exposure_pct": 4.0
+   },
+   {
+    "label": "China A50",
+    "value": "12,975.44",
+    "change": "▲ 0.13%",
+    "dir": "pos",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Your China",
+    "exposure_pct": 3.6
+   },
+   {
+    "label": "Gold",
+    "value": "$3,589",
+    "change": "▲ 1.56%",
+    "dir": "pos",
+    "asof_date": "2026-12-31",
+    "window": "24h",
+    "exposure_label": "Your gold",
+    "exposure_pct": 1.8
+   },
+   {
+    "label": "US 10-year",
+    "value": "5.20%",
+    "change": "▲ 14 bp",
+    "dir": "neutral",
+    "asof_date": "2026-12-31",
+    "window": "close",
+    "exposure_label": "Rates",
+    "exposure_pct": null
+   }
+  ],
+  "early": [
+   {
+    "label": "S&P 500 futures",
+    "change": "▼ 1.16%",
+    "dir": "neg"
+   },
+   {
+    "label": "Nasdaq-100 futures",
+    "change": "▼ 1.25%",
+    "dir": "neg"
+   }
+  ],
+  "fetched_at": "2027-01-02T05:46+07:00"
+ },
+ "top3": [
+  {
+   "lead": "US stocks ended 2026 lower as the 10-year yield climbed to 5.20%.",
+   "text": "The S&P 500 fell 0.90% on the last trading day and futures point lower again. The Fed's December minutes show more rate rises are likely. This reaches your US funds, which are priced a few days behind.",
+   "dir": "neg",
+   "exposure_pct": 21.0,
+   "exposure_label": "United States"
+  },
+  {
+   "lead": "Korea's December exports hit a record, led by chips.",
+   "text": "Exports rose 103.3% from a year earlier to $141.3 billion, and chip shipments were $74.45 billion. The strength is good news for your largest single fund, but KOSPI was down 1.16% at its last close.",
+   "dir": "pos",
+   "exposure_pct": 16.4,
+   "exposure_label": "Korea"
+  },
+  {
+   "lead": "Bitcoin slid 3.90% over 24 hours to about $47,400.",
+   "text": "The drop follows a weak December for crypto. Crypto is about 4% of your portfolio, so the direct effect is small.",
+   "dir": "neg",
+   "exposure_pct": 3.4,
+   "exposure_label": "Crypto"
+  }
+ ],
+ "also": [
+  "Gold rose 1.56% to about $3,589",
+  "Vietnam's VN-Index gained 0.35% at the last close",
+  "Evergrande's main onshore unit ruled bankrupt"
+ ],
+ "stories": [
+  {
+   "id": "us-year-end-yields",
+   "group": "United States",
+   "headline": "US stocks close the year lower as bond yields keep rising",
+   "when": "Thu 31 Dec · US close",
+   "what": "The S&P 500 fell 0.90% to 7,265.61 and the Nasdaq fell 0.96%. The 10-year Treasury yield rose about 14 basis points to 5.20%. S&P 500 futures were down 1.16% and Nasdaq-100 futures down 1.25% in early trade. The Fed's December minutes show a 25 basis point rise to 4%-4.25% by a 12-0 vote, with almost all participants expecting more increases.",
+   "why": "Higher yields make shares look less attractive and raise borrowing costs. Your two US index funds and the big US stocks move with the S&P 500. Those funds are priced at 29 Dec NAVs, so the market's fall since then is not yet in your dashboard numbers.",
+   "dir": "neg",
+   "impact": 3,
+   "exposure_pct": 23.9,
+   "holdings": [
+    {
+     "name": "ES-US500RMF",
+     "weight": 14.4
+    },
+    {
+     "name": "AAPL",
+     "weight": 3.9
+    },
+    {
+     "name": "K-USA-A(D)",
+     "weight": 2.8
+    },
+    {
+     "name": "META",
+     "weight": 1.5
+    },
+    {
+     "name": "TSLA",
+     "weight": 1.3
+    }
+   ],
+   "verify": "primary",
+   "verify_note": "Fed decision checked in the December minutes",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "tier": "primary",
+     "primary": true,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=S%26P+500+year-end+10-year+yield+5.2%25"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=S%26P+500+year-end+10-year+yield+5.2%25"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "korea-record-exports",
+   "group": "Korea",
+   "headline": "Korean exports more than double on chip demand",
+   "when": "Fri 1 Jan · 09:00 KST",
+   "what": "Korea's exports reached a record $141.3 billion in December, up 103.3% from a year earlier and the 19th straight monthly rise. Chip exports were $74.45 billion, up 258%. Full-year 2026 exports were $1.19 trillion, up 68%, the first year above $1 trillion. The trade ministry warned of rising protectionism in the US and EU and shifting supply chains.",
+   "why": "Chips drive most of your Korea exposure, so the data supports earnings for the big Korean chip makers. Against that, KOSPI fell 1.16% at its 30 Dec close, and this morning your dashboard prices SCBKEQTG at its 29 Dec NAV, so that fall is not yet in the number.",
+   "dir": "pos",
+   "impact": 3,
+   "exposure_pct": 16.4,
+   "holdings": [
+    {
+     "name": "SCBKEQTG",
+     "weight": 14.5
+    },
+    {
+     "name": "EWY",
+     "weight": 1.8
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Read at Korea Herald; ministry data not opened directly",
+   "sources": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10985947",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=Korea+December+exports+record+chips"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=Korea+December+exports+record+chips"
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "id": "crypto-bitcoin-slide",
+   "group": "Crypto",
+   "headline": "Bitcoin falls again, and a new US Congress may be tougher on crypto",
+   "when": "Fri 1 Jan",
+   "what": "Bitcoin traded near $47,397 after a 3.90% drop over 24 hours. Your dashboard shows ETH and BNB lower as well. A year-end piece from The Block says more than 100 new lawmakers take their seats this year and are expected to reshape how Congress handles digital assets.",
+   "why": "Crypto is about 4% of your portfolio, led by bitcoin at 1.9%. A tougher Congress is a regulatory risk to watch, but nothing has changed in law yet.",
+   "dir": "neg",
+   "impact": 1,
+   "exposure_pct": 3.4,
+   "holdings": [
+    {
+     "name": "BTC",
+     "weight": 1.9
+    },
+    {
+     "name": "BNB",
+     "weight": 0.8
+    },
+    {
+     "name": "ETH",
+     "weight": 0.6
+    }
+   ],
+   "verify": "single",
+   "verify_note": "Price from market data; policy view from one outlet",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "related": [],
+   "find": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/site-search/?query=bitcoin+price+new+Congress+crypto"
+    },
+    {
+     "name": "FT",
+     "url": "https://www.ft.com/search?q=bitcoin+price+new+Congress+crypto"
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "briefly": [
+  {
+   "headline": "Evergrande's main onshore unit declared bankrupt",
+   "text": "A Chinese court declared the developer's main onshore property unit bankrupt, a further step in unwinding the company. Your China funds are about 3.6% of the portfolio, and this has been expected for some time.",
+   "exposure_pct": 2.8,
+   "exposure_label": "China",
+   "verify": "single",
+   "verify_note": "Single source",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+     "tier": "major",
+     "primary": false,
+     "paywall": true
+    }
+   ],
+   "set_links": []
+  },
+  {
+   "headline": "Hong Kong banks may raise rates again in 2027",
+   "text": "Analysts expect further Hong Kong rate rises, following the Fed, which they say may add up to half a point this year. It shows how the Fed's path carries into Asian funding costs.",
+   "exposure_pct": 3.6,
+   "exposure_label": "China",
+   "verify": "single",
+   "verify_note": "Single source",
+   "sources": [
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+     "tier": "regional",
+     "primary": false,
+     "paywall": false
+    }
+   ],
+   "set_links": []
+  }
+ ],
+ "upcoming": [
+  {
+   "dow": "Wed",
+   "day": "27",
+   "mon": "Jan",
+   "date": "2027-01-27",
+   "date_label": null,
+   "time_bkt": "",
+   "title": "Fed policy meeting ends (26-27 Jan)",
+   "detail": "Markets expect a rate rise",
+   "exposure_label": "United States 25.8%",
+   "tab": null,
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "tier": "primary",
+    "primary": false,
+    "paywall": false
+   }
+  }
+ ],
+ "radar": [],
+ "quiet": [
+  {
+   "name": "K-GHRMF",
+   "weight": 5.3,
+   "set_url": null
+  },
+  {
+   "name": "K-VIETNAMRMF",
+   "weight": 4.3,
+   "set_url": null
+  },
+  {
+   "name": "BFLRMF",
+   "weight": 3.6,
+   "set_url": null
+  },
+  {
+   "name": "BCARERMF",
+   "weight": 3.2,
+   "set_url": null
+  },
+  {
+   "name": "GULF",
+   "weight": 2.6,
+   "set_url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "name": "UTSB-THAIESG",
+   "weight": 2.5,
+   "set_url": null
+  },
+  {
+   "name": "K-TNZ-ThaiESG",
+   "weight": 2.1,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Technology Leaders Fund A2 (SGD-H)",
+   "weight": 2.0,
+   "set_url": null
+  },
+  {
+   "name": "UOBSG-N",
+   "weight": 1.8,
+   "set_url": null
+  },
+  {
+   "name": "SCBTAPX(25D)",
+   "weight": 1.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-SME-A",
+   "weight": 1.7,
+   "set_url": null
+  },
+  {
+   "name": "BFRMF",
+   "weight": 1.6,
+   "set_url": null
+  },
+  {
+   "name": "B-EQUITY",
+   "weight": 1.3,
+   "set_url": null
+  },
+  {
+   "name": "Janus Henderson Horizon Global Property Equities Fund A3q (SGD)",
+   "weight": 1.2,
+   "set_url": null
+  },
+  {
+   "name": "KF-ASET50-L",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "LionGlobal Vietnam Fund Class A (SGD)",
+   "weight": 1.0,
+   "set_url": null
+  },
+  {
+   "name": "SCBSET-SSFX",
+   "weight": 0.9,
+   "set_url": null
+  },
+  {
+   "name": "B-MIXED75",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BlackRock Asian Growth Leaders Fund A2 (SGD-H) Acc",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "BERMF",
+   "weight": 0.8,
+   "set_url": null
+  },
+  {
+   "name": "REMX",
+   "weight": 0.7,
+   "set_url": null
+  },
+  {
+   "name": "ASP-AIEQ",
+   "weight": 0.6,
+   "set_url": null
+  },
+  {
+   "name": "ASP-JHC",
+   "weight": 0.5,
+   "set_url": null
+  },
+  {
+   "name": "ASP-THGEQ-T",
+   "weight": 0.5,
+   "set_url": null
+  }
+ ],
+ "quiet_small_count": 61,
+ "thai_stocks": [
+  {
+   "symbol": "GULF",
+   "weight": 2.61,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GULF/news"
+  },
+  {
+   "symbol": "OSP",
+   "weight": 0.42,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/news"
+  },
+  {
+   "symbol": "BBL",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BBL/news"
+  },
+  {
+   "symbol": "BANPU",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BANPU/news"
+  },
+  {
+   "symbol": "RJH",
+   "weight": 0.41,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/RJH/news"
+  },
+  {
+   "symbol": "SAWAD",
+   "weight": 0.35,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/news"
+  },
+  {
+   "symbol": "OR",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/OR/news"
+  },
+  {
+   "symbol": "NCAP",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NCAP/news"
+  },
+  {
+   "symbol": "HUMAN",
+   "weight": 0.23,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/HUMAN/news"
+  },
+  {
+   "symbol": "NETBAY",
+   "weight": 0.21,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/NETBAY/news"
+  },
+  {
+   "symbol": "SAMART",
+   "weight": 0.09,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/SAMART/news"
+  },
+  {
+   "symbol": "TIDLOR",
+   "weight": 0.08,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/TIDLOR/news"
+  },
+  {
+   "symbol": "BWG",
+   "weight": 0.07,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BWG/news"
+  },
+  {
+   "symbol": "BLAND",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/BLAND/news"
+  },
+  {
+   "symbol": "GSTEEL",
+   "weight": 0.04,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/GSTEEL/news"
+  },
+  {
+   "symbol": "WORK",
+   "weight": 0.01,
+   "url": "https://www.set.or.th/en/market/product/stock/quote/WORK/news"
+  }
+ ],
+ "nav_lags": [
+  {
+   "fund": "SCBKEQTG",
+   "weight": 0.1454,
+   "nav_date": "2026-12-29",
+   "proxy_symbol": "^KS11",
+   "proxy_last_date": "2026-12-30",
+   "proxy_move_since_nav": -0.0116
+  },
+  {
+   "fund": "ES-US500RMF",
+   "weight": 0.1436,
+   "nav_date": "2026-12-29",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0173
+  },
+  {
+   "fund": "K-GHRMF",
+   "weight": 0.0531,
+   "nav_date": "2026-12-29",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0102
+  },
+  {
+   "fund": "BCARERMF",
+   "weight": 0.0321,
+   "nav_date": "2026-12-28",
+   "proxy_symbol": "IXJ",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0114
+  },
+  {
+   "fund": "K-USA-A(D)",
+   "weight": 0.0277,
+   "nav_date": "2026-12-29",
+   "proxy_symbol": "^GSPC",
+   "proxy_last_date": "2026-12-31",
+   "proxy_move_since_nav": -0.0173
+  }
+ ],
+ "method": {
+  "primary": "central banks, regulators and exchanges, company investor pages and fund houses",
+  "press": [
+   "Bloomberg",
+   "CNBC",
+   "Nikkei Asia",
+   "Axios"
+  ],
+  "regional": [
+   "Korea Herald",
+   "Korea Times",
+   "KED Global",
+   "Korea JoongAng Daily",
+   "Bangkok Post",
+   "The Nation",
+   "VnExpress",
+   "Vietnam News",
+   "The Investor",
+   "Vietnam Investment Review",
+   "SCMP",
+   "Caixin",
+   "CoinDesk",
+   "The Block",
+   "STAT",
+   "Fierce Pharma",
+   "Fierce Biotech"
+  ],
+  "blocked": [
+   "Reuters",
+   "AP",
+   "Yonhap",
+   "AFP",
+   "the FT",
+   "WSJ",
+   "Barron's",
+   "MarketWatch",
+   "The Economist",
+   "BBC",
+   "NYT",
+   "The Guardian"
+  ]
+ }
+}
