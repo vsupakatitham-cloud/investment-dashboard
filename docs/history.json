@@ -2696,13 +2696,13 @@
   },
   {
     "date": "2027-01-01",
-    "total_value": 23625918,
+    "total_value": 23612088,
     "total_invested": 22922042,
-    "total_pnl": 703876,
-    "pnl_pct": 0.0307,
+    "total_pnl": 690046,
+    "pnl_pct": 0.0301,
     "mf_value": 16778545,
     "eq_value": 4581379,
-    "crypto_value": 976099,
+    "crypto_value": 971312,
     "fx_rate": 34.09
   }
 ]
