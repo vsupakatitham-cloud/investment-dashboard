@@ -2704,5 +2704,16 @@
     "eq_value": 4581379,
     "crypto_value": 971312,
     "fx_rate": 34.09
+  },
+  {
+    "date": "2027-01-02",
+    "total_value": 23592461,
+    "total_invested": 22922042,
+    "total_pnl": 670419,
+    "pnl_pct": 0.0292,
+    "mf_value": 16778545,
+    "eq_value": 4581379,
+    "crypto_value": 951685,
+    "fx_rate": 34.09
   }
 ]
